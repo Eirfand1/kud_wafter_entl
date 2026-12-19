@@ -1,0 +1,2220 @@
+{
+  "format": 1,
+  "script": "seen6001.psb",
+  "messages": [
+    {
+      "id": "seen6001:0",
+      "speaker_original": "少女",
+      "speaker_translation": "",
+      "original": "「パパー、はやくーぅっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:1",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "数歩先で小さな女の子が手を振って僕を急かしている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:2",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「こら、かーやーっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:3",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「走っちゃだめだよー！　こけたら痛いよー？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:4",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "元気にぴょんぴょんジャンプする女の子。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:5",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「ぼくはーっ、だいじょーぶーぅっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:6",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「わぁっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:7",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "言わないこっちゃない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:8",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕は慌てて駆け寄った。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:9",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「だいじょうぶ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:10",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「……ーっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:11",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「…ぐすっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:12",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「坂道で走るときは足下も注意しないといけないよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:13",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「ころぁないと、おもーたんだもん…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:14",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "すりむいた膝小僧は少し血がにじんでいる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:15",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ん、今度からは気をつけるといいよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:16",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「…うん。ぉめんなさい、パパ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:17",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いーよ、怒ってないから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:18",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "砂を払ってやり、ズボンからハンカチを取り出して膝小僧に巻いた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:19",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「…ぅっくっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:20",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "手当されたことで痛みをようやく感じたのだろう、涙がみるみる盛り上がる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:21",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「よいしょっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:22",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "小さなからだを抱き上げる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:23",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「わっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:24",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "彼女は視界が一気に上がったことに驚きの声をあげる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:25",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「わぁーっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:26",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そのことが痛みを忘れさせたのか、もう笑顔になっていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:27",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「泣いたり笑ったり忙しい子だね、まったく」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:28",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "転職してから何かと忙しかったけど、ようやく落ち着くことができた今週、長めに休みを取ることにした。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:29",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "理由はふたつある。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:30",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「んーっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:31",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "抱き上げた僕のすぐそばには娘の顔。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:32",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "親指で涙をぬぐってやる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:33",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「んんっ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:34",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "理由のひとつめ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:35",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "久しぶりに娘と長い時間親子水入らずでいてあげたかったから。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:36",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "普段も機構のオフィスに入り浸ってばかりいるこの子は、学校の裏山みたいな場所がすごく新鮮なのに違いない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:37",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「もうちょっとでつくからね。よいしょっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:38",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「パパ、すごいねー。どーしてだっこできるのー？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:39",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「さくらぐみのまーちゃんのパパはだっこでふらふらするんだってー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:40",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「パパは筋肉を鍛えているんだよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:41",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「しってるーぅ。きんにくーきんにくー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:42",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「へんな歌を歌うのはママ譲りだなぁ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:43",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「まさとおじさまにおしえてもらったー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:44",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「真人なのっ！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:45",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「ここはなぁに、パパ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:46",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「秘密基地だよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:47",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「ひみつきち？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:48",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そう。ママの秘密基地。いや、違うか。僕たちの秘密基地」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:49",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「ふーん…でも、なにもないよ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:50",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「昔は色々あったんだよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:51",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "空き地を見渡す。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:52",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ざぁざぁと風が木々を揺らす。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:53",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「ねー、パパ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:54",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「んー？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:55",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「いつ、ママ、みえる？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:56",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「もう少し時間があるよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:57",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "出がけにきちんと軌道を計算してきた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:58",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "望遠鏡もなしでは小さな瞬きでしかないはずだけれど、視力が人並み以上にいいからなぁ、この子は。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:59",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "方角と高度さえぴったりあえば、見ることができるだろう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:60",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「それまでどうしていようか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:61",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「ママのおはなし、してー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:62",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うん、いいよ。どこから話そうかな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:63",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "もう何度も何度もした話。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:64",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "この子のママこと、クドリャフカという女の子の話。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:65",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…ママの名前の由来は知っているかい？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:66",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「うん！　さいしょにうちゅーにいったわんこのなまえ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:67",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「はい、よくできました」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:68",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "くしゃくしゃと髪の毛をかき回す。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:69",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「きゃーっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:70",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「えへへー。わふー！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:71",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「口癖、すっかり移っちゃったね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:72",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「わふ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:73",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「なんでもないよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:74",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "髪の毛をひたすらぐしゃぐしゃとかきまわす。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:75",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「わふーっ！　うふふふっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:76",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "きゃっきゃ、とくすぐったそうに声を上げる娘としばらくそうしていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:77",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "娘も楽しいし、僕も楽しい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:78",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "幸福な時間だ…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:79",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…お日様沈むね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:80",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「うんっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:81",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "太陽はつるべ落としのようにするすると落ちていく。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:82",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "西が緩やかなオレンジ色になるのと同時に、東からはライラックブルーの帳が追いかけるように覆う。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:83",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ふと訊ねてみたくなった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:84",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「一番星はどこかなー？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:85",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「あそこー！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:86",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕が探し始めるそばからもう見つけて指差すさまにはいつも驚く。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:87",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「どうしてすぐ見つけられるのかな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:88",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「ママにおしえてもらったもん！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:89",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そかそか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:90",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "腕時計を見た。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:91",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「まだかなー、まだかなー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:92",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕の肩の上に手を置いて、ぴょんぴょんジャンプしている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:93",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「もう少しだよ。ほら、おいで」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:94",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「っきゃーっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:95",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "脇の下に手を入れると、くすぐったいのか黄色い声を上げた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:96",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「こら、暴れない」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:97",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「よいしょっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:98",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「見逃しちゃだめだよ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:99",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「うんっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:100",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "長い休みを取った理由のふたつめ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:101",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドは今地上にはいない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:102",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "とうとう、というか、やっと、というか。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:103",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "大気圏弾道飛行を何度も繰り返した果てに、クドは『そこ』にいた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:104",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドが今いるのは――。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:105",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "――新しい宇宙ステーションの基となる軌道衛星だった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:106",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そろそろだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:107",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「カウントダウン、行くよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:108",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「うんっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:109",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「じゅう、きゅう、はち、なな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:110",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「ろく、ご、よん、さん、にぃ、いち…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:112",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「ぜろ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:113",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:114",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「わふ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:115",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "空の向こう、何かが横切ったような気がした。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:116",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "小さな小さな輝きが。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:117",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「パパ、みえたー？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:118",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「パパは見えたけど。架夜はちゃんと見えたかな？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:119",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「うんっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:120",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そっか。よかったよかった」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:121",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「パパはなにかおねがいしたー？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:122",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え、お願い？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:123",
+      "speaker_original": "架夜",
+      "speaker_translation": "",
+      "original": "「ぼくねー、ママおしごとがんばってねっておねがいした！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:124",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そっか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:125",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そうだね。パパもお願いしておこう」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:126",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドのミッションが成功しますように。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:127",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "この子のために、無事戻ってこられますように。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:128",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "地上から、深い想いをこめて、僕は祈る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:129",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "計器が微かな音を立てている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:130",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "『ここ』はとても散らかっていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:131",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "『床』は黄緑色のカーペット。『天井』はクリーム色。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:132",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "だけどここでは、どっちも床でどっちも天井だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:133",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "側壁にあるのは古いノート型コンピューターや工具類。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:134",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "どれもが漂いださないように紐付きで固定されている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:135",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "赤紫色のディナーテーブルが目につく。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:136",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "このテーブルはなんと驚くべきことに、初代ミールの時代から使われているテーブルらしい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:137",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "私の尊敬する先人達。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:138",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "何十人もの｜宇宙飛行士《コスモナーフト》が触れたであろうテーブルをそっと撫でた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:139",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「ふぅ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:140",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "慎重にフロアタイルを蹴り、私は窓に張り付いた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:141",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "窓の外には、何もかも吸い込む黒と、それに負けないくらい輝く蒼があった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:142",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「…『さて今、こうして夜警のように』…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:143",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「私は夜の中にいた」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:144",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "テグジュペリのテキストを呟いてみる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:145",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "おかあさんも同じ事をしたという。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:146",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "でも、続けることはできなかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:147",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "（だって…窓の外の光景を言葉に言い表すことはできやしない…）",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:148",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "気の利いたことはそれ以上思い浮かばなかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:149",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「…はぁ…っ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:150",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "こうして私たちの先人たちも溜息をついてぼーっと眺めていたのだろう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:151",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "何時間でも見ていたいと思う。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:152",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "陳腐な表現だなぁと思いつつ、呟かざるを得なかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:153",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「虚空に浮かぶ青い宝石、か」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:154",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "今居る場所は、宇宙ステーションのひとつ『朝開き丸』。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:155",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "いずれ地球軌道基幹ステーションになる施設だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:156",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "もっとも、セントラル軌道エレベーター完成はずっと先のこと。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:157",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "多分私の娘が大人になるころじゃないだろうか？",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:158",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "もう少し早いといいなぁ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:159",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぴっ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:160",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "耳元で音がした。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:161",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「Dawn Treader, Vostochny Control[enter]（朝開き丸、こちらボストチヌイコントロール）」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:162",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "耳慣れた声がイヤホンから流れ出す。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:163",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「Dawn Treader, Vostochny Control[enter]（朝開き丸、こちらボストチヌイコントロール）」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:164",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "時々ノイズが走る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:165",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「ボストチヌイ・コントロール、ドーン・トレーダー[enter]（ボストチヌイ、こちら朝開き丸）」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:166",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「Доброе утро,Куня（おはよう、クーニャ）」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:167",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「おはようございます、定時連絡の時間はもう少しあとだったと思いますが？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:168",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「少しだけ職権乱用したのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:169",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「相変わらずですねぇ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:170",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そっちはどう？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:171",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「特に問題はありません。からだも、ステーションも」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:172",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そうじゃなくって、楽しいかってこと」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:173",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あぁ、それはもちろん！　とても楽しいですよ。充実してます」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:174",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ストルガツカヤ博士とは話した？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:175",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「思いきり楽しみながら仕事をしなさいって言われました」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:176",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「おか…博士は何をしてます？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:177",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「＜｜黒《Черная》＞飛行主任は爆眠中よ。今も後ろでいびきかいてるんだけど。聞こえない？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:178",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あはは。仮眠室へ行くように伝えてあげてください」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:179",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「だめよ、この宇宙馬鹿は毎日だってここにいるんだから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:180",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「ほんとうにしょうがないですねぇ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:181",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「でも楽しいならいいわ。安心した」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:182",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「来たばっかりですし、まだ色々勝手はわからないですけどね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:183",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「明後日から本格的に｜船外活動《ＥＶＡ》に取りかかるのでわくわくしてます」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:184",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「オーランМВДはどう？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:185",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「事前準備リストのチェックが終了したところですよ。時間ができたので窓の外を見ていました」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:186",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「とてもきれいです。ただ、きれいです…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:187",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「見とれて作業を忘れないようにね、リャーチカ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:188",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「ラジャーです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:189",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「今日の実験リストのうち、ナノチューブケーブルネットワークの検証が追加されたわ。データを送るわね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:190",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「はいです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:191",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "しばらく待っていると｜送受信装置《テレメトリ》がデータをモニターに表示する。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:192",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "視線を転じて窓の外を見る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:193",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "私は結局、おかあさんとはいっしょに飛べなかったけれど。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:194",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そのかわり私はあの子と一緒に見たい光景がある。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:195",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "成層圏を超えたあの虚空と青が混ざる場所のこと。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:196",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "５０ノーティカルマイルの空。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:197",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "軌道エレベーターができたら、世界中の人々がその景色を見られることだろう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:198",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "中にいてはわからないことがある。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:199",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "外から見て、初めてひとは自分がいる『世界』のことを認識する。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:200",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そうしたらきっと、世界はもっと変わるんじゃないか――私はそう考えていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:201",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "（今も地球の上でつらいことがたくさん起こっているけど）",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:202",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "（少しずつよくしていこう…一歩ずつ歩いていこう）",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:203",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "夜がどんなに深くても、東に歩けばいつかは朝に出会えるはずだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:204",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "目を閉じた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:205",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "いつだって思い浮かぶのは好きなひとたちの姿。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:206",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "大好きなだんな様と小さな小さな娘。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:207",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "石炭みたいに黒い癖っ毛と青い瞳を持つ女の子。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:208",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "その子は私をじっと見上げて訊ねてくる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:209",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "（ふー・あむ・あーい？）",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:210",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "心の中で問いかけをする。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:211",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "『私は誰なのか？』",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:212",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ゆっくりと目をあける。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:213",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "窓ガラスには、私が映っていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:214",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "リキがよく言うように、青空を映したような瞳がじっと見つめてくる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:215",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「アイアム・ナウ・ヒア」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:216",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ちいさくちいさく、呟く。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:217",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "答えは、そうここにある。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:218",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "胸に手を置き、私は強く宣言する。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:219",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "眼下に広がる星。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:220",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "その周りを私は今まわっている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:221",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "くっついて、時々離れて、見守って…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:222",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「やがて還る場所」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:223",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「それまで、どうかどうか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:224",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「見守っていてください」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:225",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「私の…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:226",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「｜Спутник《スプートニク》（ともにいくひとたち）」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:227",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「じゃ、撮りますよーっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:228",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「私はこの辺かな、ほれ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:229",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「わっ、氷室さん、なんでそんなにくっつくんですかっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:230",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「いいじゃない、私も直枝くんの隣にしよーっと」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:231",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ぶ、部長っ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:232",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「寮長さん、もっと近くに寄りなさいよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:233",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「私は別に写真なんて」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:234",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「わたしもーっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:235",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「椎菜ちゃんまでっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:236",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「じゃあわたしもですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:237",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ええーっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:238",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「リ～キ～？　たのしそうですねぇ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:239",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うわ、ちが、違うんだクドっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:240",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふー？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:241",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「すごい笑顔だ！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:242",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふーっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:243",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クド、こらっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:244",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "リキの腕をかいくぐって、背中を預ける格好になる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:245",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そのままリキの腕を肩越しに抱え込んだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:246",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「いちぷらすいちはーっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    }
+  ]
+}

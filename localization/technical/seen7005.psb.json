@@ -1,0 +1,1645 @@
+{
+  "format": 1,
+  "path": "PSP_GAME/USRDIR/SCR/seen7005.psb",
+  "source_sha256": "3879ec3bdf5f47cd99a1196aa363b09927eb31b59a4b1984c7a9cc90b571e494",
+  "records": [
+    {
+      "line_id": 0,
+      "offset": 1056,
+      "byte_budget": 20,
+      "source": "「やっぱりクドかな」",
+      "speaker_offset": 1083,
+      "speaker": "理樹",
+      "id": "seen7005:0"
+    },
+    {
+      "line_id": 1,
+      "offset": 1375,
+      "byte_budget": 10,
+      "source": "「わふ…」",
+      "speaker_offset": 1392,
+      "speaker": "クド",
+      "id": "seen7005:1"
+    },
+    {
+      "line_id": 2,
+      "offset": 1684,
+      "byte_budget": 24,
+      "source": "「まあ、そうでしょうね」",
+      "speaker_offset": 1715,
+      "speaker": "佳奈多",
+      "id": "seen7005:2"
+    },
+    {
+      "line_id": 3,
+      "offset": 1975,
+      "byte_budget": 80,
+      "source": "他の人たちと話すいい機会だったけど、やっぱりこういうイベントはクドと参加したい。",
+      "speaker_offset": 2062,
+      "speaker": "",
+      "id": "seen7005:3"
+    },
+    {
+      "line_id": 4,
+      "offset": 2104,
+      "byte_budget": 94,
+      "source": "リトルバスターズのみんなでやった時は三人一組だったし、二人っきりっていうのはちょっと楽しみだ。",
+      "speaker_offset": 2205,
+      "speaker": "",
+      "id": "seen7005:4"
+    },
+    {
+      "line_id": 5,
+      "offset": 2247,
+      "byte_budget": 26,
+      "source": "「それじゃ、行こうかクド」",
+      "speaker_offset": 2280,
+      "speaker": "理樹",
+      "id": "seen7005:5"
+    },
+    {
+      "line_id": 6,
+      "offset": 2326,
+      "byte_budget": 4,
+      "source": "…。",
+      "speaker_offset": 2337,
+      "speaker": "",
+      "id": "seen7005:6"
+    },
+    {
+      "line_id": 7,
+      "offset": 2379,
+      "byte_budget": 12,
+      "source": "「…あれ？」",
+      "speaker_offset": 2398,
+      "speaker": "理樹",
+      "id": "seen7005:7"
+    },
+    {
+      "line_id": 8,
+      "offset": 2444,
+      "byte_budget": 12,
+      "source": "返事がない。",
+      "speaker_offset": 2463,
+      "speaker": "",
+      "id": "seen7005:8"
+    },
+    {
+      "line_id": 9,
+      "offset": 2752,
+      "byte_budget": 30,
+      "source": "「あー…直枝くん、あっち見て」",
+      "speaker_offset": 2789,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7005:9"
+    },
+    {
+      "line_id": 10,
+      "offset": 2845,
+      "byte_budget": 8,
+      "source": "「え？」",
+      "speaker_offset": 2860,
+      "speaker": "理樹",
+      "id": "seen7005:10"
+    },
+    {
+      "line_id": 11,
+      "offset": 3198,
+      "byte_budget": 32,
+      "source": "部長の指さす方に視線を向けると。",
+      "speaker_offset": 3237,
+      "speaker": "",
+      "id": "seen7005:11"
+    },
+    {
+      "line_id": 12,
+      "offset": 3311,
+      "byte_budget": 56,
+      "source": "「すみませーん。やっぱり、暗いのも怖いのも嫌なのです！」",
+      "speaker_offset": 3374,
+      "speaker": "クド",
+      "id": "seen7005:12"
+    },
+    {
+      "line_id": 13,
+      "offset": 3420,
+      "byte_budget": 34,
+      "source": "寮に向かって走るクドの姿が見えた。",
+      "speaker_offset": 3461,
+      "speaker": "",
+      "id": "seen7005:13"
+    },
+    {
+      "line_id": 14,
+      "offset": 3829,
+      "byte_budget": 18,
+      "source": "「クドリャフカ…」",
+      "speaker_offset": 3854,
+      "speaker": "佳奈多",
+      "id": "seen7005:14"
+    },
+    {
+      "line_id": 15,
+      "offset": 4114,
+      "byte_budget": 22,
+      "source": "…ちょっとショックだ。",
+      "speaker_offset": 4143,
+      "speaker": "",
+      "id": "seen7005:15"
+    },
+    {
+      "line_id": 16,
+      "offset": 4434,
+      "byte_budget": 30,
+      "source": "「待ちなさい！　リャーチカ！」",
+      "speaker_offset": 4471,
+      "speaker": "氷室",
+      "id": "seen7005:16"
+    },
+    {
+      "line_id": 17,
+      "offset": 4549,
+      "byte_budget": 44,
+      "source": "「気持ちはわかるけど、不正は許されないわね」",
+      "speaker_offset": 4600,
+      "speaker": "佳奈多",
+      "id": "seen7005:17"
+    },
+    {
+      "line_id": 18,
+      "offset": 4860,
+      "byte_budget": 32,
+      "source": "氷室さんと二木さんがクドを追う。",
+      "speaker_offset": 4899,
+      "speaker": "",
+      "id": "seen7005:18"
+    },
+    {
+      "line_id": 19,
+      "offset": 4941,
+      "byte_budget": 14,
+      "source": "「ストレルカ」",
+      "speaker_offset": 4962,
+      "speaker": "理樹",
+      "id": "seen7005:19"
+    },
+    {
+      "line_id": 20,
+      "offset": 5254,
+      "byte_budget": 16,
+      "source": "「おおすみさん」",
+      "speaker_offset": 5277,
+      "speaker": "有月",
+      "id": "seen7005:20"
+    },
+    {
+      "line_id": 21,
+      "offset": 5573,
+      "byte_budget": 26,
+      "source": "二匹がヴォフと返事をする。",
+      "speaker_offset": 5606,
+      "speaker": "",
+      "id": "seen7005:21"
+    },
+    {
+      "line_id": 22,
+      "offset": 5648,
+      "byte_budget": 28,
+      "source": "「二人を手伝ってきてあげて」",
+      "speaker_offset": 5683,
+      "speaker": "理樹",
+      "id": "seen7005:22"
+    },
+    {
+      "line_id": 23,
+      "offset": 5767,
+      "byte_budget": 48,
+      "source": "もう一度返事をすると、クドの元へと駆けていった。",
+      "speaker_offset": 5822,
+      "speaker": "",
+      "id": "seen7005:23"
+    },
+    {
+      "line_id": 24,
+      "offset": 6729,
+      "byte_budget": 36,
+      "source": "「ほらリャーチカ、覚悟を決めなさい」",
+      "speaker_offset": 6772,
+      "speaker": "氷室",
+      "id": "seen7005:24"
+    },
+    {
+      "line_id": 25,
+      "offset": 6850,
+      "byte_budget": 48,
+      "source": "「恨むのなら、あなたを指名した直枝を恨みなさい」",
+      "speaker_offset": 6905,
+      "speaker": "佳奈多",
+      "id": "seen7005:25"
+    },
+    {
+      "line_id": 26,
+      "offset": 7199,
+      "byte_budget": 12,
+      "source": "「わふぅ…」",
+      "speaker_offset": 7218,
+      "speaker": "クド",
+      "id": "seen7005:26"
+    },
+    {
+      "line_id": 27,
+      "offset": 7264,
+      "byte_budget": 60,
+      "source": "数分後、氷室さんと二木さんに両腕を捕まれたクドが帰ってきた。",
+      "speaker_offset": 7331,
+      "speaker": "",
+      "id": "seen7005:27"
+    },
+    {
+      "line_id": 28,
+      "offset": 7373,
+      "byte_budget": 32,
+      "source": "まるで捕らわれた宇宙人みたいだ。",
+      "speaker_offset": 7412,
+      "speaker": "",
+      "id": "seen7005:28"
+    },
+    {
+      "line_id": 29,
+      "offset": 7701,
+      "byte_budget": 78,
+      "source": "「ねえリャーチカ、直枝くんが別の女の子と二人っきりで暗がりに行ってもいいの？」",
+      "speaker_offset": 7786,
+      "speaker": "氷室",
+      "id": "seen7005:29"
+    },
+    {
+      "line_id": 30,
+      "offset": 8079,
+      "byte_budget": 16,
+      "source": "「そ、それは…」",
+      "speaker_offset": 8102,
+      "speaker": "クド",
+      "id": "seen7005:30"
+    },
+    {
+      "line_id": 31,
+      "offset": 8394,
+      "byte_budget": 12,
+      "source": "「不安よね」",
+      "speaker_offset": 8413,
+      "speaker": "佳奈多",
+      "id": "seen7005:31"
+    },
+    {
+      "line_id": 32,
+      "offset": 8709,
+      "byte_budget": 18,
+      "source": "「はい…不安です」",
+      "speaker_offset": 8734,
+      "speaker": "クド",
+      "id": "seen7005:32"
+    },
+    {
+      "line_id": 33,
+      "offset": 8780,
+      "byte_budget": 34,
+      "source": "嫉妬してくれるのはちょっと嬉しい。",
+      "speaker_offset": 8821,
+      "speaker": "",
+      "id": "seen7005:33"
+    },
+    {
+      "line_id": 34,
+      "offset": 8863,
+      "byte_budget": 50,
+      "source": "でも、僕が好きな人はクドだけだから安心してほしい。",
+      "speaker_offset": 8920,
+      "speaker": "",
+      "id": "seen7005:34"
+    },
+    {
+      "line_id": 35,
+      "offset": 9209,
+      "byte_budget": 60,
+      "source": "「直枝くんはエッチだから、他の子に何するかわからないものね」",
+      "speaker_offset": 9276,
+      "speaker": "氷室",
+      "id": "seen7005:35"
+    },
+    {
+      "line_id": 36,
+      "offset": 9568,
+      "byte_budget": 8,
+      "source": "「はい」",
+      "speaker_offset": 9583,
+      "speaker": "クド",
+      "id": "seen7005:36"
+    },
+    {
+      "line_id": 37,
+      "offset": 9629,
+      "byte_budget": 52,
+      "source": "「ちょっと待って！　嫉妬してくれたんじゃないの！？」",
+      "speaker_offset": 9688,
+      "speaker": "理樹",
+      "id": "seen7005:37"
+    },
+    {
+      "line_id": 38,
+      "offset": 9734,
+      "byte_budget": 16,
+      "source": "すごく不名誉だ。",
+      "speaker_offset": 9757,
+      "speaker": "",
+      "id": "seen7005:38"
+    },
+    {
+      "line_id": 39,
+      "offset": 10045,
+      "byte_budget": 48,
+      "source": "「私も、一緒に入るとなると何をされるか不安です」",
+      "speaker_offset": 10100,
+      "speaker": "有月",
+      "id": "seen7005:39"
+    },
+    {
+      "line_id": 40,
+      "offset": 10146,
+      "byte_budget": 18,
+      "source": "「有月さんまで！」",
+      "speaker_offset": 10171,
+      "speaker": "理樹",
+      "id": "seen7005:40"
+    },
+    {
+      "line_id": 41,
+      "offset": 10464,
+      "byte_budget": 30,
+      "source": "「さて、どうするの能美さん？」",
+      "speaker_offset": 10501,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7005:41"
+    },
+    {
+      "line_id": 42,
+      "offset": 10804,
+      "byte_budget": 68,
+      "source": "「怖くても校舎の中に入るのか。それとも彼氏が犯罪者になっちゃうのか」",
+      "speaker_offset": 10879,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7005:42"
+    },
+    {
+      "line_id": 43,
+      "offset": 10935,
+      "byte_budget": 58,
+      "source": "「なんで僕が誰かに手を出すことが確定しているんですか！？」",
+      "speaker_offset": 11000,
+      "speaker": "理樹",
+      "id": "seen7005:43"
+    },
+    {
+      "line_id": 44,
+      "offset": 11293,
+      "byte_budget": 78,
+      "source": "「大丈夫よ。直枝くんが能美さん以外の子に変なことするなんて誰も思ってないわよ」",
+      "speaker_offset": 11378,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7005:44"
+    },
+    {
+      "line_id": 45,
+      "offset": 11466,
+      "byte_budget": 40,
+      "source": "「能美さんをたきつける為に言ってるだけ」",
+      "speaker_offset": 11513,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7005:45"
+    },
+    {
+      "line_id": 46,
+      "offset": 11569,
+      "byte_budget": 20,
+      "source": "だったらいいけど…。",
+      "speaker_offset": 11596,
+      "speaker": "",
+      "id": "seen7005:46"
+    },
+    {
+      "line_id": 47,
+      "offset": 11884,
+      "byte_budget": 36,
+      "source": "「わ、わかりました…校舎に入ります」",
+      "speaker_offset": 11927,
+      "speaker": "クド",
+      "id": "seen7005:47"
+    },
+    {
+      "line_id": 48,
+      "offset": 12219,
+      "byte_budget": 50,
+      "source": "「リキを、くりみなるにさせるわけにはいきません！」",
+      "speaker_offset": 12276,
+      "speaker": "クド",
+      "id": "seen7005:48"
+    },
+    {
+      "line_id": 49,
+      "offset": 12322,
+      "byte_budget": 6,
+      "source": "「…」",
+      "speaker_offset": 12335,
+      "speaker": "理樹",
+      "id": "seen7005:49"
+    },
+    {
+      "line_id": 50,
+      "offset": 12593,
+      "byte_budget": 42,
+      "source": "クドが来なくても、犯罪者になることはない。",
+      "speaker_offset": 12642,
+      "speaker": "",
+      "id": "seen7005:50"
+    },
+    {
+      "line_id": 51,
+      "offset": 12684,
+      "byte_budget": 64,
+      "source": "でも、それを言ったらクドは校舎に入らないだろうから否定できない。",
+      "speaker_offset": 12755,
+      "speaker": "",
+      "id": "seen7005:51"
+    },
+    {
+      "line_id": 52,
+      "offset": 12797,
+      "byte_budget": 18,
+      "source": "すごいジレンマだ。",
+      "speaker_offset": 12822,
+      "speaker": "",
+      "id": "seen7005:52"
+    },
+    {
+      "line_id": 53,
+      "offset": 12864,
+      "byte_budget": 24,
+      "source": "「うん…じゃあ行こうか」",
+      "speaker_offset": 12895,
+      "speaker": "理樹",
+      "id": "seen7005:53"
+    },
+    {
+      "line_id": 54,
+      "offset": 12941,
+      "byte_budget": 32,
+      "source": "苦笑いしながらクドに声をかける。",
+      "speaker_offset": 12980,
+      "speaker": "",
+      "id": "seen7005:54"
+    },
+    {
+      "line_id": 55,
+      "offset": 13269,
+      "byte_budget": 40,
+      "source": "「はい。怖いですけど、リキのためです！」",
+      "speaker_offset": 13316,
+      "speaker": "クド",
+      "id": "seen7005:55"
+    },
+    {
+      "line_id": 56,
+      "offset": 13362,
+      "byte_budget": 26,
+      "source": "クドがコブシをぐっと握る。",
+      "speaker_offset": 13395,
+      "speaker": "",
+      "id": "seen7005:56"
+    },
+    {
+      "line_id": 57,
+      "offset": 13437,
+      "byte_budget": 34,
+      "source": "なんか、すごく不名誉なんだけど…。",
+      "speaker_offset": 13478,
+      "speaker": "",
+      "id": "seen7005:57"
+    },
+    {
+      "line_id": 58,
+      "offset": 14157,
+      "byte_budget": 32,
+      "source": "真っ暗な校舎内に足を踏み入れる。",
+      "speaker_offset": 14196,
+      "speaker": "",
+      "id": "seen7005:58"
+    },
+    {
+      "line_id": 59,
+      "offset": 14238,
+      "byte_budget": 78,
+      "source": "生徒のいない校舎は信じられないくらい静かで、シーンという音が聞こえてきそうだ。",
+      "speaker_offset": 14323,
+      "speaker": "",
+      "id": "seen7005:59"
+    },
+    {
+      "line_id": 60,
+      "offset": 14365,
+      "byte_budget": 18,
+      "source": "…矛盾してるけど。",
+      "speaker_offset": 14390,
+      "speaker": "",
+      "id": "seen7005:60"
+    },
+    {
+      "line_id": 61,
+      "offset": 14432,
+      "byte_budget": 20,
+      "source": "さて、まずは教室だ。",
+      "speaker_offset": 14459,
+      "speaker": "",
+      "id": "seen7005:61"
+    },
+    {
+      "line_id": 62,
+      "offset": 14501,
+      "byte_budget": 32,
+      "source": "指示に従って一つ目の教室に入る。",
+      "speaker_offset": 14540,
+      "speaker": "",
+      "id": "seen7005:62"
+    },
+    {
+      "line_id": 63,
+      "offset": 15164,
+      "byte_budget": 34,
+      "source": "「こう暗いと、なんだか不気味だね」",
+      "speaker_offset": 15205,
+      "speaker": "理樹",
+      "id": "seen7005:63"
+    },
+    {
+      "line_id": 64,
+      "offset": 15497,
+      "byte_budget": 46,
+      "source": "「わふー！　何も見えません！　聞こえません！」",
+      "speaker_offset": 15550,
+      "speaker": "クド",
+      "id": "seen7005:64"
+    },
+    {
+      "line_id": 65,
+      "offset": 15596,
+      "byte_budget": 28,
+      "source": "目をつぶって耳も塞いでいる。",
+      "speaker_offset": 15631,
+      "speaker": "",
+      "id": "seen7005:65"
+    },
+    {
+      "line_id": 66,
+      "offset": 15673,
+      "byte_budget": 12,
+      "source": "危ないなぁ。",
+      "speaker_offset": 15692,
+      "speaker": "",
+      "id": "seen7005:66"
+    },
+    {
+      "line_id": 68,
+      "offset": 16107,
+      "byte_budget": 52,
+      "source": "「こうすれば、何も怖く――わふぅぅぅぅぅぅぅぅ！？」",
+      "speaker_offset": 16166,
+      "speaker": "クド",
+      "id": "seen7005:68"
+    },
+    {
+      "line_id": 69,
+      "offset": 16212,
+      "byte_budget": 26,
+      "source": "「え！？　どうしたの！？」",
+      "speaker_offset": 16245,
+      "speaker": "理樹",
+      "id": "seen7005:69"
+    },
+    {
+      "line_id": 70,
+      "offset": 16538,
+      "byte_budget": 72,
+      "source": "「な、なんだかヌルッとしてぷるんとしてこーるどなものが私に触れました！」",
+      "speaker_offset": 16617,
+      "speaker": "クド",
+      "id": "seen7005:70"
+    },
+    {
+      "line_id": 71,
+      "offset": 16663,
+      "byte_budget": 18,
+      "source": "クドを見てみると。",
+      "speaker_offset": 16688,
+      "speaker": "",
+      "id": "seen7005:71"
+    },
+    {
+      "line_id": 72,
+      "offset": 16942,
+      "byte_budget": 6,
+      "source": "「…」",
+      "speaker_offset": 16955,
+      "speaker": "理樹",
+      "id": "seen7005:72"
+    },
+    {
+      "line_id": 73,
+      "offset": 17001,
+      "byte_budget": 16,
+      "source": "…コンニャクだ。",
+      "speaker_offset": 17024,
+      "speaker": "",
+      "id": "seen7005:73"
+    },
+    {
+      "line_id": 74,
+      "offset": 17066,
+      "byte_budget": 28,
+      "source": "「クド、これコンニャクだよ」",
+      "speaker_offset": 17101,
+      "speaker": "理樹",
+      "id": "seen7005:74"
+    },
+    {
+      "line_id": 75,
+      "offset": 17393,
+      "byte_budget": 78,
+      "source": "「わふぅぅぅぅーーーーー！　こ、コンニャクのごーすとに呪われてしまいました！」",
+      "speaker_offset": 17478,
+      "speaker": "クド",
+      "id": "seen7005:75"
+    },
+    {
+      "line_id": 76,
+      "offset": 17524,
+      "byte_budget": 24,
+      "source": "「いや、そうじゃなくて」",
+      "speaker_offset": 17555,
+      "speaker": "理樹",
+      "id": "seen7005:76"
+    },
+    {
+      "line_id": 77,
+      "offset": 17813,
+      "byte_budget": 18,
+      "source": "次の教室に向かう。",
+      "speaker_offset": 17838,
+      "speaker": "",
+      "id": "seen7005:77"
+    },
+    {
+      "line_id": 78,
+      "offset": 18462,
+      "byte_budget": 18,
+      "source": "「次は音楽室だね」",
+      "speaker_offset": 18487,
+      "speaker": "理樹",
+      "id": "seen7005:78"
+    },
+    {
+      "line_id": 79,
+      "offset": 18779,
+      "byte_budget": 50,
+      "source": "「わふううううう、かえりたいです、もういやです…」",
+      "speaker_offset": 18836,
+      "speaker": "クド",
+      "id": "seen7005:79"
+    },
+    {
+      "line_id": 80,
+      "offset": 18882,
+      "byte_budget": 34,
+      "source": "「写真の目が光ったりするのかな？」",
+      "speaker_offset": 18923,
+      "speaker": "理樹",
+      "id": "seen7005:80"
+    },
+    {
+      "line_id": 81,
+      "offset": 19216,
+      "byte_budget": 34,
+      "source": "「な、なんてことを言うんですか！」",
+      "speaker_offset": 19257,
+      "speaker": "クド",
+      "id": "seen7005:81"
+    },
+    {
+      "line_id": 82,
+      "offset": 19515,
+      "byte_budget": 56,
+      "source": "音楽室に入ると、クドは写真を警戒しながら奥の方へと進む。",
+      "speaker_offset": 19578,
+      "speaker": "",
+      "id": "seen7005:82"
+    },
+    {
+      "line_id": 83,
+      "offset": 19866,
+      "byte_budget": 64,
+      "source": "「わ、私はこの下に隠れていますので、終わったら教えてください！」",
+      "speaker_offset": 19937,
+      "speaker": "クド",
+      "id": "seen7005:83"
+    },
+    {
+      "line_id": 84,
+      "offset": 19983,
+      "byte_budget": 16,
+      "source": "「まあいいけど」",
+      "speaker_offset": 20006,
+      "speaker": "理樹",
+      "id": "seen7005:84"
+    },
+    {
+      "line_id": 85,
+      "offset": 20264,
+      "byte_budget": 30,
+      "source": "ピアノの下に隠れてしまうクド。",
+      "speaker_offset": 20301,
+      "speaker": "",
+      "id": "seen7005:85"
+    },
+    {
+      "line_id": 86,
+      "offset": 20419,
+      "byte_budget": 10,
+      "source": "「うわ！」",
+      "speaker_offset": 20436,
+      "speaker": "理樹",
+      "id": "seen7005:86"
+    },
+    {
+      "line_id": 87,
+      "offset": 20482,
+      "byte_budget": 28,
+      "source": "急にピアノの音が鳴りだした。",
+      "speaker_offset": 20517,
+      "speaker": "",
+      "id": "seen7005:87"
+    },
+    {
+      "line_id": 88,
+      "offset": 20591,
+      "byte_budget": 38,
+      "source": "「わふうぅぅぅぅぅぅぅぅぅぅぅぅ！？」",
+      "speaker_offset": 20636,
+      "speaker": "クド",
+      "id": "seen7005:88"
+    },
+    {
+      "line_id": 89,
+      "offset": 20707,
+      "byte_budget": 8,
+      "source": "ゴイン！",
+      "speaker_offset": 20722,
+      "speaker": "",
+      "id": "seen7005:89"
+    },
+    {
+      "line_id": 90,
+      "offset": 20796,
+      "byte_budget": 14,
+      "source": "「あうちっ！」",
+      "speaker_offset": 20817,
+      "speaker": "クド",
+      "id": "seen7005:90"
+    },
+    {
+      "line_id": 91,
+      "offset": 20863,
+      "byte_budget": 68,
+      "source": "どうやら、びっくりして立ち上がった結果、ピアノで頭を強打したらしい。",
+      "speaker_offset": 20938,
+      "speaker": "",
+      "id": "seen7005:91"
+    },
+    {
+      "line_id": 92,
+      "offset": 21243,
+      "byte_budget": 18,
+      "source": "「い、痛いです…」",
+      "speaker_offset": 21268,
+      "speaker": "クド",
+      "id": "seen7005:92"
+    },
+    {
+      "line_id": 93,
+      "offset": 21314,
+      "byte_budget": 34,
+      "source": "ピアノの下から這い出してくるクド。",
+      "speaker_offset": 21355,
+      "speaker": "",
+      "id": "seen7005:93"
+    },
+    {
+      "line_id": 94,
+      "offset": 21642,
+      "byte_budget": 62,
+      "source": "そしてそれに続いて、血まみれのベートーヴェンが這い出してきた。",
+      "speaker_offset": 21711,
+      "speaker": "",
+      "id": "seen7005:94"
+    },
+    {
+      "line_id": 95,
+      "offset": 21753,
+      "byte_budget": 38,
+      "source": "生徒だろうけどかなり気合が入っている。",
+      "speaker_offset": 21798,
+      "speaker": "",
+      "id": "seen7005:95"
+    },
+    {
+      "line_id": 96,
+      "offset": 21840,
+      "byte_budget": 22,
+      "source": "「クド！　後ろ後ろ！」",
+      "speaker_offset": 21869,
+      "speaker": "理樹",
+      "id": "seen7005:96"
+    },
+    {
+      "line_id": 97,
+      "offset": 22179,
+      "byte_budget": 78,
+      "source": "「わふぅぅぅぅぅ！　なんですか！　誰ですか！　どうして血まみれなのですか！？」",
+      "speaker_offset": 22264,
+      "speaker": "クド",
+      "id": "seen7005:97"
+    },
+    {
+      "line_id": 98,
+      "offset": 22522,
+      "byte_budget": 58,
+      "source": "ベートーヴェンは、頭を打ったクドを心配そうに見つめている。",
+      "speaker_offset": 22587,
+      "speaker": "",
+      "id": "seen7005:98"
+    },
+    {
+      "line_id": 99,
+      "offset": 22629,
+      "byte_budget": 68,
+      "source": "どちらかっていうと、血まみれになってるキミの方を心配するべきだろう。",
+      "speaker_offset": 22704,
+      "speaker": "",
+      "id": "seen7005:99"
+    },
+    {
+      "line_id": 100,
+      "offset": 22993,
+      "byte_budget": 30,
+      "source": "「は、早く次に行きましょう！」",
+      "speaker_offset": 23030,
+      "speaker": "クド",
+      "id": "seen7005:100"
+    },
+    {
+      "line_id": 101,
+      "offset": 23076,
+      "byte_budget": 20,
+      "source": "「うん、わかったよ」",
+      "speaker_offset": 23103,
+      "speaker": "理樹",
+      "id": "seen7005:101"
+    },
+    {
+      "line_id": 102,
+      "offset": 23361,
+      "byte_budget": 56,
+      "source": "ピアノの方を見ると、ベートーヴェンがぺこりと頭を下げた。",
+      "speaker_offset": 23424,
+      "speaker": "",
+      "id": "seen7005:102"
+    },
+    {
+      "line_id": 103,
+      "offset": 23466,
+      "byte_budget": 16,
+      "source": "律儀な音楽家だ。",
+      "speaker_offset": 23489,
+      "speaker": "",
+      "id": "seen7005:103"
+    },
+    {
+      "line_id": 104,
+      "offset": 24113,
+      "byte_budget": 14,
+      "source": "次は図書室だ。",
+      "speaker_offset": 24134,
+      "speaker": "",
+      "id": "seen7005:104"
+    },
+    {
+      "line_id": 105,
+      "offset": 26027,
+      "byte_budget": 26,
+      "source": "「うわっ！　今度は何だ？」",
+      "speaker_offset": 26060,
+      "speaker": "理樹",
+      "id": "seen7005:105"
+    },
+    {
+      "line_id": 106,
+      "offset": 27957,
+      "byte_budget": 52,
+      "source": "辺りからミシミシと音が聞こえ、照明が何度も点滅する。",
+      "speaker_offset": 28016,
+      "speaker": "",
+      "id": "seen7005:106"
+    },
+    {
+      "line_id": 107,
+      "offset": 28058,
+      "byte_budget": 28,
+      "source": "これはたぶん、ラップ現象だ。",
+      "speaker_offset": 28093,
+      "speaker": "",
+      "id": "seen7005:107"
+    },
+    {
+      "line_id": 108,
+      "offset": 28382,
+      "byte_budget": 14,
+      "source": "「リ、リキィ」",
+      "speaker_offset": 28403,
+      "speaker": "クド",
+      "id": "seen7005:108"
+    },
+    {
+      "line_id": 109,
+      "offset": 28661,
+      "byte_budget": 26,
+      "source": "クドが僕に抱き付いてくる。",
+      "speaker_offset": 28694,
+      "speaker": "",
+      "id": "seen7005:109"
+    },
+    {
+      "line_id": 110,
+      "offset": 28736,
+      "byte_budget": 42,
+      "source": "やっと恋人同士のキモ試しらしくなってきた。",
+      "speaker_offset": 28785,
+      "speaker": "",
+      "id": "seen7005:110"
+    },
+    {
+      "line_id": 111,
+      "offset": 28827,
+      "byte_budget": 22,
+      "source": "「クド、大丈夫だから」",
+      "speaker_offset": 28856,
+      "speaker": "理樹",
+      "id": "seen7005:111"
+    },
+    {
+      "line_id": 112,
+      "offset": 29149,
+      "byte_budget": 54,
+      "source": "「こわいですこわいです！　リキ私を離さないでください」",
+      "speaker_offset": 29210,
+      "speaker": "クド",
+      "id": "seen7005:112"
+    },
+    {
+      "line_id": 113,
+      "offset": 29256,
+      "byte_budget": 20,
+      "source": "「うん、わかったよ」",
+      "speaker_offset": 29283,
+      "speaker": "理樹",
+      "id": "seen7005:113"
+    },
+    {
+      "line_id": 114,
+      "offset": 29361,
+      "byte_budget": 34,
+      "source": "「帰りたいです！　帰りたいです！」",
+      "speaker_offset": 29402,
+      "speaker": "クド",
+      "id": "seen7005:114"
+    },
+    {
+      "line_id": 115,
+      "offset": 29695,
+      "byte_budget": 92,
+      "source": "「帰してください！　帰してください！　帰してください！　帰してください！　帰してください！」",
+      "speaker_offset": 29794,
+      "speaker": "クド",
+      "id": "seen7005:115"
+    },
+    {
+      "line_id": 116,
+      "offset": 29872,
+      "byte_budget": 146,
+      "source": "「帰してください！　帰してください！　帰してください！　帰してください！　帰してください！　帰してください！　帰してください！　帰してください！」",
+      "speaker_offset": 30025,
+      "speaker": "クド",
+      "id": "seen7005:116"
+    },
+    {
+      "line_id": 117,
+      "offset": 30071,
+      "byte_budget": 10,
+      "source": "「クド？」",
+      "speaker_offset": 30088,
+      "speaker": "理樹",
+      "id": "seen7005:117"
+    },
+    {
+      "line_id": 118,
+      "offset": 30381,
+      "byte_budget": 102,
+      "source": "「離しちゃだめです！　離しちゃだめです！　離しちゃだめです！　離しちゃだめです！　離しちゃだめです！」",
+      "speaker_offset": 30490,
+      "speaker": "クド",
+      "id": "seen7005:118"
+    },
+    {
+      "line_id": 119,
+      "offset": 30568,
+      "byte_budget": 142,
+      "source": "「離しちゃだめです！　離しちゃだめです！　離しちゃだめです！　離しちゃだめです！　離しちゃだめです！　離しちゃだめです！　離しちゃだめです！」",
+      "speaker_offset": 30717,
+      "speaker": "クド",
+      "id": "seen7005:119"
+    },
+    {
+      "line_id": 120,
+      "offset": 30763,
+      "byte_budget": 16,
+      "source": "「いや…あの？」",
+      "speaker_offset": 30786,
+      "speaker": "理樹",
+      "id": "seen7005:120"
+    },
+    {
+      "line_id": 121,
+      "offset": 31079,
+      "byte_budget": 146,
+      "source": "「もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です」",
+      "speaker_offset": 31232,
+      "speaker": "クド",
+      "id": "seen7005:121"
+    },
+    {
+      "line_id": 122,
+      "offset": 31310,
+      "byte_budget": 126,
+      "source": "「もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です――」",
+      "speaker_offset": 31443,
+      "speaker": "クド",
+      "id": "seen7005:122"
+    },
+    {
+      "line_id": 123,
+      "offset": 31489,
+      "byte_budget": 26,
+      "source": "「もうクドの方が怖いよ！」",
+      "speaker_offset": 31522,
+      "speaker": "理樹",
+      "id": "seen7005:123"
+    },
+    {
+      "line_id": 124,
+      "offset": 31780,
+      "byte_budget": 24,
+      "source": "僕達は図書室を後にした。",
+      "speaker_offset": 31811,
+      "speaker": "",
+      "id": "seen7005:124"
+    },
+    {
+      "line_id": 125,
+      "offset": 32435,
+      "byte_budget": 22,
+      "source": "「あとは戻るだけだね」",
+      "speaker_offset": 32464,
+      "speaker": "理樹",
+      "id": "seen7005:125"
+    },
+    {
+      "line_id": 126,
+      "offset": 32756,
+      "byte_budget": 32,
+      "source": "「こわいですーこわかったですー」",
+      "speaker_offset": 32795,
+      "speaker": "クド",
+      "id": "seen7005:126"
+    },
+    {
+      "line_id": 127,
+      "offset": 32841,
+      "byte_budget": 48,
+      "source": "よほどの恐怖だったのか、口調がまだおぼつかない。",
+      "speaker_offset": 32896,
+      "speaker": "",
+      "id": "seen7005:127"
+    },
+    {
+      "line_id": 128,
+      "offset": 32938,
+      "byte_budget": 54,
+      "source": "「もしかしたら、帰りのルートに何かあるかもしれないよ」",
+      "speaker_offset": 32999,
+      "speaker": "理樹",
+      "id": "seen7005:128"
+    },
+    {
+      "line_id": 129,
+      "offset": 33292,
+      "byte_budget": 12,
+      "source": "「わふっ！」",
+      "speaker_offset": 33311,
+      "speaker": "クド",
+      "id": "seen7005:129"
+    },
+    {
+      "line_id": 130,
+      "offset": 33357,
+      "byte_budget": 30,
+      "source": "クドが僕にギュッとしがみつく。",
+      "speaker_offset": 33394,
+      "speaker": "",
+      "id": "seen7005:130"
+    },
+    {
+      "line_id": 131,
+      "offset": 33436,
+      "byte_budget": 14,
+      "source": "「大丈夫だよ」",
+      "speaker_offset": 33457,
+      "speaker": "理樹",
+      "id": "seen7005:131"
+    },
+    {
+      "line_id": 132,
+      "offset": 33750,
+      "byte_budget": 58,
+      "source": "「あの、リキ？　私とくっつきたくて脅かしたりしてますか？」",
+      "speaker_offset": 33815,
+      "speaker": "クド",
+      "id": "seen7005:132"
+    },
+    {
+      "line_id": 133,
+      "offset": 33861,
+      "byte_budget": 20,
+      "source": "「…ちょっとだけね」",
+      "speaker_offset": 33888,
+      "speaker": "理樹",
+      "id": "seen7005:133"
+    },
+    {
+      "line_id": 134,
+      "offset": 34181,
+      "byte_budget": 40,
+      "source": "「わふぅ～。そんな意地悪やめてください」",
+      "speaker_offset": 34228,
+      "speaker": "クド",
+      "id": "seen7005:134"
+    },
+    {
+      "line_id": 135,
+      "offset": 34274,
+      "byte_budget": 16,
+      "source": "「ごめんごめん」",
+      "speaker_offset": 34297,
+      "speaker": "理樹",
+      "id": "seen7005:135"
+    },
+    {
+      "line_id": 136,
+      "offset": 34555,
+      "byte_budget": 48,
+      "source": "クドはいったん僕から離れると、改めて寄り添った。",
+      "speaker_offset": 34610,
+      "speaker": "",
+      "id": "seen7005:136"
+    },
+    {
+      "line_id": 137,
+      "offset": 34898,
+      "byte_budget": 46,
+      "source": "「怖がらなくても、私はリキにくっつきますから」",
+      "speaker_offset": 34951,
+      "speaker": "クド",
+      "id": "seen7005:137"
+    },
+    {
+      "line_id": 138,
+      "offset": 34997,
+      "byte_budget": 6,
+      "source": "「…」",
+      "speaker_offset": 35010,
+      "speaker": "理樹",
+      "id": "seen7005:138"
+    },
+    {
+      "line_id": 139,
+      "offset": 35056,
+      "byte_budget": 20,
+      "source": "なんとも照れくさい。",
+      "speaker_offset": 35083,
+      "speaker": "",
+      "id": "seen7005:139"
+    },
+    {
+      "line_id": 140,
+      "offset": 35125,
+      "byte_budget": 34,
+      "source": "でも、悪い気なんて全然しなかった。",
+      "speaker_offset": 35166,
+      "speaker": "",
+      "id": "seen7005:140"
+    },
+    {
+      "line_id": 141,
+      "offset": 35420,
+      "byte_budget": 18,
+      "source": "「ん？　あれって」",
+      "speaker_offset": 35445,
+      "speaker": "理樹",
+      "id": "seen7005:141"
+    },
+    {
+      "line_id": 142,
+      "offset": 35737,
+      "byte_budget": 40,
+      "source": "「わふ？　ま、また脅かしてるんですか？」",
+      "speaker_offset": 35784,
+      "speaker": "クド",
+      "id": "seen7005:142"
+    },
+    {
+      "line_id": 143,
+      "offset": 35830,
+      "byte_budget": 36,
+      "source": "「ううん、あそこ…椎菜ちゃんかな？」",
+      "speaker_offset": 35873,
+      "speaker": "理樹",
+      "id": "seen7005:143"
+    },
+    {
+      "line_id": 144,
+      "offset": 36165,
+      "byte_budget": 20,
+      "source": "「椎菜さんですか？」",
+      "speaker_offset": 36192,
+      "speaker": "クド",
+      "id": "seen7005:144"
+    },
+    {
+      "line_id": 145,
+      "offset": 36238,
+      "byte_budget": 48,
+      "source": "「今、子供が走って行ったように見えたんですけど」",
+      "speaker_offset": 36293,
+      "speaker": "理樹",
+      "id": "seen7005:145"
+    },
+    {
+      "line_id": 146,
+      "offset": 36551,
+      "byte_budget": 48,
+      "source": "目を凝らすと、遠くの廊下の角を子供が走っていく。",
+      "speaker_offset": 36606,
+      "speaker": "",
+      "id": "seen7005:146"
+    },
+    {
+      "line_id": 147,
+      "offset": 36894,
+      "byte_budget": 38,
+      "source": "「迷い込んでしまわれたのでしょうか？」",
+      "speaker_offset": 36939,
+      "speaker": "クド",
+      "id": "seen7005:147"
+    },
+    {
+      "line_id": 148,
+      "offset": 36985,
+      "byte_budget": 18,
+      "source": "「かもしれないね」",
+      "speaker_offset": 37010,
+      "speaker": "理樹",
+      "id": "seen7005:148"
+    },
+    {
+      "line_id": 149,
+      "offset": 37302,
+      "byte_budget": 42,
+      "source": "「では、出口まで連れて行ってあげましょう」",
+      "speaker_offset": 37351,
+      "speaker": "クド",
+      "id": "seen7005:149"
+    },
+    {
+      "line_id": 150,
+      "offset": 37397,
+      "byte_budget": 12,
+      "source": "「そうだね」",
+      "speaker_offset": 37416,
+      "speaker": "理樹",
+      "id": "seen7005:150"
+    },
+    {
+      "line_id": 151,
+      "offset": 37752,
+      "byte_budget": 30,
+      "source": "椎菜ちゃんを追って廊下を走る。",
+      "speaker_offset": 37789,
+      "speaker": "",
+      "id": "seen7005:151"
+    },
+    {
+      "line_id": 152,
+      "offset": 37831,
+      "byte_budget": 38,
+      "source": "そして、彼女が曲がった角に辿り着くと。",
+      "speaker_offset": 37876,
+      "speaker": "",
+      "id": "seen7005:152"
+    },
+    {
+      "line_id": 153,
+      "offset": 38456,
+      "byte_budget": 10,
+      "source": "「わふ？」",
+      "speaker_offset": 38473,
+      "speaker": "クド",
+      "id": "seen7005:153"
+    },
+    {
+      "line_id": 154,
+      "offset": 38519,
+      "byte_budget": 10,
+      "source": "「あれ？」",
+      "speaker_offset": 38536,
+      "speaker": "理樹",
+      "id": "seen7005:154"
+    },
+    {
+      "line_id": 155,
+      "offset": 38828,
+      "byte_budget": 16,
+      "source": "「いませんね？」",
+      "speaker_offset": 38851,
+      "speaker": "クド",
+      "id": "seen7005:155"
+    },
+    {
+      "line_id": 156,
+      "offset": 38897,
+      "byte_budget": 26,
+      "source": "「どこに行ったんだろう？」",
+      "speaker_offset": 38930,
+      "speaker": "理樹",
+      "id": "seen7005:156"
+    },
+    {
+      "line_id": 157,
+      "offset": 39222,
+      "byte_budget": 36,
+      "source": "「とりあえず、戻ってみましょうか？」",
+      "speaker_offset": 39265,
+      "speaker": "クド",
+      "id": "seen7005:157"
+    },
+    {
+      "line_id": 158,
+      "offset": 39311,
+      "byte_budget": 12,
+      "source": "「そうだね」",
+      "speaker_offset": 39330,
+      "speaker": "理樹",
+      "id": "seen7005:158"
+    },
+    {
+      "line_id": 159,
+      "offset": 39588,
+      "byte_budget": 32,
+      "source": "こうして僕たちは校舎を後にした。",
+      "speaker_offset": 39627,
+      "speaker": "",
+      "id": "seen7005:159"
+    },
+    {
+      "line_id": 160,
+      "offset": 40553,
+      "byte_budget": 22,
+      "source": "「おかえりー二人とも」",
+      "speaker_offset": 40582,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7005:160"
+    },
+    {
+      "line_id": 161,
+      "offset": 40638,
+      "byte_budget": 22,
+      "source": "「ただいま戻りました」",
+      "speaker_offset": 40667,
+      "speaker": "理樹",
+      "id": "seen7005:161"
+    },
+    {
+      "line_id": 162,
+      "offset": 40960,
+      "byte_budget": 16,
+      "source": "「どうだった？」",
+      "speaker_offset": 40983,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7005:162"
+    },
+    {
+      "line_id": 163,
+      "offset": 41286,
+      "byte_budget": 42,
+      "source": "「ものすごく、ものすごく怖かったのです！」",
+      "speaker_offset": 41335,
+      "speaker": "クド",
+      "id": "seen7005:163"
+    },
+    {
+      "line_id": 164,
+      "offset": 41628,
+      "byte_budget": 18,
+      "source": "「そ、そんなに？」",
+      "speaker_offset": 41653,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7005:164"
+    },
+    {
+      "line_id": 165,
+      "offset": 41709,
+      "byte_budget": 34,
+      "source": "「まあ、クドからすればって話です」",
+      "speaker_offset": 41750,
+      "speaker": "理樹",
+      "id": "seen7005:165"
+    },
+    {
+      "line_id": 166,
+      "offset": 41796,
+      "byte_budget": 36,
+      "source": "そこまで怖い仕掛けもなかったしなぁ。",
+      "speaker_offset": 41839,
+      "speaker": "",
+      "id": "seen7005:166"
+    },
+    {
+      "line_id": 167,
+      "offset": 42093,
+      "byte_budget": 44,
+      "source": "「あ、そういえば椎菜ちゃんは戻ってきてる？」",
+      "speaker_offset": 42144,
+      "speaker": "理樹",
+      "id": "seen7005:167"
+    },
+    {
+      "line_id": 168,
+      "offset": 42436,
+      "byte_budget": 10,
+      "source": "「はい？」",
+      "speaker_offset": 42453,
+      "speaker": "有月",
+      "id": "seen7005:168"
+    },
+    {
+      "line_id": 169,
+      "offset": 42531,
+      "byte_budget": 30,
+      "source": "「えっと、何のことでしょう？」",
+      "speaker_offset": 42568,
+      "speaker": "有月",
+      "id": "seen7005:169"
+    },
+    {
+      "line_id": 170,
+      "offset": 42614,
+      "byte_budget": 44,
+      "source": "有月さんが心底不思議そうな顔を浮かべている。",
+      "speaker_offset": 42665,
+      "speaker": "",
+      "id": "seen7005:170"
+    },
+    {
+      "line_id": 171,
+      "offset": 42953,
+      "byte_budget": 46,
+      "source": "「あの…しぃならここでずっと寝てましたけど？」",
+      "speaker_offset": 43006,
+      "speaker": "有月",
+      "id": "seen7005:171"
+    },
+    {
+      "line_id": 172,
+      "offset": 43298,
+      "byte_budget": 56,
+      "source": "「わふ？　私たち、校内で子供が走ってるのを見たのですが」",
+      "speaker_offset": 43361,
+      "speaker": "クド",
+      "id": "seen7005:172"
+    },
+    {
+      "line_id": 173,
+      "offset": 43653,
+      "byte_budget": 30,
+      "source": "「ずっとここにいましたけど？」",
+      "speaker_offset": 43690,
+      "speaker": "有月",
+      "id": "seen7005:173"
+    },
+    {
+      "line_id": 174,
+      "offset": 43736,
+      "byte_budget": 32,
+      "source": "それじゃあ、僕達が見た子供って。",
+      "speaker_offset": 43775,
+      "speaker": "",
+      "id": "seen7005:174"
+    },
+    {
+      "line_id": 175,
+      "offset": 44366,
+      "byte_budget": 56,
+      "source": "「ちょっと！？　ストレルカもおおすみさんもどうしたの？」",
+      "speaker_offset": 44429,
+      "speaker": "氷室",
+      "id": "seen7005:175"
+    },
+    {
+      "line_id": 176,
+      "offset": 44733,
+      "byte_budget": 36,
+      "source": "二匹が僕達の近くに吠えかかっている。",
+      "speaker_offset": 44776,
+      "speaker": "",
+      "id": "seen7005:176"
+    },
+    {
+      "line_id": 177,
+      "offset": 44818,
+      "byte_budget": 4,
+      "source": "…。",
+      "speaker_offset": 44829,
+      "speaker": "",
+      "id": "seen7005:177"
+    },
+    {
+      "line_id": 178,
+      "offset": 44871,
+      "byte_budget": 40,
+      "source": "考えないようにした方がいいかもしれない。",
+      "speaker_offset": 44918,
+      "speaker": "",
+      "id": "seen7005:178"
+    },
+    {
+      "line_id": 179,
+      "offset": 45207,
+      "byte_budget": 28,
+      "source": "「か、解散にしましょうか？」",
+      "speaker_offset": 45242,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7005:179"
+    },
+    {
+      "line_id": 180,
+      "offset": 45544,
+      "byte_budget": 18,
+      "source": "「そ、そうですね」",
+      "speaker_offset": 45569,
+      "speaker": "佳奈多",
+      "id": "seen7005:180"
+    },
+    {
+      "line_id": 181,
+      "offset": 45617,
+      "byte_budget": 44,
+      "source": "「ぼ、僕たちの後ろに、何かいるんですかね？」",
+      "speaker_offset": 45668,
+      "speaker": "理樹",
+      "id": "seen7005:181"
+    },
+    {
+      "line_id": 182,
+      "offset": 46006,
+      "byte_budget": 56,
+      "source": "その後、クドの叫び声が学園中を包んだのは言うまでもない。",
+      "speaker_offset": 46069,
+      "speaker": "",
+      "id": "seen7005:182"
+    }
+  ]
+}

@@ -1,0 +1,6873 @@
+{
+  "format": 1,
+  "script": "seen4002_2.psb",
+  "messages": [
+    {
+      "id": "seen4002_2:0",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うう、今日も暑くなりそうだ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:1",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "まだ午前中の早い時間だというのに、もう暑さを感じる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:2",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぱんっ！",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:3",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「よしっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:4",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドが頬を叩いて、気合いを入れている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:5",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「今日の予定は、クド？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:6",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「資材を全て、上へ運ぶ予定です」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:7",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そっか。じゃ僕は警察署とか土木事務所へ行ってくるよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:8",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「…うー…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:9",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "白衣姿の氷室さんが、ふらふらと校舎から出てきた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:10",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「氷室さん、ぐっどもーにんぐです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:11",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「…あつい。ねむい。だるい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:12",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「夏バテですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:13",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そういうわけじゃないわ…ちょっと徹夜が響いてるだけよ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:14",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ふー…っ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:15",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふーっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:16",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんはクドにぐったりとのしかかる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:17",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「氷室さん？　だいじょうぶですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:18",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「うう、リャーチカがあったかい。冷えなさい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:19",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クドにそんな無茶な要求をしないでください」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:20",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「じゃリキ、私は行くのです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:21",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うん。クド、物を運ぶときは気をつけてね…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:22",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「だいじょうぶです。男子のみなさんも手伝ってくださるそうで」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:23",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え、ほんとに？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:24",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「『能美さんが爆殺されたら寝覚めが悪い』とか言ってました」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:25",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "まだ脅しが利いているのか…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:26",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんは、むにゃむにゃと寝言を口にしているだけだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:27",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「というか寝ないでください」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:28",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「みゅぅ…違うわよぉ、考え事中…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:29",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「へー、なに考えていたんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:30",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「中途半端なＢカップより、いっそＡカップのほうが清々しいかなって…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:31",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「意味がわかりませんから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:32",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あはは。リキも気をつけていってらっしゃいです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:33",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:34",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「ううっ…氷室さんおもたいです…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:35",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ずりずり。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:36",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドは氷室さんを抱えながら、グラウンドへ向かっていった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:37",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「さて、と」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:38",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕も商店街へ向かうことにしよう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:39",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "警察署と消防署へまずは足を運んだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:40",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "書類を見せて、問題ないかどうか確認して貰う。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:41",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "事前に電話をしていたせいか、学校名を言うとわりかしスムーズに行った。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:42",
+      "speaker_original": "窓口のお姉さん",
+      "speaker_translation": "",
+      "original": "「きみの学校はこういうのが流行ってるの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:43",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いえ、そういうわけではないんですが」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:44",
+      "speaker_original": "窓口のお姉さん",
+      "speaker_translation": "",
+      "original": "「ま、いいけど。書類はこれでだいたい良いわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:45",
+      "speaker_original": "窓口のお姉さん",
+      "speaker_translation": "",
+      "original": "「あとこことここ、これの写しをもう二部。あとこっちに印鑑ね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:46",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あ、はい。わかりました…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:47",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "同じようなやりとりを、数カ所で行って…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:48",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そして、商店街の入口へ戻ってきた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:49",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ふぅ…さすがに疲れたな…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:50",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "木陰で一休み。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:51",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "今日も、セミたちはやかましかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:52",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あれは…有月さん？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:53",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ふと見ると、離れたところに、有月さんの姿があった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:54",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「こんにちは」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:55",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あ、直枝くん。こんにちは」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:56",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「今日はバイト休みなんだ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:57",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「ええ、夏休みを満喫中」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:58",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「そこにセミがいるなーと思って、眺めていました」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:59",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あ、ほんとだ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:60",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "指差した先、樹皮にはセミが張りついていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:61",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うるさいよね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:62",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「でも、仕方がないと思います」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:63",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「だって、セミの命は一週間しかないですから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:64",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「その間に、ああやって雌にアピールしないといけません」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:65",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「それもそうか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:66",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「なんだか、儚いよね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:67",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「儚いというか…必死？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:68",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「ああやって鳴いてると、すぐに外敵に見つかっちゃいます」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:69",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「現に、こうやって私たちに見つかってますし」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:70",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「なるほど。セミからすると、そうなのかも」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:71",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「無防備で、ひたすら異性にアピールし続けている訳か…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:72",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「人間に例えると…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:73",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「全裸で土下座？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:74",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ひどい例えだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:75",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「私もそこまでされたら…ふむ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:76",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「男の子としては、どうなんです、そういうアプローチ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:77",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ぼ、僕？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:78",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ええと…それだけ、情熱的だってことだね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:79",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「それだけの熱意があれば、一人ぐらい引っかかるかもしれないね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:80",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「………」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:81",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「…ただの変態だと思うんですけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:82",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「えっ、否定された！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:83",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「直枝くん的には…そういうのアリなんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:84",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いやいや、無いから！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:85",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そもそも、有月さんが意味深な目をしたから、話を合わせただけで…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:86",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あれは想像して、『うわぁ』って思っただけです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:87",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「でも…直枝くんとしては、一人ぐらい引っかかるかなって思ってるんですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:88",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いやいや、思ってないから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:89",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「そう…？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:90",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "不思議そうに、首を捻っていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:91",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「ところで直枝くんはこんなところで何をしていたんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:92",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「僕？　僕はさっき、警察署に行ってきたんだけど…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:93",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「警察…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:94",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「………」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:95",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「まさか、本当に全裸…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:96",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「してないから！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:97",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そもそも、有月さんが言いだしたことだからね？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:98",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「そうですけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:99",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "釈然としていない顔をしている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:100",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "釈然としないのは、こっちなんだけど…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:101",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ロケット部を作ったから、その申請を出しに行ってたんだ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:102",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「火薬を使って打ち上げるから、事前に許可が必要なんだ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:103",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「大変そうですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:104",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「でも、みんなでなにかをするのって…楽しいですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:105",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「有月さんも、よかったら見においでよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:106",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「うん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:107",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「でも、しぃのほうが喜ぶかも」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:108",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「確かにそうだね。椎菜ちゃんにモデルロケットを見せてあげれば…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:109",
+      "speaker_original": "？？",
+      "speaker_translation": "",
+      "original": "「こーんぽたーじゅぅーっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:110",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うああっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:111",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "いきなり小さいものがぶつかってきた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:112",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「って椎菜ちゃんか。こんにちは」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:113",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…ん？　コーンポタージュ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:114",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「やー！　こんぽたっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:115",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…どうも新しい挨拶らしい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:116",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "小学生の考えることはよくわからない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:117",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「というわけで私は子守中」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:118",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「なるほど…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:119",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ただセミを眺めていたわけではないらしい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:120",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「しぃ、ちゃんと挨拶しなさい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:121",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぽかっ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:122",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「いたいっっ！　なにするの、うぃーっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:123",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「………」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:124",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぽかっ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:125",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「あうっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:126",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「うぅ～、わかったよぉ。こんにちはーーーぁっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:127",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「声おおきいよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:128",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あはは…今日もよろしくね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:129",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「しぃ、おにいちゃんたちは、新しいロケットを作ってるんだって」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:130",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「そうなの？　みたい、みたい！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:131",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いまから学校に戻るところだから。よかったら見においでよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:132",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「わーーーい！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:133",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「重いけど、頑張ってくださいね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:134",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:135",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「じゃーんぷっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:136",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うわああっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:137",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "突然、のしかかられてしまった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:138",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ど、どうして？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:139",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「今日は、おんぶの日なんですよね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:140",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「直枝くん、頑張ってしぃを運んでくださいね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:141",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「おんぶー！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:142",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「なにそれ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:143",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ほんと、小学生の考えることは、よく分からない…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:144",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「ふふふ…冗談です」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:145",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「さ、しぃ。降りなさい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:146",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「ええー？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:147",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「おんぶだったら、お姉ちゃんがしてあげるから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:148",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いや、大丈夫だよ、椎菜ちゃんは軽いし。このまま行こう」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:149",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「しゅっぱーつ！　こんぽーたー！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:150",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「コンポタは万能な言葉みたいだね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:151",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「うん、おいしーもん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:152",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あ、しぃ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:153",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「なーに？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:154",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「お尻を触られたらちゃんとお姉ちゃんに言うのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:155",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「触らないよ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:156",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕らはそんなことを言いながら学校に向かった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:157",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「とーちゃく！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:158",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「はぁ、はぁっ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:159",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "思わず、校門にもたれかかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:160",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「い、意外ときつかった…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:161",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "真人なら、こんなとき余裕なんだろうなぁ…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:162",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「けど真人と一緒に筋トレしておいてよかったよ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:163",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドとのランニングも続いているし、体力は確かについているっぽい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:164",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「直枝くん、しぃのわがままにつき合ってもらって、ごめんなさいね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:165",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「はは…な、なんでもないよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:166",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「意外と、男らしいんですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:167",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:168",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「能美さんも、そんなところを好きになったんでしょうか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:169",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「い、いきなりなにを…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:170",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「いえ、なんでもありません」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:171",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「みんな、どこにいるの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:172",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あそこだよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:173",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "裏手の、山を指差す。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:174",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いま、機材を運んでいる最中だと思うんだけど…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:175",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「じゃ、私も手伝います」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:176",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いいの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:177",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「もちろん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:178",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「じゃあ、軽めのものをお願いするよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:179",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「わたしもてつだうよぉっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:180",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「もう、おんぶしてもらえないけど、大丈夫？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:181",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「…がんばるもん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:182",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「でも、山登りが辛くなったら言ってね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:183",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「荷物ぐらいなら、僕が持つから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:184",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「いいの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:185",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「まぁ…男だからね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:186",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「ふーん…おとこのこってたいへんだよぉ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:187",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「ふふふ…そうね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:188",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「さて、っと。行こうか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:189",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ひぃ、ふぅっ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:190",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「つ、疲れたっ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:191",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "山頂にたどり着いた頃には、すっかり息が上がっていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:192",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「たかーいっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:193",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「直枝くん、大荷物、おつかれさま」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:194",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「う、うん…ありがと…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:195",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "膝ががくがくしてる。もっとトレーニングが必要だな…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:196",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "みんなそれぞれ、手に機材を持っていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:197",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「二人とも、大丈夫だった？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:198",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「このぐらい、へーきだよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:199",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「わたしは、バイトで鍛えていたから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:200",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「二人とも、すごいな…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:201",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "あんまり無理をさせないように、二人には軽めのものを運んでもらった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:202",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それでも結構大変だったはずが、疲れの色すら見せない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:203",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「くす…だらしないわね、直枝くん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:204",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ひ、氷室さん？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:205",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「これしきの労働でへばっているようでは、まだまだね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:206",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「まだまだって、大荷物持って山道を登れば誰でも疲れますよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:207",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「私のお祖父様は、七日七晩肉体労働をし続けてもまだ倒れなかったと言うわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:208",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「どんな超人なんですか、氷室さんのおじいさんは…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:209",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「『ハラショー！』と叫べば、大抵のことは乗り切れるらしいわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:210",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「本当ですか…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:211",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「おつかれさまですー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:212",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「有月さんに椎菜さんまで！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:213",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「こんにちは、能美さん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:214",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「こーーんぽたーーーじゅ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:215",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:216",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「だから声大きいって」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:217",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「ごめんなさい、氷室先輩」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:218",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「みんな、手伝ってくれたみたいね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:219",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「ありがとうございます」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:220",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「お茶がありますので、よろしければどうぞ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:221",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドがお茶を準備してくれる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:222",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "冷えた緑茶だった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:223",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ありがと…クド」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:224",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ごくごくと飲み干す。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:225",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あいにく、椅子はないのですが…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:226",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「適当に、座らせてもらいます」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:227",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「くさがふわふわだよぉ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:228",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「んしょ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:229",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "草むらの上にあぐらをかく。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:230",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「なんかテントが増えてるね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:231",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "前はひとつしか無かった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:232",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "けれど奥の方に、大きめのテントがいくつも立っている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:233",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「わぁ、キャンプみたいだよぉっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:234",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「椎菜さんはキャンプしたことありますか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:235",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「うん、りんかんがっこうでいっかいだけやったよぉ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:236",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「おっきなテントー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:237",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「寝袋とかも用意してあるんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:238",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「必要があれば持ってきたほうがいいわね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:239",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「作業は一応、日中だけの予定なんです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:240",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「えー、テントでねられないの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:241",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あはは、寝たいですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:242",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「うん。ねたいー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:243",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「しぃ、無断外泊は駄目よ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:244",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「えーっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:245",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「でも、お母さんに話すなら一日ぐらいいいかもね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:246",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「ただし、その時は女子寮の方よ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:247",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うん、そのほうがいいね。エアコンもあるしさ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:248",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「では…我慢してくださいますか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:249",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「うん、わかったよぉ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:250",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「ありがとです、椎菜さん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:251",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「きゃはははっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:252",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドが髪の毛を撫でると、椎菜ちゃんは歓声をあげた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:253",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「じゃリャーチカ、明日からの工程を示してくれない？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:254",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あ、はいです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:255",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドはリュックから紙を取り出して広げた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:256",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "横からのぞきこむ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:257",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「必要なもの、ロケット部品、発射装置…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:258",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "色々なものがリスト化されている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:259",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「どんなことがかいてあるの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:260",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドがレジャーシートの上に座り込むと、椎菜ちゃんが隣に座り込む。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:261",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんと僕はその向かいだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:262",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「まず組み立てるための工具のリストです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:263",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「たくさんつかうんだねぇ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:264",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「作業をするための台とか机は今日作りました」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:265",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あれ…ですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:266",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "有月さんが指さした所に、見覚えのない形の台があった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:267",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ロケットベンチと言うのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:268",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "円筒形のロケットを固定できるよう、支える部分は丸く切り取られている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:269",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「作ったのは氷室さん？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:270",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「はい、そうです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:271",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "プログラム書いたり、部品を作って組み立てたり万能なひとだな。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:272",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「すごく、器用ですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:273",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「大して難しい作業じゃないわよ、こんなの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:274",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "本人はあっさりとしたものだけど。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:275",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「モデルロケットの機体はテスト用と本番用で二機ずつ作ります」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:276",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ってことは合計四機？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:277",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あくまで理想なので三機になっちゃうかもです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:278",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「複数作るのはやっぱり失敗しちゃうから？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:279",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「初めてのいきなりでマイルハイを達成したら、奇跡みたいなものだわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:280",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そういうものですか…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:281",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「リャーチカやあなたたちだけなら成功率は４０％ぐらい、私が加わって５０％ぐらい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:282",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "二分の一で失敗するのか。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:283",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それは結構な確率だな。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:284",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「マイルハイロケットはロケット好きなら試みたいと思うことのひとつ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:285",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「それが成功すれば自分の技術の一里塚、まさしくマイルストーンなのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:286",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「『勲章である』というひとすらいますねぇ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:287",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「へー…そうなんだ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:288",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「機体の各部分はおおむねペットボトルロケットと基本的には同じです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:289",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「ノーズコーン、ボディフレーム。本物のロケットで言うとエアフレームにあたります」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:290",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「それから尾翼であるフィン、それを固定するボートテイル」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:291",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「そして推進器、つまりエンジン」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:292",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「最後に回収するためのパラシュートやストリーマと言った装置」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:293",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「素材を加工して作るのは推進器以外ね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:294",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「うわー…うわー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:295",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "椎菜ちゃんはクドが言う度に目を輝かしている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:296",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「すごいすごい！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:297",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「しぃ、あんまり興奮してると、危ないわよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:298",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドの肩につかまると椎菜ちゃんはジャンプした。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:299",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あはは。落ち着いてください椎菜さん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:300",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「部品の加工、組み立て、そのあといくつかテストを行って、打ち上げに入ります」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:301",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「てすとってどんなことをするの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:302",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「高いところから落としてみたり、紐をつけて振り回してみたり…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:303",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「そうやって、重心を測ったりしますね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:304",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「じゅーしん？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:305",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「ペットボトルロケットと同じです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:306",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「前と後ろのバランスが取れていないと、落っこちてしまうのです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:307",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "椎菜ちゃんにわかるようにクドが言い直す。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:308",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「あ、そか…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:309",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「モデルロケットとペットボトルロケットの違いは結局のところ、推進力に何を使うか、にすぎないのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:310",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「水か火薬か、ですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:311",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そう。ロケットはどんどん大きく複雑になっていくけれど、作用反作用の力で飛ぶのは一緒」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:312",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「ぺっとぼとるでしらべたことは、もでるろけっとでもしらべるってこと…？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:313",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「いえす、ざっつらいと！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:314",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「そのとおりです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:315",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「仕組みが複雑になる分、失敗する可能性も高くなるけどね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:316",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そのためにはテストが増えるというわけ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:317",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "工程表を眺めながら確認する。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:318",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "打ち上げまで大体数週間といったところか。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:319",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「では今日は帰りましょうか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:320",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドはレジャーシートの上にたたんでいたマントと帽子を身につける。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:321",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「明日も、朝早くから作業するのですが…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:322",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「おねえちゃん、あしたもみにきていい？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:323",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「ラジオ体操行ったあとならね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:324",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「やったー！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:325",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「それはよかったです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:326",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「リャーチカ、ブルーシートある？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:327",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あ、はい。ありますよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:328",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドはレジャーシートから立ち上がった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:329",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ブルーシートで機材を覆って山道を降りる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:330",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "グラウンドのフェンスまでたどり着くと、クドと椎菜ちゃんを押し上げて乗り越えさせた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:331",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "有月さんはというと、華麗にフェンスを乗り越えたから、さすがだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:332",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ふー…。氷室さんも押してあげましょうか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:333",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「だいじょうぶよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:334",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "がしょがしょ、と音を立てながら器用にのぼる氷室さん。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:335",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「っと」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:336",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕も後を追って乗り越えた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:337",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「二週間か。長丁場だな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:338",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「もっと短くすることもできるけどね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:339",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そうなんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:340",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「期日が決まってるわけだから早いほうがいいけど…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:341",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「急いては事をし損じる、だわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:342",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「それはまぁそうですね…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:343",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "本来なら、夏休みいっぱい掛けてもいいぐらいのプロジェクトだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:344",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ただ期日には意味があるんだけどね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:345",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…それ、訊こうと思っていたんです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:346",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クドに訊くのもなんとなくはばかられる雰囲気で」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:347",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "前を見る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:348",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドと椎菜ちゃん、有月さんが談笑しながら、校門のほうへと向かっていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:349",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「直枝くんとリャーチカでも話せないことはあるのね？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:350",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「それはありますよ。僕にも、クドに…話せないことはあります」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:351",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "自分の傷のことを思い出す。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:352",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドは薄々気がついているだろうか？",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:353",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「それは、そうね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:354",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「Suum cuique、か」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:355",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…なんです？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:356",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「誰にでも、触れられたくない部分はあるものだわ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:357",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…氷室さん？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:358",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そう呟く氷室さんの視線は、どこか遠くを見つめているようだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:359",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "夕食を食べた後、クドは明日からのモデルロケット製作の準備を始めた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:360",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕はクドの邪魔をしないよう、夕涼みをかねて中庭にやってきた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:361",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「お？　直枝くんじゃない」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:362",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あっ、氷室さん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:363",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「どうしたの、こんなところで？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:364",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ええ、ちょっと夕涼みに」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:365",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そう」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:366",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんは短く応えると、夜空を見あげた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:367",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あの、氷室さん、夕方の続きなんですけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:368",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「…？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:369",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「打上の期日の話です」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:370",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕の質問に氷室さんは「ああ」と頷くと、どこか優しそうな目で言う。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:371",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「国際宇宙ステーションの軌道が、この上空を通る日」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:372",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「それが、期日の前後なの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:373",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「宇宙ステーション…『ノーヴィ・ミール２』ですね？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:374",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドのお母さんが乗っている宇宙ステーションだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:375",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そう、新しいミール」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:376",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "『ノーヴィ』は確かロシア語で『新しい』という意味だった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:377",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ミールもロシア語ですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:378",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そうね。『世界』とか『社会』とか『基盤』とかそういう意味合い」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:379",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「新しい世界、か」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:380",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ロケットっていうのは大抵抽象的かつ印象的な名前をつけられるものなのよね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:381",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「スプートニク、サユース、サリュート…そして、ミール」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:382",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「アレ？　ミールって以前にもありましたよね…て、そうか。だから新しいってついているのか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:383",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「正確には今浮かんでいるのは三代目ね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:384",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ミール、ミール２、ノーヴィ・ミール２。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:385",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ミール３じゃないんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:386",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「３は避けたいってのが、お祖父様の口癖だったんだって」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:387",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「お祖父様はね、無実の罪を着せられて、投獄されたことがあるの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:388",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「その時、お祖父様の最初の娘…私の叔母にあたるひとがね…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:389",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そのひとが三才だった。一年以上会えない境遇に置かれてしまったの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:390",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「お祖父様は『娘の三才が失われてしまった』と嘆いたとか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:391",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「それで『３』より２がいいというわけ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:392",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…聞いてると氷室さんのお祖父さんって、すごいひとみたいですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:393",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「それはもう！　私が一番目に尊敬してるのはお祖父様だもの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:394",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「会ったことはないんだけどね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:395",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんの生まれる前に、そのひとは死んだのだそうだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:396",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そのひとが生前計画した宇宙ステーション。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:397",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「三代目のミールが壊れたら、次は月基地だ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:398",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「倒れる直前まで、そんなこと言っていたらしいの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:399",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ほんと死ぬまで宇宙のこと考えていたんだわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:400",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「…ん？　直枝くん、どうかした？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:401",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あ、いえ…何か嬉しそうだなって」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:402",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そう？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:403",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ええ、とても」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:404",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "小さなこどもみたいに、目を輝かせている氷室さん。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:405",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "少し自慢げにしているけれど、嫌味みたいなものはない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:406",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "純粋に尊敬しているという気持ちが伝わってきた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:407",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「まるでクドみたいですよ、氷室さん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:408",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「……リャーチカみたい、って？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:409",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そう言うと氷室さんは目を丸くした。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:410",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クドも、よくおかあさんのことを同じように話しますよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:411",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「誇らしそうに、少しだけ自慢げに」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:412",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あぁ…確かに、あのひとも相当な宇宙馬鹿ね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:413",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "呆れたように笑って、氷室さんは空を見つめる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:414",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「今、あのひとは宇宙ステーションね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:415",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そうですね…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:416",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クドは、すこしでもおかあさんに近づきたいんですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:417",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そういうことね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:418",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "宇宙ステーションが近づく日。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:419",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "思いを乗せた、マイルハイロケットを打ち上げる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:420",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そこには、クドなりの意味があるのだろう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:421",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「氷室さんから見たクドのおかあさんって…どんなひとです？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:422",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「お祖父様に次いで二番目に尊敬するひと」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:423",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「憧れでもある、かな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:424",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「それに、あのひとは私をかわいがってくれたから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:425",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「母親の代わりを果たしてくれた…大切なひとよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:426",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…母親の、代わり？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:427",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「私の実母はね、技師だったの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:428",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「サユース帰還宇宙船を改良しているときに、事故が起きてね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:429",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「焼死しちゃったの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:430",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "さらりと氷室さんは口にする。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:431",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…その…すみません」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:432",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「どうして謝るの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:433",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いえ…その、なんとなくです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:434",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「なんとなくで謝らないで。母も宇宙に関わった人間だった」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:435",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「母も『｜星屑《Ｓｔａｒｄｕｓｔｅｒ》』だったのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:436",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…なんです、それ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:437",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "耳慣れぬ単語。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:438",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「『ほしくず』よ。ロケットが大好きな宇宙馬鹿たちのこと」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:439",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「私もリャーチカも、あの椎菜という子も『｜星屑《Ｓｔａｒｄｕｓｔｅｒ》』」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:440",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「直枝くんは…どうかな。見習いってところかな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:441",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「見習いはひどいですよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:442",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あはは。そう？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:443",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「｜星屑は《Ｓｔａｒｄｕｓｔｅｒ》ね、馬鹿なの、ほんとに大馬鹿」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:444",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「母はね、研究データを持ち出すために、あえて炎に飛び込んだのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:445",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「データテープは半分焼けて使い物にならなかった」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:446",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ところどころ穴あきの虫食いで。検証データもぐずぐずのこげこげ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:447",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「おかげで母の実験理論は未完成となってしまった」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:448",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「研究のために火に飛び込んで死んだのに、肝心の理論は顧みられることはなかったわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:449",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そして、プロジェクトは放棄されることが決定…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:450",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「まーさに、犬死に」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:451",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そこで不意に僕を見て、にっと笑った。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:452",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ね、大馬鹿でしょ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:453",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「……」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:454",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕は何て言ったらいいかわからなかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:455",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「でもね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:456",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「私はいつかそのデータを復元して、母の理論を完成させたいと思ってる」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:457",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そして実証するんだ。母のしたことは間違っていなかった」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:458",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「証明してやるんだ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:459",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「馬鹿を馬鹿と言って悪いわけじゃないけど…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:460",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「でも、馬鹿にするのは許せない」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:461",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "非論理的なせりふを呟く氷室さんの横顔。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:462",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「それが私の夢なのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:463",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "（…やっぱりクドと似てるな、このひと…）",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:464",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そう思ったのだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:465",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "いつの間に用意されていたのか、少し傾いたホワイトボードがテントの前にあった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:466",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "『リフトオフ予定日→』",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:467",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "工程リスト、作業進捗表。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:468",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "色々なメモ用紙がマグネットで貼られている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:469",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うーん…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:470",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「うーん…？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:471",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ホワイトボードの前で、二人同じように首をひねっていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:472",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「なにかいてあるかわかる、おにいちゃん？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:473",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「何か書いてあるのはわかるんだけど、その意味がわからないな…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:474",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「そかー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:475",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うーん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:476",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「うーん…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:477",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "右に首を傾け、それから左に傾けて見る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:478",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「さっぱりわからないね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:479",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「さっぱりだね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:480",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ほらほら、ちょっとどいてどいて」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:481",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あ、うん。ごめん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:482",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんがミニプリンタから吐き出したメモ用紙をまたホワイトボードに貼りつけた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:483",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "今度のはわかりやすい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:484",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "足したり引いたり掛けたりしているだけだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:485",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "しかし何の値を出しているのかがわからない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:486",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うん。ねぇクド。このメモはどういう意味？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:487",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「それですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:488",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「えっと…こっちは重量及び重心の計算結果ですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:489",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「こっちは、圧力中心計算の結果です」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:490",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…僕らにもわかるように言うと？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:491",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「前のは、とんがり帽子の取り付け位置が分かります」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:492",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「後ろのは、ロケットのどこに力が掛かるのかを調べた計算ですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:493",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「力の掛かる場所を強くしておかないと、壊れてしまいます」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:494",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「なるほど…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:495",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「そういうのはどうやってけいさんするの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:496",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「一番良い数値が出てくるまで、繰り返しパソコンで計算するんですよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:497",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あっちを変えたらこっちがだめに、となるので難しいお仕事です」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:498",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「もぐら叩きみたいな感じですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:499",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「わたし、もぐらたたきにがてだよぉ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:500",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「設計図は主に氷室さんが引いたの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:501",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「私が考えたものに、氷室さんが修正を加えたかたちになっていますね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:502",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「尾翼はいくつか試してみるつもりだったんですけど…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:503",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「無駄が多いと却下されてしまいました」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:504",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「余分な作業が発生すると、期限までに出来ないから当然よ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:505",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「そうですけど。ちょっと残念です」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:506",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「尾翼の設計は、落下テストの結果次第で変えるかもしれないわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:507",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「リャーチカ、直枝くんたちに指示を出して」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:508",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「はいです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:509",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんは、というと椅子に座り込んだまま、ケント紙を加工しはじめた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:510",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "見ている間に筒がいくつもできる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:511",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "どうやら作る機体のミニモデルのようだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:512",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「僕は何をすればいいのかな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:513",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「リキにはベニヤ板を切り出してもらいます」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:514",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドが示したのは５ミリの厚さのベニヤだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:515",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「どの部品に使うものなの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:516",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「尾翼ですね。とりあえず、これぐらいの長方形に切り出してください」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:517",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "のこぎりを渡される。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:518",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「椎菜さんは、私と一緒にランチロッドを作りましょう」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:519",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ちなみにランチロッドとは発射台のことらしい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:520",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「軍手をはめてください」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:521",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「うん、わかったよぉ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:522",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "作業が開始された。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:523",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "……",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:524",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:525",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「はーっ…はーっ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:526",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "手が痛い。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:527",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "５ミリというと薄く感じるのだけれど、なかなか骨が折れる作業だった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:528",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕自身が慣れていないせいもあるのだが、暑さも問題だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:529",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "だらだらと首筋に汗が流れる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:530",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クドと椎菜ちゃんは…？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:531",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "辺りを見渡す。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:532",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わ、わわっ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:533",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「ここー？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:534",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「そう、そこです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:535",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "スチール管を持って、ふらふらしているクド。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:536",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "椎菜ちゃんはと言えば、小さな脚立に乗ってネジを回している。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:537",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "どうやら、細かい作業が得意のようだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:538",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "電動ねじ回しの使い方を、すぐ覚えてしまった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:539",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「れっつごー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:540",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "きゅいいいん。びしっ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:541",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「では右側ですー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:542",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「らじゃー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:543",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "きゅいいいいんっ。からからっ！",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:544",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あぁっ、から回りしてますしてますっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:545",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「わぁっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:546",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "あっちはあっちで苦労しているようだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:547",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「僕もがんばるか…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:548",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "のこぎりを再び持ち直した。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:549",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "空き地を夕日が照らすころになると、ようやく風が吹いてきた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:550",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "汗をかいた身体が、ひんやりとして、心地よかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:551",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いたた…指が痺れちゃった」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:552",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "携帯をつかむのも、一苦労だった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:553",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "みんなの様子はどうだろうか？",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:554",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「完成ーっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:555",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「わーっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:556",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぱちぱち。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:557",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドの背丈（ついでに椎菜ちゃんもだが）を超えるような発射台が出来上がっていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:558",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "大体２メートルぐらいあるだろうか？",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:559",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "細長いスチール管の間にはレールがつけられている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:560",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ガイドレールというらしい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:561",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "プラスチックボードに六脚ほど伸びていて、それぞれの足が太いネジで固定されている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:562",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「疲れましたー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:563",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「れたよぉーっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:564",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ふたりは両手をつないでくるくると回ると、ぱたんと唐突に倒れ込んだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:565",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あはははっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:566",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「きゃはははっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:567",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ごろごろ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:568",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "笑い声をあげながらふたりは草むらを転がる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:569",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「元気だなぁ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:570",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「お年寄りみたいな言葉を言わないの、直枝くん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:571",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "声に振り返ると、紙製のミニモデルが飛んでくるところだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:572",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「おっと」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:573",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "円筒形のロケット。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:574",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "きちんと尾翼もノーズコーンもついている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:575",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「その形にするわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:576",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「明日から尾翼をたくさん作ってもらうから、よろしくね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:577",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…たくさんですか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:578",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「うん、たくさん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:579",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…が、がんばりますっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:580",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "指の痛さを無視するように、僕は叫んだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:581",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「だいじょうぶですか、リキ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:582",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うん？　よいしょっと」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:583",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「何が？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:584",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「代わりましょうか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:585",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「だいじょうぶだよ。椎菜ちゃん軽いしさ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:586",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「すぅー…むにゃー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:587",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕の背中で椎菜ちゃんは寝息を立てている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:588",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "あの暑さの中ずっとクドを手伝っていたのだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:589",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "流石に疲れただろう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:590",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕たちは金網門をくぐり、校庭まで戻ってくる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:591",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「それにしても…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:592",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「はい？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:593",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんが椎菜ちゃんのほっぺたを突く。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:594",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「ふにゃー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:595",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「意外と頑張り屋さんなのね、この子」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:596",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「意外とは失礼ですよ。初めて会ったときから頑張り屋さんでした」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:597",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そうなんだ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:598",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「はいです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:599",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "グラウンドを踏みしめる音。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:600",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「…まるで昔のあなたみたい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:601",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「え、そうですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:602",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「覚えてない？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:603",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ほら、海辺にペンシルロケットを飛ばしに行ったとき…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:604",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あなたを負ぶって帰ったじゃない」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:605",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「…何度も降ろしてって頼んだんでしたっけ、私」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:606",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そうそう。気にしなくていいからって私が言ってね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:607",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あの頃から、あなたはちっちゃかったわね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:608",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「うー…なにせ、成長の兆しがないもので」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:609",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ふふっ…それでね、リャーチカ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:610",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「はい？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:611",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あのね…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:612",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんが何か言いかけたときだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:613",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あ、帰ってきました。おかえり」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:614",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「……ん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:615",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "有月さんの声が、会話の間を破る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:616",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あれ、しぃはどこ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:617",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ここだよ。有月さん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:618",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「わぁっ…ごめんなさい、直枝くん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:619",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いいよ。今日がんばったからね、椎菜ちゃん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:620",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「むにゃー…もうたべられないよぉ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:621",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「なんて幸せな寝言を…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:622",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あはは」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:623",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「ありがとう、ここからは代わります」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:624",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:625",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "椎菜ちゃんを起こさないように有月さんの背中に乗せると、僕たちはそろって女子寮の入り口をくぐった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:626",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「氷室さん？　部屋に戻らないんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:627",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ん、ちょっと…風に当たってからにするわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:628",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そうですか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:629",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕は扉をくぐる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:630",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "振り返ると、星空をじっと見ている氷室さんの姿。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:631",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "何故か、強く印象に残る後ろ姿だった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:632",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "モデルロケット作成に入って三日目。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:633",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "今日の作業は尾翼の切り出しだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:634",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「これが設計図」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:635",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぺらり、と実物大の図面が渡される。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:636",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「なんだか、変わった形してますね…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:637",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「微妙なカーブがあって、ちょっと大変かもしれないです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:638",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドと氷室さんが修正した尾翼は、鳥の翼のような形をしていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:639",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "三日月の根元を膨らませたようなかたち。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:640",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「まるで、ブーメランみたいだねぇ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:641",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「鋭いわね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:642",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そうなの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:643",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「この一見ブーメラン型に見える尾翼」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:644",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「かつてアボリジニーが使用した『キラースティック』から着想を得たものよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:645",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「なんだかわかんないけど、すごそうだよぉっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:646",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「じゃあ、武器にもなるのか…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:647",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ブーメランとロケット。空を飛ぶという意味では、まったく同じよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:648",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「古代より、我々人類には空力学の知識があったのね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:649",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「きゅうりでがっき？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:650",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "椎菜ちゃんは言葉がよくわからないようだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:651",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あの、氷室さんは口からそれっぽいことを言ってるだけですからね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:652",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「なにをぅ！　じゃ次の由来を言ってやろうじゃないの！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:653",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "次の、というあたりがもうほんと嘘くさいひとだ…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:654",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "というわけで尾翼作りだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:655",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "なにせ昨日は、長方形に切り出すのも一苦労だった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:656",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "設計図通りの翼端を作るのは、さらに困難な作業で…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:657",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:658",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "がりっと音がしてカッターナイフが滑る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:659",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「やり直し」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:660",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…ですよね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:661",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "からん、と後ろに放り投げる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:662",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "失敗作の山に、また１枚追加されていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:663",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「むつかしーねぇ、おにいちゃん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:664",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そうだね。この曲線は糸のこでやったほうがいいのかなぁ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:665",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うーん、何か上手いやり方はないかな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:666",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「ペットボトルのときみたいにやるしかないとおもうよぉ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:667",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…やっぱりそれしかないか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:668",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「おおざっぱに切って、線のとこまで木工ヤスリをかけるしかないね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:669",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「うんー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:670",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「怪我をしないように、気をつけてね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:671",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「だいじょうぶだよぉ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:672",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ざりざりざりざり。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:673",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "軍手を両手にはめてひたすら板を削る作業が始まる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:674",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:675",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "……",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:676",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「こんなものかな…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:677",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "微妙に、角が残ってる気がする。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:678",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ざりざり。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:679",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドと氷室さんは、というと、ボディチューブ作成に入っていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:680",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "カーボンファイバーシートという炭素繊維シートを使って、筒を作るらしい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:681",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "円筒形に骨組みをつくり、その上からシートで覆う。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:682",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "こういうのをセミモノコック構造というそうだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:683",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「リャーチカ、そっちを押さえて」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:684",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「はいです。ここたわんでませんか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:685",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ん…骨組みの位置間違えてる？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:686",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「こっちじゃないですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:687",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あ、ほんとだ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:688",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ふたりとも汗を拭うことなく、作業に没頭している。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:689",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "（…僕も作業に戻ろう）",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:690",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ざりざりとベニヤ板を削りながら、椎菜ちゃんを見る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:691",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "一心不乱に削っている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:692",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "でも何故か楽しそうだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:693",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ねぇ椎菜ちゃん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:694",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「～～♪　～～～♪」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:695",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「んー。なぁにおにいちゃん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:696",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「さっきから鼻歌でご機嫌だねって思って」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:697",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「たのしーよー。ろけっとのうた？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:698",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「ろけっとろけっとごーごーごー！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:699",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ざりざり。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:700",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "合間にベニヤ板を削る音が聞こえる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:701",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「けふけふっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:702",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「ふーっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:703",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "木屑を吹き飛ばす椎菜ちゃん。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:704",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「どうかなっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:705",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "尾翼を見せてくれる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:706",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あ、いいんじゃないかな。ここがまだ残ってる気がするけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:707",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「そかー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:708",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ざりざりざり。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:709",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「これでどぉだーぁ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:710",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あ、良い感じだね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:711",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "設計図のケント紙にあわせてみる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:712",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぴったりだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:713",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「かんせーいっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:714",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "両手を挙げてばんざいをする椎菜ちゃん。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:715",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "作業が終わった尾翼を、そっとトレイの上に置いた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:716",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "四機ロケットを作るのであれば、尾翼は全部で１２枚要る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:717",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "今日できたのは３枚だった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:718",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ようやく四分の一かー…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:719",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "予備に何枚か必要だろうから、実際はそれ以下ってことになる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:720",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「さきはながいねぇ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:721",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ちょっと休憩しよう、椎菜ちゃん。飲み物持ってくるね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:722",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「おれんじじゅーす！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:723",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「はいはい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:724",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "テントまで戻る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:725",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "井戸水が入ったバケツの中に、ペットボトルが突っ込んであった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:726",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ふー…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:727",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "手を入れると、ひんやりとした地下水が気持ちよかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:728",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "コップにオレンジジュースを入れて戻る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:729",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「わーれーわーれーはー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:730",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "携帯式のミニ扇風機に向かって、喋っている椎菜ちゃん。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:731",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "寝言もそうだけど、ほんとベタなことが好きな子だなぁ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:732",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「ぉーふぃーふーうーふぁー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:733",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:734",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「おーふぃーふぁーうー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:735",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "何を言っているのかさっぱりだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:736",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「椎菜ちゃん、オレンジジュース」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:737",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「あ、おにいちゃん、ありがとぉ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:738",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「何て言ってるの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:739",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「んー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:740",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「われわれはー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:741",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「ほしくずだー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:742",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「だよぉ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:743",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "星屑、か。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:744",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「氷室さんに教えて貰った？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:745",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「うん。うぃー・あー・すたーだすたー！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:746",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「だすたー！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:747",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「Ｄｕｓｔｅｒ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:748",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "うわぁ何かかけ声が返ってきてるんだけど。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:749",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「リキもどうぞですっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:750",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え、僕もなの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:751",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「うぃー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:752",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:753",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「Ｓｔａｒ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:754",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「だ、だすたー！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:755",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ひとは単調作業が続くと、色々ハイになってしまうようだ…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:756",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "叫ぶと確かに、ストレスが解消される気がする…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:757",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「もう１まいつくるよぉ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:758",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「おー！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:759",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕も、だいぶ毒されてきたみたいだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:760",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ほしくず？",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:761",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "何のことだろうと僕は首を傾げる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_2:762",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "椎菜ちゃんは随分と気に入っている言葉らしく、何度も口にしていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,1923 @@
+{
+  "format": 1,
+  "script": "seen7008.psb",
+  "messages": [
+    {
+      "id": "seen7008:0",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「それじゃあ、有月さんで」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:1",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふ！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:2",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「私ですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:3",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いや、クドがものすごく怖がってるみたいだから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:4",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "前にやった時も逃げようとしていたし、無理やり連れて行くのもかわいそうだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:5",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「いいですよ。たまにはこういうイベントにも付き合っておきますよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:6",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「それじゃあ、行こうか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:7",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「はい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:8",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "真っ暗な校舎内に足を踏み入れる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:9",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "生徒のいない校舎は信じられないくらい静かで、シーンという音が聞こえてきそうだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:10",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…矛盾してるけど。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:11",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "さて、まずは教室だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:12",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "指示に従って一つ目の教室に入る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:13",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「きゃっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:14",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ど、どうしたの有月さん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:15",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「い、いま…私の腕に何か、冷たくてぬるっとしたものが」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:16",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あの感触ってまさか…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:17",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え？　なに？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:18",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "有月さんが触れられた部分の匂いを嗅ぐ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:19",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「やっぱり。こんなの…信じられない！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:20",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「な、なんだったの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:21",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "有月さんがここまで感情を表に出してるんだ、普通では起こりえない何かが起こったんだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:22",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「さっきの、コンニャクですよ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:23",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「コンニャク？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:24",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "わりと普通だった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:25",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「えっと、キモ試しでコンニャクを使うのって定番だと思うけど…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:26",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "むしろ古いくらいだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:27",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「直枝くんはなんとも思わないんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:28",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「別に」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:29",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「食べ物で遊んじゃいけないって教わりませんでした？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:30",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そこに怒ってるの！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:31",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「怒りますよ、もったいない」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:32",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「終わった後に食べたりしないんですよね？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:33",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うん、人の肌に触れたものだし」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:34",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "はあ、と有月さんは大きなため息を吐く。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:35",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「もったいないお化けが出ますよ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:36",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「キモ試しなんだし、むしろ出てほしいかもね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:37",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "もう一度大きなため息を吐くと、次に行きましょうと教室を後にした。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:38",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「次は音楽室だね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:39",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「直枝くん、先にどうぞ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:40",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「う、うん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:41",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "音楽室に入ると。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:42",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うわ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:43",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ピアノが音を立てたかと思うと、その影から血まみれのベートーヴェンが這い出してきた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:44",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "生徒だろうけどかなり気合が入っている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:45",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あ、あぁぁぁ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:46",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "有月さんが、ベートーヴェンを指差してわなわなと震えだした。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:47",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「有月さん、大丈夫だから落ち着いて！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:48",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あ…あぁ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:49",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「ベートーヴェンから、トマトピューレの匂いが！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:50",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:51",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ベートーヴェンが、ちょっと悲しそうな顔をしている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:52",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「血のりなんて絵具でも作れるのに…なんてもったいないことを」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:53",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「直枝くんも、そう思いませんか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:54",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「う、うん…そうだね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:55",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「はぁ…絶対もったいないお化けが出ますって」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:56",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "校内に二体のもったいないお化けが出ることになった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:57",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "今度は図書室に入る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:58",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…今回は食べ物が関係しないでほしいな。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:59",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そんなことを考えていると。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:60",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うわ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:61",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "辺りからミシミシと音が聞こえ、照明が何度も点滅する。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:62",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "これはたぶん、ラップ現象だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:63",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「私、そろそろ本気で怒っていいですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:64",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…今度はどうしたの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:65",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "食べ物は出てきてないから、さっきみたいにはならないと思うけど。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:66",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「電灯は、点けるときが一番電気代がかかるんです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:67",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「こんなことしてたら、蛍光灯の寿命も早まりますし」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:68",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そ、そうなんだ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:69",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「…はぁ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:70",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ため息を吐かれた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:71",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「そういう部分も気にしたほうがいいと思いますよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:72",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うん、そうだね…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:73",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「はぁ。ここにもきっと、もったいないお化けが出てきますよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:74",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "これで校内に三体のもったいないお化けが出ることになった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:75",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "大盛況だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:76",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あとは戻るだけだね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:77",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「それまでに、まだ仕掛けはありそうですけどね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:78",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「それにしても有月さん、驚くほど冷静だったね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:79",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あ、もしかしてつまらなかったですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:80",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:81",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「いえ、男の子としては、もっと『キャー！』とか言いながら抱き付いてくる子の方がよかったんじゃないかなって」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:82",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そんなことないよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:83",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「それにクドがいるから、そんな感じで来られても困っちゃうし」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:84",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「そうですか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:85",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そう言って軽く微笑む。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:86",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「有月さんは幽霊とか平気な方なの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:87",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「本物を見たことがないのでわかりませんね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:88",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「でも、たぶん平気だと思います」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:89",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「自信ありそうだけど、どうして？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:90",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "有月さんは、一瞬間を空けるとつぶやくようにこう口に出した。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:91",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「幽霊よりも怖いものを知っていますから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:92",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:93",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "その言葉は、驚くほど無機質で感情がこもっていなかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:94",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「幽霊よりも怖いものって…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:95",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「人の悪意です」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:96",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:97",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…すごく重い。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:98",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「生きている人間の悪意の方が、幽霊なんかよりずっと恐ろしいです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:99",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え、えーっと…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:100",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「霊なんて…別に何してくるわけでもない…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:101",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そう言って少しうつむく。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:102",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「有月さん…僕に何かできることがあったら協力するけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:103",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「直枝くんが…協力？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:104",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "有月さんはどこかしら影のある人だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:105",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕たちの知らない苦労や悩みがあるのかもしれない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:106",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うん、力になれるかはわからないけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:107",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "知り合って短いけど、何かあるんなら力になってあげたい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:108",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「…直枝くんは、食べているお弁当の上に上履きを乗っけられたことはある？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:109",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え？　いや、そんなことはないけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:110",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「誹謗中傷のビラをまかれたり、一晩中ドアを叩かれたことは？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:111",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…ないけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:112",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…有月さん、そんなことをされたことがあるのか。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:113",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "だとしたら…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:114",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「許せないよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:115",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「え？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:116",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そんなことする奴ら、絶対に許せないよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:117",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「…直枝くん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:118",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「今は僕にできることは思いつかないけど…みんなの力を借りれば」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:119",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:120",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "二木さんも氷室さんも頼りになるし、もちろんクドだって協力してくれるはずだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:121",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "部長も普段はああだけど、こういう時には力になってくれるだろう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:122",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "何だったら恭介やリトルバスターズの力を借りてもいい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:123",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あ、でも他の人に知られたくないんだったら、絶対内緒にしておくから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:124",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あの、直枝くん…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:125",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「これ、別に私の話じゃないから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:126",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:127",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「じゃあなんでこの話題出したの！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:128",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "一人でものすごく熱くなっちゃったじゃないか！",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:129",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「具体的に例あげた方が、怖さが増すと思って」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:130",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "確かに怖かったけど！",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:131",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「それじゃあ、お弁当に上履きを乗っけられたり、誹謗中傷のビラをまかれたり、一晩中ドアを叩かれたりはないんだね？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:132",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「ないですよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:133",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「それに、そんなことをされたらまずは担任や警察に相談に行きますから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:134",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…そうだよね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:135",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「うまくいけば慰謝料とかとれそうですし」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:136",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ものすごく現実的な解決方法だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:137",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「でも、これで幽霊より人の悪意の方が怖いってわかったんじゃないですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:138",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「どちらかというと、有月さんの悪意が伝わってきたよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:139",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「…？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:140",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「まるで自分のことのように話して、勘違いするように誘導したでしょ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:141",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あはは、ばれました？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:142",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そう言って軽く笑う。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:143",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「でも、直枝くんにはそういう部分ってないんですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:144",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:145",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「『自分には何もできないかもしれないけど力になる』って、中々言えないと思いますよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:146",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そうかな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:147",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「自分に力が無いことをわかっているのに、それでも相手を助けたいってことですよね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:148",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「それはたぶん、善意の塊みたいな人じゃないと言えないことだと思います」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:149",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「買いかぶりすぎだよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:150",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「いいえ。だから能美さんは、直枝くんのことを好きなんだと思いますよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:151",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "だとしたら、それはたぶん恭介やみんなのおかげだと思う。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:152",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "少し離れてみてわかるけど、彼らが僕に与えた影響は本当に大きい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:153",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「じゃあ直枝くん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:154",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「もし本当に、私だけじゃ解決できない問題があった時、相談させてもらっていい？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:155",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うん、もちろんだよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:156",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ってあれ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:157",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「どうしたんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:158",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あそこ…椎菜ちゃんかな？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:159",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「え？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:160",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「子供が走って行ったんだけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:161",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "目を凝らすと、遠くの廊下の角を子供が走っていく。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:162",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「はぁ…まったくあの子は」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:163",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「しぃ！　ここには入っちゃいけないって言ったでしょ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:164",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:165",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "何も返事がない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:166",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「しぃ！　出てこないと頭ごっつんするからね！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:167",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「迷うと危ないし、捕まえようか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:168",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「はあ、そう言ってくれると助かります」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:169",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "しばらく探したけど、椎菜ちゃんは見つからなかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:170",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "一人で外に出たのだろうと思って、僕たちは出口に向かうことにした。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:171",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ずいぶん遅かったわね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:172",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ええ、ちょっと」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:173",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あの、しぃはどこにいますか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:174",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふ、椎菜さんだったらここで眠っています」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:175",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「すぅ～…すぅ～…んむぅ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:176",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「はぁ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:177",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "有月さんは溜息を吐いてつかつかと椎菜ちゃんに詰め寄ると。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:178",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ポカッと頭を叩いた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:179",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「ふぇぇ？　い、いたいぃ～…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:180",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「ちょっと有月さん！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:181",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「寮長は黙っていてください。この子はこうしないとわからないんですから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:182",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「はぁ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:183",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「う、うぅぅぅ～…おねえちゃんなにするのぉ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:184",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "椎菜ちゃんは涙目で有月さんを見ている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:185",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あれだけ校舎には入っちゃいけないって言ったでしょう」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:186",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「んぅ？　なんのこと？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:187",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「とぼけないで」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:188",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あんな暗い中を走り回って、怪我でもしたらどうする気だったの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:189",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「椎菜ちゃん、お姉ちゃんは心配して探し回ったんだよ。きちんと謝ろう？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:190",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「ふぇぇ？　おにいちゃんもおねえちゃんも、なにいってるかわかんないー！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:191",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「しぃ！　怒るよ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:192",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あ、あの！　有月さん落ち着いてください！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:193",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「だけどこの子が…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:194",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「あのー…話が見えないんだけど、椎菜ちゃんがなにかしたの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:195",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「校内で椎菜ちゃんを見かけたんです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:196",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「え？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:197",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:198",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「うそ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:199",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "三人の動きが止まった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:200",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「椎菜ちゃんだったら、おおすみさんといっしょにここでずっと寝てたわよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:201",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:202",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「間違いないわよ。おおすみさんのリードを持ったまま寝てたから、何かあったら一緒に動くはずだし」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:203",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「それじゃあ、さっきの子供って…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:204",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:205",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "考えないようにした方がいいかもしれない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:206",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「か、解散にしましょうか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:207",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「そ、そうですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:208",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふ～…なにか聞いてはいけないことを聞いてしまった気がします」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:209",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「しぃ…今日はお姉ちゃんと一緒に寝ようか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:210",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「…？　なんでぇ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:211",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「なんでもよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:212",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "その夜、誰もがなかなか寝付けなかったのは言うまでもない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    }
+  ]
+}

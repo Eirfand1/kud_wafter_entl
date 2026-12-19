@@ -1,0 +1,3165 @@
+{
+  "format": 1,
+  "script": "seen7004.psb",
+  "messages": [
+    {
+      "id": "seen7004:0",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ねえ直枝くん、今ちょーっと時間ある？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:1",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え？　あ、はい。大丈夫ですけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:2",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "朝食をすませ、クドと部屋に戻ろうとしていると、部長に声をかけられた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:3",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "「おはよう」という挨拶もなく声をかけられたので、少し驚いてしまう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:4",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「それじゃあちょーっとこっちに来て」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:5",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "なんだか部長も少し焦っているみたいだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:6",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「なんだろうね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:7",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「なんでしょうね？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:8",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "とりあえず部長に付いて行き、中庭へと移動する。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:9",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「今日って何か用事ある？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:10",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "今日は確か、クドと椎菜ちゃんが遊ぶ約束をしているくらいだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:11",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それも昼過ぎからだし、僕自体は約束していない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:12",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「はい、僕は特にありませんけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:13",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「じゃあさ、ちょっと手伝ってもらいたいことがあるんだけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:14",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「お手伝い、ですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:15",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「別にいいですけど…二木さんやクドには言わないで、僕に声をかけるってことは力仕事ですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:16",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「う…まあ、大した量じゃないから大丈夫よ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:17",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「どのくらいですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:18",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「３０箱くらい？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:19",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふ！？　３０箱ですか！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:20",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「引越しレベルじゃないですか！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:21",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕一人でどうにかできる量じゃない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:22",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「手伝ってもらえないかしら？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:23",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「その量って、業者とか呼んだ方がよくないですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:24",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「お金かかっちゃうし、他の人に頼もうにも私のミスでこうなっちゃったから頼みにくくて」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:25",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "じゃあどうして僕に頼むんだろう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:26",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「なにをしたらそんな量になるんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:27",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「家庭科部で使おうと思ってたコンニャクを、一桁間違えて発注しちゃってね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:28",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「届いてみてびっくり、辺り一面見渡す限りのコンニャク！　コンニャク！　コンニャク！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:29",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「それは大変です！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:30",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ええ、大変なのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:31",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「まあ幸い、学食の方でかなりの量を引き取ってくれることになったから、お金は平気だったんだけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:32",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「学食に運ばなければいけないと」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:33",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「そゆこと」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:34",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "笑顔を向ける部長に、引きつった笑いで返す。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:35",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "さすがにその量はきついと思うし、僕があてにされる理由もわからない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:36",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「お断りします」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:37",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「やっぱりそうよねー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:38",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「でもね、直枝くんは断れない理由があるのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:39",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「なんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:40",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「家庭科部で使うって言ったわよね？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:41",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「言ってましたね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:42",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「じゃあ運ばれた先はどこだと思う？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:43",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…家庭科部室ですか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:44",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「せいかーい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:45",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「で、家庭科部室って今、ある男子生徒が寝泊りしている事になってるじゃない」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:46",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「その寝泊りしている部屋に足の踏み場もないほど荷物がある…でも全然どかそうとしない」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:47",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「あれ？　もしかしてその男子生徒はここで泊まってないんじゃ？　じゃああいつはどこで寝泊りを？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:48",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ってなことになったら、困るのは誰かしら？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:49",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…そんなのわかりきっている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:50",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「僕です…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:51",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「じゃあ、快く手伝ってくれる人は？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:52",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…僕です」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:53",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "他に人には頼めないのに、僕に頼んだのはこういうわけか。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:54",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「うんうん、ありがとう直枝くん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:55",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「お礼にコンニャク一パックあげるわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:56",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いりませんよそんなの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:57",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「コンニャクは食物繊維も豊富ですし、そんなこといっては失礼ですよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:58",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それはそうかもしれないけど。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:59",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「とりあえず、コンニャクの方に行きましょうか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:60",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "大きな溜息を吐き、僕とクドは部長に続く。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:61",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふー！　すごい量です！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:62",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「これいっぱいにコンニャクが入ってるのか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:63",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "もはや、家庭科部室はコンニャクで埋め尽くされ、出るのも入るのも苦労するようになっている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:64",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「運びきれるかな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:65",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「大丈夫よ。直枝くんはいつも井ノ原くんと一緒にいるんだから、知らず知らすのうちに筋肉が鍛えられてるはずよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:66",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「どういう理屈ですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:67",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「よくあるじゃない。主人公の修行に付き合ってた脇キャラが、急に戦うことになった時に」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:68",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「見える！　あいつに比べて全然遅い！　そうか、あいつと一緒にいるうちに目が慣れたんだ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:69",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「みたいな感じで強くなってるってことが」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:70",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「筋肉に関しては別だと思いますけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:71",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「それに、僕は真人の影響を受けてないと思いますよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:72",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "あれだけ一日中筋肉なんだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:73",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "影響を受けてるんだったら、僕だってそこそこの筋肉を持っているはず。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:74",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "でもそんな様子は無い。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:75",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「大丈夫！　きっと直枝くんにも隠された筋肉があるはずよ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:76",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ないですよ、そんなの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:77",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「リキに隠されたキンニク、いんなーまっするが今開花するのです！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:78",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「しないよ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:79",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「しましょうよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:80",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「やろうと思ってできるもんじゃありませんって」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:81",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「それに、インナーマッスルは筋肉を隠してあるって事じゃないし」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:82",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふ？　そうなのですか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:83",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「インナーマッスルは体の内側にある筋肉で、深層筋なんて呼ばれ方もしてるんだ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:84",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ちなみに、真人のように目に見える場所につく筋肉はアウターマッスル」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:85",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「インナーマッスルはアウターマッスルに比べて鍛えにくいから大変だけど、間接の動きを助けたりするんだ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:86",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「基礎代謝が上がるから最近はダイエットなんかでも注目されてて…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:87",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「あー…直枝くん？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:88",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「はい、なんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:89",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「充～分、井ノ原君の影響を受けてると思うわよ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:90",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「リキが、これほどまでにキンニクにぞーけーが深いとは思いませんでした」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:91",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:92",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…本当だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:93",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "いつの間にこんなに筋肉について語れるようになってたんだ、僕は。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:94",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "知らぬ間に僕に筋肉知識を与えた、真人の筋肉おそるべしだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:95",
+      "speaker_original": "男子寮長",
+      "speaker_translation": "",
+      "original": "「あ、いたいた。探しましたよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:96",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ん、私？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:97",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "男子寮長がこっちにやってくる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:98",
+      "speaker_original": "男子寮長",
+      "speaker_translation": "",
+      "original": "「はい。あとは直枝に用があって」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:99",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「僕も？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:100",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "部長と顔を見合わせる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:101",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕と部長の二人に用事って、すごく珍しい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:102",
+      "speaker_original": "男子寮長",
+      "speaker_translation": "",
+      "original": "「実は、キモ試しをしようって話が出てるんです。それで――」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:103",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「いいんじゃない、面白そうだし」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:104",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「即決です！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:105",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「許可出すの早すぎません？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:106",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "話が最後まで終わってないのに。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:107",
+      "speaker_original": "男子寮長",
+      "speaker_translation": "",
+      "original": "「それで、女子にも参加してもらいたいなって思って、寮のイベントにしようと思ってるんですよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:108",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「まあ、男子だけでやっても寂しいわよね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:109",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「男子が男子を脅かして男子がキャーキャー騒ぎまわる…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:110",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「………」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:111",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「それはそれで面白そうね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:112",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「悪夢以外の何物でもないですよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:113",
+      "speaker_original": "男子寮長",
+      "speaker_translation": "",
+      "original": "「だけど、女子を誘おうにも女子寮長がああじゃないですか。許可してくれるように、誰か説得してくれないものかと」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:114",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「それで私にお鉢が回ってきたってわけね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:115",
+      "speaker_original": "男子寮長",
+      "speaker_translation": "",
+      "original": "「ええ、それに直枝も仲が良さそうですから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:116",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うーん…悪くはないけど。僕や部長が言ったら逆効果になりそうな気も」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:117",
+      "speaker_original": "男子寮長",
+      "speaker_translation": "",
+      "original": "「そんなこと言わないで、頼むよ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:118",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "うーん、二木さんをどう説得するかだなぁ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:119",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "部長もあごに手を当てて、何かを考えている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:120",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "と、ひらめいたようににっこりと笑顔になった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:121",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「にゅっふっふ。その代わりと言ってはなんなんだけど、条件があるの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:122",
+      "speaker_original": "男子寮長",
+      "speaker_translation": "",
+      "original": "「なんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:123",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "部長が笑顔を男子寮長に向けた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:124",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「かなちゃんの交渉は任せておいて」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:125",
+      "speaker_original": "男子寮長",
+      "speaker_translation": "",
+      "original": "「本当ですか！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:126",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「その代わり、このコンニャクを学食まで運んでもらえる？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:127",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:128",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「実はとんでもない量あって、手が足りなかったのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:129",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「賢いと言っていいのか、ずるいと言っていいのか…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:130",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「直枝くん。仏の嘘は方便、武将の嘘は武略というのよ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:131",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「部長はどっちでもないじゃないですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:132",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "でもとりあえず、目先の問題は片付きそうだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:133",
+      "speaker_original": "男子寮長",
+      "speaker_translation": "",
+      "original": "「任せてください！　女子が参加することの引き換えだったら、寮の男子全員が手伝いますよ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:134",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「それじゃあ、こっちは任せるわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:135",
+      "speaker_original": "男子寮長",
+      "speaker_translation": "",
+      "original": "「ええ、それじゃあ女子参加の方はお任せします」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:136",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そういうと、意気揚々に男子寮長は去って行った。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:137",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「うんうん、これで問題は片付いたわね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:138",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…片付きましたかね？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:139",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ん、どうして？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:140",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「佳奈多さんに許可を出してもらえるかが心配です」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:141",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「にゅっふっふ。大丈夫よ、かなちゃんの扱いはわかってるから、任せなさい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:142",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「私には秘策があるのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:143",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "自信満々に軽くウィンクをする。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:144",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "でも相手は二木さんだ、そう簡単にいくかな？",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:145",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「却下」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:146",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ダメだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:147",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ダメだったわ直枝くん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:148",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「見てましたからわかります」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:149",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あはは…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:150",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "お昼過ぎ、たまたま娯楽室に集まったのをきっかけに話をしてみたが、やっぱりダメだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:151",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「へぇ、キモ試しね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:152",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「まあ、普通は却下しますよね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:153",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "さっきのメンバーに加えて、約束していた椎菜ちゃん、それに有月さんと氷室さんもここにいる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:154",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「話はそれだけですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:155",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ああ、待って待って」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:156",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ねえ、椎菜ちゃん。椎菜ちゃんもキモ試ししたいわよね？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:157",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「？　きもだめしってなぁに？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:158",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ほら、椎菜ちゃんもやりたいって」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:159",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「意見完全に無視してるじゃないですか！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:160",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「それに、夜間子供を校内に入れて、怪我でもしたらどう責任を取るんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:161",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「…あー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:162",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「どうしよう直枝くん。秘策が完全に裏目に出たわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:163",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え？　これだったんですか！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:164",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "秘策というのはこれだったらしい。もうちょっと期待してたのに。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:165",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「ねぇ、きもだめしってなあに？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:166",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「東北に伝わる伝統的な炊き込みご飯。いろんな動物の肝が入っているのがキモダ飯よ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:167",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「妹にリアルな嘘を教えないでください」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:168",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あの、よろしいですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:169",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「なに、有月さん。あなたも参加したいの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:170",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「参加したいわけではないのですが、なぜキモ試ししてはいけないのでしょうか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:171",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そういえば、その部分を聞いてなかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:172",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「男女が夜間に二人っきりなんてイベント、寮長として推奨できるわけないでしょ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:173",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「それになんていうか、男子の魂胆が見え見えの企画じゃない」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:174",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "なるほど。確かに『あわよくば』って気持ちが見えなくもない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:175",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "でも…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:176",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あの、ちょっといいかな？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:177",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「なに？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:178",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ギロリとこちらに視線を向ける。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:179",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「えっと、夏休みに入って女子寮に進入禁止ってルールが強まったじゃない」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:180",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「そうね、当然でしょ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:181",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うん、それはそうだけど。授業がない分、夏休みはむしろ女子とは会いにくくなってると思うんだ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:182",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「それで？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:183",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「えーっと…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:184",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「なるほど、なんとなく理解したわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:185",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「異性に会えないフラストレーションを溜めると、不可侵条約を破る輩が出てくるかもってことよね？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:186",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そうです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:187",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そうなる前に、ガス抜きさせるのも寮長の務め…そう言いたいのね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:188",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "寮長の務めって言うと、言葉が強い気もするけど。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:189",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "でも概ねそんな感じだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:190",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「そこは、お互いに我慢するのがルールだと思いますけど？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:191",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「別にお坊さんじゃないんだから、わざわざ苦しい思いしなくていいじゃない」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:192",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「逆に、管理している中でガス抜きさせた方が、私は健全で安全だと思うわよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:193",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:194",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "二木さんが難しい顔をしている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:195",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それでも、さっきまでの『即却下』というところからは、ずいぶんと進展している。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:196",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「はぁ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:197",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「わかったわ。夏休みなのに遊びに行けない子も沢山いるみたいだし」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:198",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「レクリエーションという意味で許可しましょう」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:199",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふ！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:200",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「えぇ！？　ほんとに！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:201",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「まあ、直枝と氷室さんの言い分は納得できますし」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:202",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「それじゃあ、男子の方にも伝えてくるわね！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:203",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「はいはい…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:204",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "部長がイスから立ち上がり、娯楽室を出て行った。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:205",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あ、あの…佳奈多さん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:206",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「なに、クドリャフカ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:207",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「キモ試しは、全員参加なのでしょうか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:208",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「そうね、せっかくのレクリエーションなんだから、できる限り参加してほしいとは思っているけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:209",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「で、では、お断りすることもできるのですか！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:210",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「まあ、強制はできないわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:211",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「よかったです…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:212",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドがほっと溜息を吐いた。…これはもしかして。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:213",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クド、怖いから参加しない気？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:214",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わ、わふ！？　そ、そそそそそんなことはないのです！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:215",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "震えながら言っても何の説得力もない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:216",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そもそもリトルバスターズでキモ試しした時も、かなり怖がってたしなぁ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:217",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「で、ですが…今回はぱすさせていただこうかと」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:218",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そんなクドを見て、氷室さんがニヤリと笑みを浮かべた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:219",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「リャーチカは参加しないの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:220",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「はい、すみませんが今回は…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:221",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「それじゃあ、私は直枝くんと一緒に行こうかしら？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:222",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:223",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふ！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:224",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「この学校で知っているのは直枝くんだけだし、リャーチカが参加しないなら別にいいでしょ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:225",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「そ、それは…そのぉ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:226",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんが意地の悪い笑みでクドを見ている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:227",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "たぶん、何としてでもクドを参加させる気なんだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:228",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それに気が付いたのか、有月さんと二木さんも口の端に軽い笑みを浮かべる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:229",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「私も、男友達は少ないので直枝くんにお願いしようかと」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:230",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふ！？　そんな…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:231",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「私も有月さんと同じね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:232",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふぅぅーーーーー！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:233",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "怒っているのか困っているのか、顔を真っ赤にして考え込んでしまった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:234",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「り、リキは…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:235",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ん？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:236",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「リキは、参加するのですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:237",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "うーん、どう答えたもんだろう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:238",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「一応、橋渡し的なこともやったし、僕も参加しないといけないと思うよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:239",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「それで、クドがいなかったらやっぱり他の人と行くことになるかな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:240",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「がーん…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:241",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "今度は頭を抱え、しゃがみこんでしまった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:242",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わ、わかりました。私も参加します！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:243",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あらまあ、せっかく直枝くんと二人で行こうと思ったのに、残念ね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:244",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そう言ってくすくすと笑う。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:245",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わ、わふ！　リキは私と入ります！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:246",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あはは、僕も楽しみにしてるよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:247",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "あっと、そういえば。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:248",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「三人って、本当はどうするの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:249",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「私は参加するつもりよ。リャーチカの悲鳴を聞きたいもの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:250",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「責任者の一人でもあるし、参加しないわけにはいかないでしょ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:251",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「たまには、私も参加してみようかな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:252",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "三人とも参加か。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:253",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "あとは部長だけど…まあ、こんな面白そうなことに参加しないはずがない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:254",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「わたしもさんかするよう」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:255",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そういえば椎菜ちゃんもいた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:256",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「しぃはダメ。夜は危ないし、それに泣くから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:257",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「ぶー、なかないよぉ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:258",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「絶対泣くわよ。あなたはまだ小さいんだから、我慢しなさい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:259",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「クドさんだってちいさいよぉ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:260",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふ！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:261",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「小さくても、しぃよりは大きいでしょ。それなのにもう泣きそうなのよ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:262",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「そ、その評価に少し泣きそうです…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:263",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あはは…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:264",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「いーくーのー！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:265",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「絶対連れて行かないから！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:266",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "椎菜ちゃんを説得するのに骨が折れそうだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:267",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "でもまあ、女子生徒の参加もクドの参加も決まって、あとは夜を待つだけか。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:268",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「結構人が来てるね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:269",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "夜になり、中庭は参加者でいっぱいになっていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:270",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "なんだか不思議な光景だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:271",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「みんな、そんなに暇なのかしら？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:272",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「そうね。男子に関しては、ほとんど全員が参加してるんじゃない？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:273",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「っていうか、これだけいるとキモ試しって感じがしないわね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:274",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「あー。なんか初詣みたいよね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:275",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "言われてみればそうかもしれない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:276",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それにしてもクド、さっきから全く会話に参加してこないけど…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:277",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「だだだだだだいじょーぶ、だいじょーぶです。だいじょーぶですよ私。ぜんぜん、なんにも、なにひとつのーぷろぶれむなのです！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:278",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "どうやら自己暗示をかけてるみたいだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:279",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "とりあえず、今は好きにさせておこう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:280",
+      "speaker_original": "男子寮長",
+      "speaker_translation": "",
+      "original": "「お、直枝、こんなところにいたのか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:281",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あ、寮長」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:282",
+      "speaker_original": "男子寮長",
+      "speaker_translation": "",
+      "original": "「今日はありがとな。お前のおかげで参加者がこんなに集まったよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:283",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「こっちこそ、コンニャクを運んでもらって助かったよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:284",
+      "speaker_original": "男子寮長",
+      "speaker_translation": "",
+      "original": "「なあに、力があり余ってる奴らばっかりだからな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:285",
+      "speaker_original": "男子寮長",
+      "speaker_translation": "",
+      "original": "「おっと、俺は脅かし役に回るからそろそろ行くな。楽しんでいってくれよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:286",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うん、がんばって」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:287",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "寮長は荷物をいくつか手に取ると、急ぎ足で校舎の中に消えていった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:288",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「そういえば、有月さんが来ていないわね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:289",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「怖くなって逃げちゃったとか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:290",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わわわわわたしは、にげもかくれもしませんよ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:291",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いや、誰もクドのことを言ってないから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:292",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "リトルバスターズで一度経験してるんだし、そこまで怖がることないのに。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:293",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「…お待たせしてすみません」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:294",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「有月さん、ずいぶんと遅かったね？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:295",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そう言ったところで、なにが原因で遅れたのかがわかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:296",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「こんばんわー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:297",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ォフ！",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:298",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "有月さんの後ろから、椎菜ちゃんとおおすみさんが元気よく飛び出した。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:299",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「あれ？　椎菜ちゃん来ちゃったの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:300",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「うん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:301",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「はぁ…有月さん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:302",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「すみません、すぐに連れて帰りますから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:303",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「えー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:304",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「えーじゃないの。まったく、勝手についてきて」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:305",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "椎菜ちゃんがぶーぶーと文句を言う。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:306",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "でもまあ、二木さんの言う通り怪我でもさせたら大変だしね。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:307",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「椎菜ちゃん、今日は本当にだめなんだよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:308",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「えー。わたしもきもだめしたべたいよぉ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:309",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「キモ試しを食べたいって…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:310",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「どうしたの、こっちを見て？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:311",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんの言ったキモダ飯を、椎菜ちゃんが信じちゃってる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:312",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "でも、あの人に言ったところで無駄な気がするなあ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:313",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「はぁ、今から帰ったんじゃ有月さんが参加できないし、かといって椎菜ちゃんを一人で帰すわけにはいかないし」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:314",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「キモ試しには参加させることはできないけど、これが終わるまではここにいてもらって、残った人が面倒見ましょう」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:315",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「いいんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:316",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「あら、かなちゃんらしからぬ柔らかい対応ね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:317",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「かなちゃんって呼ばないでください」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:318",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「まあ、活発な妹を持つ姉として、いろいろ共感できるところがあったということです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:319",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "活発な妹か。確かに、あの人の面倒を見るのは大変だろうな。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:320",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "思わず笑みがこぼれてしまう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:321",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「そのかわり校舎には絶対入れないようにね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:322",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「わかりました」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:323",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「それじゃあしぃ、ここでおおすみさんと一緒に待ってるのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:324",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「えー、きもだめしぃ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:325",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「はぁ…あのね、キモ試しっていうのは――」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:326",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "有月さんが椎菜ちゃんにキモ試しの説明を始める。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:327",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "果たしてうまく伝わるのだろうか？",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:328",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「それじゃあ直枝くん、そろそろ行きましょうか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:329",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そうですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:330",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そういえば、どういう組み合わせで行きます？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:331",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「基本はペアで行くみたいよ。女子と女子で行く人もいるみたいね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:332",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「とりあえず、直枝くんと能美さんペアは確定でしょ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:333",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「あーでも、にゅっふっふ。他に行きたい人がいたりする？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:334",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いえ、僕はもちろんク…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:335",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "と、そこまで言ったところで袖を誰かに引っ張られていることに気が付いた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:336",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あ、あの…リキ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:337",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「どうしたの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:338",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "袖を引っ張っていたのはクドだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:339",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「その、リキと一緒に行きたいとは思いますし、誘ってくれるのは本当にありがたいのですが」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:340",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「私はごーすとも、暗いところも苦手でして…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:341",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "もごもごと口ごもる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:342",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「えーっと、選ばないでほしいってこと？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:343",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あの、選んでほしいとは思いますけど…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:344",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「選ばれたくないのです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:345",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うーん…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:346",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ここまで嫌がってるとかわいそうだしなあ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:347",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「リキが私を選んで、キモ試しに参加しないということはできないものでしょうか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:348",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うん、普通にできないと思うよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:349",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "条件が無茶苦茶すぎる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7004:350",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「それで、誰と一緒に行くの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    }
+  ]
+}

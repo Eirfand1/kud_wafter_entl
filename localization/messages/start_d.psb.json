@@ -1,0 +1,69 @@
+{
+  "format": 1,
+  "script": "start_d.psb",
+  "messages": [
+    {
+      "id": "start_d:0",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "イベントデバッグ開始",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "start_d:12",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「さあ、冷める前に食べにいきましょう」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "start_d:13",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うん…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "start_d:14",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "結局パンツをポケットに忍ばせたまま、部屋を出ることになってしまった…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "start_d:15",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "イベント開始待ち完了",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "start_d:42",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "デバッグ用起動スクリプト",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "start_d:77",
+      "speaker_original": "三人",
+      "speaker_translation": "",
+      "original": "「ちょっと黙ってて！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    }
+  ]
+}

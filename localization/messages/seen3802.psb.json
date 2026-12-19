@@ -1,0 +1,5622 @@
+{
+  "format": 1,
+  "script": "seen3802.psb",
+  "messages": [
+    {
+      "id": "seen3802:0",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "がこん！と、大鍋をガスコンロにセットする。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:1",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "大ぶりなまな板の上には、よく手入れされた包丁。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:2",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ステンレスのバットには、泥のついた、新鮮な野菜が並んでいた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:3",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふーっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:4",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "きらきらと、クドは目を輝かせていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:5",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「れっつ！　かれーぱーてぃーですっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:6",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「おにいちゃんのごはん、たのしみだよぉー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:7",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あ、この子、辛いのだめですから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:8",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「しかし、直枝が料理できたとはね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:9",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「カレーとはまた、男の子だねぇ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:10",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「包丁を握れるって、ポイント高いわよ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:11",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ははは…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:12",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "学食の厨房に立ちつくしている、僕。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:13",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "期待と不安の眼差しを、ビシビシと感じる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:14",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "どうしてこんな事になったかと言うと…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:15",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ごちそうさまでした」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:16",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「お粗末様でした」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:17",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぱん。ふたり手を合わせて、頭を下げる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:18",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「さて、今日のお昼ですが」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:19",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:20",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「お任せしてよいですか、リキ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:21",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あ、そうだったね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:22",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "カレーを作る、という話をしたことを思い出した。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:23",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「材料はあるんだよね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:24",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「はいです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:25",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「とりあえず、お野菜はたっぷりあります」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:26",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "昨日の賞品は、部室の入口のところに山積みになっている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:27",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ルゥとかは？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:28",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「家庭科部の在庫があったかと思います」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:29",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そっか。台所、見せて貰っていい？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:30",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「はいです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:31",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「お鍋がちょっと、小さいね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:32",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「いつもお味噌汁ぐらいしか作りませんからね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:33",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「カレーをつくるには、心許ないですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:34",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…そうだ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:35",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「学食の厨房の道具って、使えないかな？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:36",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ちゃんと洗っておけば、食堂のおばちゃんも文句はないだろうし。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:37",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「使えるでしょうか。部長さんに訊いてみますね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:38",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「えっと部長さんへっと…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:39",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「大鍋がいるのよね？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:40",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「汁物を作る器具類はこことここ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:41",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「棚の中には調味料もあるけど使う？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:42",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あ、じゃあすこしだけ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:43",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ところで、いったいなにを作る気なの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:44",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「よかったら、手伝うわよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:45",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え、でも…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:46",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「いーの、いーの、気にしなくても」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:47",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「そーだ、かなぴょんも助っ人に呼ぼうっと」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:48",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ぶ、部長？　そんな大袈裟なことじゃないですよ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:49",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふー！　ぱーてぃー！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:50",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「みんなでやったほうが、きっと楽しいですよ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:51",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クドが、そういうなら…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:52",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「では私も、氷室さんと椎菜さん、有月さんを誘ってみますー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:53",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "いつのまにやら、学食は華やかになっていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:54",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "じっと見られて、緊張するなぁ…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:55",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "（え、ええと…まずは、どうしよう…）",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:56",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「直枝くん、おろおろしてます」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:57",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「やれやれ、見てられないわね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:58",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「まずは、愛妻のサポートがないとねぇ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:59",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あ、あああ愛妻ではないですっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:60",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そう否定しながらも、クドリャフカは胸の高鳴りを押さえることができなかった――」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:61",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「勝手にストーリーを作られてますっ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:62",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ととと、とクドが厨房の中へ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:63",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "なにはともあれ、助かった…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:64",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「えーと、どうしたですか、リキ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:65",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ご、ごめんね、慣れてなくって」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:66",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「まずは、調味料を確認しておこうと思うんだけど…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:67",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「ええと、ここにあるのは、ごく一般的な調味料ばかりですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:68",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ルゥがあるし、それでも大丈夫かな…？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:69",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「一応、こちらに部室から持ってきた調味料がありますよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:70",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…すごい数だ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:71",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドが指し示す先には、色とりどりの瓶が並んでいる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:72",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "しょうゆっぽいのだけでも何種類あるんだ…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:73",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕の戸惑いを察したのか、クドは解説してくれた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:74",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「こちらから、薄口、濃い口、甘口。魚醤のナンプラー…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:75",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「こっちはテヴアで使われている、マニスとアシンです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:76",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「カレーに醤油を入れてもいいの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:77",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「和風カレーならおいしいですよ。わふー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:78",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「なるほど、それもそっか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:79",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "塩に胡椒に、ハーブっぽいもの。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:80",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "この調子だと、カレースパイスもあることだろう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:81",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「ナツメグ、ターメリック。カルダモンにセージ、サフラン」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:82",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ひとつひとつ瓶を示してくれるが、そもそも字が読めないんですけど…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:83",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "どうもキリル文字で書かれているっぽい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:84",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「とりあえず、スパイスはいったん置いておこうか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:85",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「野菜もまぁ、カレーといえば定番だし…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:86",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "じゃがいも、にんじん、たまねぎといったところだろう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:87",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「メインの具を決めてしまおうか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:88",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「はいですー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:89",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "冷蔵庫と冷凍庫を開けてみる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:90",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "これも、部室にあるものを適当に運んできたのだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:91",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「主要なお肉は、だいたいありますよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:92",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「これは豚肉、こちらは牛肉。鶏肉はささみしかありませんが…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:93",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「これはなんの肉？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:94",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「こちらは、クセが強いので、避けておいたほうがいいかもですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:95",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「テヴアではよく食べるんですが…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:96",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "羊とかだろうか。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:97",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ここは、多数決を採ってみようかな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:98",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「えーと、みなさん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:99",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「はいはい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:100",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「豚肉、牛肉、鶏肉だったら、どれがいいですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:101",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「なによ、そんなの決まってるじゃない」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:102",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「カレーと言ったら、ね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:103",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「他には、考えられないです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:104",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "なんだ、すんなり決まりそうだな。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:105",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「豚肉ね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:106",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「牛肉だわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:107",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「豚肉でしょ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:108",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「鶏肉です」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:109",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "バラバラだった！",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:110",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「し、椎菜ちゃんは？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:111",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「うーん…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:112",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「とりにくしか、たべたことないの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:113",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そ、そうなのか…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:114",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "有月家の食生活を、垣間見てしまった気がする…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:115",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「どうしましょう？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:116",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うーん…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:117",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "顔を見合わせて、二人で困っていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:118",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「何を悩むことがあると言うの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:119",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そもそもカレーのルーツを紐解くと、イギリス海軍に行き着くわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:120",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「彼らの軍隊食を、日本海軍が取り入れたのがすべての始まり」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:121",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「当然、そこに入っているのは牛肉よ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:122",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「にゅっふっふ、固定観念に囚われるとは、氷室さんらしくないわね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:123",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「…なんですって？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:124",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「こんな統計があるわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:125",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ある会社が、カレーに入っているお肉についてアンケートをとったそうよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:126",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「すると６割もの人が、豚肉が好きと答えたの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:127",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「国民食と言えば、みんなポークカレーを想像するのだ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:128",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「それは、単に牛肉を食べ慣れていないだけよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:129",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「日本において、牛肉は長らく高級品だった」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:130",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「庶民の味となるには、貿易自由化まで待たなければいけなかったのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:131",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「だいたいね、あなたたち…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:132",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ビーフカレーとポークカレーが同じ値段だったなら、ビーフを選びたくなるでしょうっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:133",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「は、反論できないっ…！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:134",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「してください」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:135",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「氷室さん、さっきから牛肉を押してますけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:136",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「私はその二択だったら、必ずポークカレーを選びます」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:137",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「強がりじゃないのかしら？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:138",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「確かに、牛肉はおいしいです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:139",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「ですが、ルゥとの相性を考えると、豚肉の甘味が最適と言えます」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:140",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「柔らかく適度にほぐれ、カレー全体に深いコクをくわえる…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:141",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「ポークカレーこそ王道、至高、すべてのスタンダードです！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:142",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「………っ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:143",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「実際、多くのチェーン店が、ポークカレーを採用しています」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:144",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「あーちゃん先輩が言ったように、多くの人に馴染みがあるのは、豚肉なんです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:145",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「…さっきから、聞かせてもらってますけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:146",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「いいお肉を使えばおいしいなんて、そんなの当たり前です」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:147",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「でも、カレーってそういう食べ物でしょうか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:148",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「ヘトヘトになって家に帰ったとき、自然と食卓にある…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:149",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「つまり、庶民の味」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:150",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「だからこそ、一にも二にもコストパフォーマンスが大事っ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:151",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「鶏肉の安さったら、そりゃあすごいんだからっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:152",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「だって、あんな安値で…お肉が、お肉が買えるんだよ！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:153",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "あ、あの有月さんが、口調も忘れて声を荒らげて熱弁している！？",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:154",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「それは、豚肉も同じ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:155",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「いいえ、鶏肉が一番ですっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:156",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「考えてもみて、この世で、家族の次に大切なものはなんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:157",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「妹ね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:158",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「家族の次って言ってるじゃないですかっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:159",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「もちろん、それは愛ね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:160",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「つき合ったこともないくせに…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:161",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ひどっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:162",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ロケット」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:163",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「話になりませんね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:164",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「それは、お金なのっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:165",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「懐を痛めない、それがなによりの優しさ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:166",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「鶏肉はね、人に優しいんですよっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:167",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「だからこそ、あっさりとしていて、あたたかい味わいが出せるんです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:168",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「しぃ、あんたもなんか言ってやりなさい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:169",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「わ、わたしは、なんでもおいしいとおもうなぁ…？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:170",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あんた、誰に育ててもらったと思ってるの！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:171",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「お、おかあさんと、おねえちゃんだよぉっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:172",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「いいから、鶏肉に謝りなさいっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:173",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え、えーと…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:174",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「間をとって、シーフードとかでどうかな…？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:175",
+      "speaker_original": "三人",
+      "speaker_translation": "",
+      "original": "「ちょっと黙ってて！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:176",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ひ、ひどいっ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:177",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「こうなったら、解決策はひとつ…か」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:178",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「勝負ってことね？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:179",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「望むところです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:180",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え、え？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:181",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あの…僕が作るって話は…？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:182",
+      "speaker_original": "三人",
+      "speaker_translation": "",
+      "original": "「ちょっと黙ってて！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:183",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ますますひどいっ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:184",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「誰のカレーが一番おいしいか、全面対決ね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:185",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「言っておくけど、私…勝負事には強いわよ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:186",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「料理では、引けをとるつもりありませんから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:187",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "女の戦いが始まってしまっていた…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:188",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クド、どうしよう…？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:189",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「うーん、どうしましょうか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:190",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「がんばってねぇ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:191",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「能美さん、椎菜ちゃん、二人は審査員ね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:192",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「どのカレーが一番か、判定してちょうだい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:193",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え？　あの、僕は味見しなくていいのかな…？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:194",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「直枝は、なんだか参考にならなさそうだから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:195",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「全部おいしいって言いそう」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:196",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「なんせ、優柔不断だからね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:197",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ひどっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:198",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "しかし、言い返せないのが悔しい…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:199",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「リキ、あのですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:200",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「どうしたの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:201",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「こしょこしょ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:202",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "耳元で、こっそりと囁かれる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:203",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「なるほど…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:204",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「リキ、お願いしますね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:205",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕はクドの提案に頷くと、こっそりと厨房に移動した。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:206",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「じゃあ、一斉にスタートかな？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:207",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "各人、まな板に向かっている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:208",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "さすが厨房、調理道具はいくらでも出てきた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:209",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「いつでも、いいわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:210",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「…ところで、なんで直枝くんも厨房に？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:211",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いや、せめてみんなのお手伝いでもしようと思って」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:212",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「じゃあ、遠慮なく使わせてもらうわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:213",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "自信満々の面々たち。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:214",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "しかし、部長や有月さんはともかくとして…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:215",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんや、二木さんは料理できるんだろうか？",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:216",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「では、調理開始してくださいですー！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:217",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "壁掛け時計を確認して、クドが声をかける。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:218",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "一斉に、食材に手を伸ばしていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:219",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「直枝、さっそくお願いしていい？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:220",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「なにかな？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:221",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「ごみ、捨てて欲しいんだけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:222",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "二木さんは、先ほどからトントンと、軽快な音をたてている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:223",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "たまねぎをみじん切りにしているようだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:224",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「じゃあ、皮は捨てておくね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:225",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "茶色の皮や、芯を回収していく。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:226",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "その間も、軽快な音は響いている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:227",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "トントントントン…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:228",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "トントントントントントントントントントントントントントントントン…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:229",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ふ、二木さん、切りすぎじゃないかな？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:230",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「私に言わないでよっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:231",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「だって、ここに『みじん切り』にしろって書いてあるのよ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:232",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "二木さんが指差すのは、ルゥのパッケージだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:233",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そこには、ごく簡単にカレーの作り方が書いてある。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:234",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「当然、粉みじんにしなくちゃいけないでしょっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:235",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いや、そんなにまっすぐ解釈しなくても…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:236",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そもそも、二木さんって…、料理できるの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:237",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「家庭科では…やったことあるから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:238",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「だって…えぐっ…レシピ守らないと、おいしくできないでしょ…？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:239",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「な、泣いてるよ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:240",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「目に染みるのよ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:241",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ところで、部長は…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:242",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「あーちゃん先輩なら、ジュースを買いにいくとか言ってたけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:243",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ジュース？　なんでまた…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:244",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「かなちゃん、お待たせー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:245",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「ぐすっ…遅いですよぅ。あとかなちゃんって呼ばないで下さい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:246",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「で…なに買ってきたんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:247",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「にゅっふっふー、このパインジュースこそ秘密兵器なのだ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:248",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「これで豚肉を漬け込むことで、よりジューシーになるのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:249",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「なんで、レシピにない工程を付け加えようとするんですかっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:250",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ええっ、怒られた！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:251",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「怒りますよっ、余計なことしないでくださいっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:252",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「でもでも、おいしいのよ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:253",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「あと、この酢こんぶを入れてもおいしいし」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:254",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「絶対止めてくださいねっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:255",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「まぁまぁ、固いこといいなさんな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:256",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「あ、にんじん切っちゃうわね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:257",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "見事な手際で、包丁を走らせる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:258",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "あっという間に、皮を剥いてしまっていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:259",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「さすが、家庭科部部長ですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:260",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「熟年の経験というものだよ、直枝くん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:261",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「あとはこれを乱切りにして…と」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:262",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「ちょっと、あーちゃん先輩！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:263",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「な、なによ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:264",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「そんな風に適当に切るの、やめてくださいっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:265",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「火の通りが変わってくるじゃないですかっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:266",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「気にしすぎよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:267",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「いいえ、許しません」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:268",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「ちゃんと、２センチ角にきっちり切ってくださいっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:269",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "このコンビは、中々大変そうだ…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:270",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あ、じゃあにんじんの皮も捨てておきますね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:271",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "回収して、その場をそそくさと去った。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:272",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "さて、これを生ゴミ用のゴミ袋に入れて…と。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:273",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「直枝くん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:274",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ん？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:275",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「にんじんの皮、使わないんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:276",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「使わないっていうか、捨てちゃうけど…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:277",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「そんなの、もったいない」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:278",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「もらってもいい？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:279",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「皮なんて、どうするの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:280",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「いい出汁がでますから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:281",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あと、この大根なんですけど…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:282",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「カレーに、大根を使うの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:283",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「いいえ、葉っぱのところ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:284",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「これも、もらっていいですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:285",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「い、いいけど…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:286",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「ありがとう」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:287",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「これも、おいしい出汁がでますから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:288",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "にんじんの皮と、大根の葉っぱを手に入れた有月さん。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:289",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ざく切りにして、ことこと煮ていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:290",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…ぐす」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:291",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "あれ、涙が出てきたぞ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:292",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "きっと、さっきのたまねぎが染みたんだろう…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:293",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「…ふむ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:294",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "と、隣を見る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:295",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "携帯電話とにらめっこしながら、なにやら考え込んでいた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:296",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そういえば、氷室さんって料理は…？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:297",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「できそうにもないっていうの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:298",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「なんとなく、イメージ的に」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:299",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「失礼ね、直枝くん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:300",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「お姉さんは、深く傷ついたわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:301",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「どうせ、生活力のない駄目な女だって思ってるんでしょうっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:302",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いえ、そこまではっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:303",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「手料理のひとつもできず、可愛げのない行き遅れになるって思ってるんでしょうっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:304",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そして世を恨みつつ、ひとり孤独な老後を送るんだろうって、そう思ってるんでしょうっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:305",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そんなイメージを持ってるなんて、酷すぎるわよっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:306",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「私だって、女の子らしいところあるんだからねっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:307",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「す、すみませんっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:308",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「まあ、料理なんてできないんだけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:309",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あたってるんじゃないですか…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:310",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ま、余裕よ。レシピも分かったし」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:311",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「多段衝突式ハイブリッドロケットを作るよか、ずっと簡単でしょ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:312",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そりゃそうでしょうけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:313",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "再び、まじまじと携帯に見入る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:314",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「なるほど、まずは野菜を細かく切り刻む…か」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:315",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「これでいいか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:316",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そういって、用意したのはミキサーだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:317",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "適当に切った野菜を、ぽいぽいと放り込んで…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:318",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ぽちっとな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:319",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "どががががががが！！！",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:320",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "もの凄い音をたてて、野菜を砕き始めた？",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:321",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「氷室さん！　なんか煙吹いてるんですけどっ！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:322",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「パワーが足りないわねぇ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:323",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ちょっと弄っちゃいましょう」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:324",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "白衣からドライバーを取り出して、分解してるぞ…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:325",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "すでに、料理の体をなしていなかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:326",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「カレーのいい匂いがしてきましたね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:327",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「おなかすいたよぉ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:328",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "テーブルについて、にこにこと微笑みあっている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:329",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "調理は進み、すでに煮込みに入っているのだが…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:330",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「お水はきっちり４００ｃｃ、カレールゥはちょうど半分入れた…と」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:331",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「かなきゅん、失礼っ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:332",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ちゃぽちゃぽと、得体のしれないものが投下されている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:333",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「あーちゃん先輩！　なに入れたんですかぁっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:334",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「チョコ、ソース、あとインスタントコーヒーを少々」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:335",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「やめてくださいっ、やめてくださいっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:336",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「レシピにないことをしないでくださいっ！！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:337",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "相変わらず揉めてるなぁ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:338",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あの、お二人とも」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:339",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「ルゥ、もらってもいいですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:340",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「有月さんの分、渡さなかったっけ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:341",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あんまり使わないから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:342",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「新しいの、封開けるの勿体なくて」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:343",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「ひとかけらだけ、もらっていきますね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:344",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "十分の一ぐらいの量を持っていく。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:345",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あの、有月さん？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:346",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そんな量で、足りるの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:347",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「足りるの、じゃなくて、足りさせるんです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:348",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「カレールゥは、一食につき一個」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:349",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「有月家の鉄則ですから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:350",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「一個って…有月さんちは三人家族で、だとすると…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:351",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "とても足りないように思える。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:352",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「マーガリンと小麦粉でかさを増します」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:353",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あとさっきの出汁をくわえて、じゃがいもでとろみをつけて…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:354",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…ぐす」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:355",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "また涙が出てきた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:356",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "きっと、香辛料がきつすぎるんだな…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:357",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「まだ水分が多いわねぇ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:358",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "さっきから、氷室さんは強火で煮続けている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:359",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そろそろできるのだろうか？",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:360",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「って、もうカラカラじゃないですか！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:361",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「これ、ドライカレーにしても、加熱しすぎじゃ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:362",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「しょうがないじゃない、そういう作り方なんだから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:363",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いったい、どんなレシピなんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:364",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:365",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "携帯を見せてくれる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:366",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「宇宙食の作り方、加水還元カレー編…？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:367",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「なんせ、軽くなくちゃいけないから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:368",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「こうやって、可能な限り水分を飛ばしておかないとね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:369",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「な、なんでこんな、妙な作り方をするんですかっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:370",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「それは、こっちの質問よ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:371",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「宇宙に持って行けないものを作る意味なんて、ないでしょ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:372",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ありますから！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:373",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "根本的に、この人はズレている…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:374",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「完成ねっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:375",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「不本意ですが…一応」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:376",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「私も、できました」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:377",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「完璧ね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:378",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "同時に、各人カレーを完成させていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:379",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「では、さっそくいただきます」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:380",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「にゅっふっふっ、まずは私たちのポークカレーからね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:381",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「複雑に絡み合う、芳醇な味わいを堪能するがいいわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:382",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "お皿を、二人の前に置く。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:383",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「こ、これは？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:384",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「なんだか、どすぐろい…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:385",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「そ、そうかな？　光の加減じゃない？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:386",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「…あーちゃん先輩、ちゃんと説明してあげてください」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:387",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「いやー、プルーンを入れてみたら、こんななっちゃって…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:388",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「ぷ、プルーンですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:389",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「いいらしいのよ、これが」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:390",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ま、初めて試してみたら、ちょっと加減を間違えたみたいで…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:391",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「だから私は、やめておけっていったんですっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:392",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「いやー、でもおいしいかもしれないし」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:393",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "二人の個性がぶつかりあったカレー。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:394",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "その味はと言うと…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:395",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「………」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:396",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "すごくコメントしづらそうな顔をしているぞ…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:397",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「甘くて、しょっぱい感じですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:398",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「あじがよくわかんないよぉ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:399",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「不評みたいですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:400",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「かなたんは、料理経験が少ないから、仕方ないか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:401",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「全部あーちゃん先輩のせいなんですけど。あと、かなたんってなんですか！　やめてください！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:402",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「じゃあ、次は私」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:403",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "有月さんが、カレーを差し出す。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:404",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「淡い色のカレーですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:405",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "早速、クドは口に運ぶ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:406",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あっさりとしていて、いいお味です」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:407",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「私は好きですよ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:408",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「でも、ちょっとものたりないよぉ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:409",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「しぃ、あんたいつからそんな贅沢になったの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:410",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「お肉が食べられるだけ、ありがたいと思いなさいっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:411",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「ま、まあまあ、有月さん…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:412",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「さて。どきなさい、前座たち」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:413",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「うぅ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:414",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「私が最高のビーフカレーをごちそうしてあげるわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:415",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「さ、召し上がれ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:416",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「…なんですか、これ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:417",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "目の前に置かれた、お皿。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:418",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そこには、真四角の固形物がある。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:419",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「これはね、宇宙食カレーよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:420",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「こうやって熱湯をかけることで、たちまちふやけるの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:421",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "じょぼじょぼと、やかんからお湯を注いでいく。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:422",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "すると、びちゃびちゃになったカレーが現れていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:423",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「………」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:424",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "うわぁ、って顔をしているぞ…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:425",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「い、いただきましょうか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:426",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「そ、そうだねぇ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:427",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "気を取り直して、ぱくりと一口。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:428",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「………」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:429",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "お世辞にも褒められないという顔をしていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:430",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「口にすると、眼前に星々が広がるでしょう？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:431",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「青き星、母なる地球を見下ろしながら、カレーを食べる…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:432",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「こんな幸せがあるかしら？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:433",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「おいしくない」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:434",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「なんですってぇっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:435",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "三人とも、評価は芳しくなかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:436",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "残されたのは『イマイチ』の烙印を押された、カレーがみっつ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:437",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そして、なんだかへこんでいる女の子たち。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:438",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「私たち…なんのために争ってたのかしら」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:439",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「組む相手を間違えたような気がします」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:440",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「せっかくのお肉を、無駄にしちゃうなんて…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:441",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「宇宙食にカレーは適してないのかしら」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:442",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "若干一名、別のことを考えているみたいだけど…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:443",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「あれ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:444",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「なんだか、いいにおいがするよぉ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:445",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「って、直枝？　なにやってるのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:446",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「もしかして…カレー、作り直してます？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:447",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「作り直すというか、再利用ってところかな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:448",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "鍋を回収していく。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:449",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そして、大鍋にまとめていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:450",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そこではあらかじめ、トマトを煮込んでおいたのだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:451",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "みんなの調理を手伝いながら、こっそりと仕込んでおいたものだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:452",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「部長と二木さんのカレーは、味の要素が多すぎるんですよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:453",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「市販のカレールゥに、あれだけ隠し味を入れれば、喧嘩しちゃいます」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:454",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「だから、有月さんのカレーと混ぜ合わせれば、ちょうどよくなると思います」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:455",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「氷室さんの宇宙カレーは、水でふやかすから、べちゃべちゃになっちゃうんですよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:456",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「こうやってトマトで煮込めば、おいしくなるはずです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:457",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「トマトはバラバラの味をまとめてくれますし、ね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:458",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「直枝…すごい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:459",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「むむむ、やるわねぇ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:460",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「…おいしそう」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:461",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あとは重量さえクリアできればね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:462",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "若干一名を除いて、尊敬の眼差しを受ける。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:463",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "全部クドの受け売りだなんて、とても言い出せないな…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:464",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「はい、できましたよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:465",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「みんなで食べましょう？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:466",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "どうも、クドはこうなりそうなことを見越していたようで。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:467",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "こっそりと僕に、下ごしらえしてはどうかと、勧めてくれたのだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:468",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「…ふふ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:469",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "さすがだなぁ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:470",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「では、改めて…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:471",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「れっつ、かれーぱーてぃーなのですーっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:472",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「ではみなさん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:473",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぱん、とクドがいつものように手を合わせた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:474",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「いただきますー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:475",
+      "speaker_original": "全員",
+      "speaker_translation": "",
+      "original": "「いただきまーすっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:476",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕たちは、中庭へやってきていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:477",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "せっかくなので、外で食べようという話になったのだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:478",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "レジャーシートを広げて、ピクニック気分でカレーを囲んでいた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:479",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「おいしー♪」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:480",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「やるわね、直枝くん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:481",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「あーちゃん先輩の作ったカレーよりも、ずっとまともですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:482",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「うるさいわね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:483",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「お肉、たくさん入ってる…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:484",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「たんぱく質をたくさんとって、大きくなりなさい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:485",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「なぜ、そんなに胸を張るのですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:486",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「他意はないけど？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:487",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "和やかな食事風景だった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:488",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「トッピングも色々と用意したので、お好きにどうぞ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:489",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "めぼしい調味料を広げてみる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:490",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「カレーはやっぱり、激辛でなくちゃね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:491",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ちょっとスパイスかけすぎじゃない？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:492",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「部長もいかがですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:493",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「私は辛いのは苦手だから、このままでいいわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:494",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「私はお醤油、ちょっとだけ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:495",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「ケチャップもらえるかな？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:496",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「…かなちゃん、にんじんもちゃんと食べないとだめよ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:497",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「ひとを何だと思っているんですか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:498",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「おいしー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:499",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "みんな、思い思いに楽しんでくれていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:500",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "さて、僕もいただこうかな。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:501",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あつっ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:502",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わわ、リキ…だいじょうぶですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:503",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「スプーン貸してみてください」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:504",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドが、木のスプーンを受け取る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:505",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「ふー、ふーっ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:506",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "熱冷ましのため吹いてくれる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:507",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "うーん、これは恥ずかしいぞ…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:508",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「はい、どうぞ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:509",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あ、うん。ありがと…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:510",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ってなに、口を開けなきゃだめなの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:511",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あーんってしてください」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:512",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「……」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:513",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕は思わず、周りを見回した。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:514",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「しぃ、見ちゃだめよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:515",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「なんでぇ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:516",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「若さとは、無鉄砲さでもあるのね…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:517",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「あ、私たちのことは気にせずどうぞ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:518",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「気になるよっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:519",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「リキ、早くしてください」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:520",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "しかも怒られた！",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:521",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あ、あーん…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:522",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ご、拷問だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:523",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…おいしいね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:524",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "自分の作ったものなのに。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:525",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "正確に言うと…みんなが作って、クドがまとめたもの、か。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:526",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "複雑な味わいが、爽やかな酸味で見事にまとまっていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:527",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「トマト、恐るべし」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:528",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「トマトを馬鹿にしないでよね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:529",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うわぁっ、いきなりなに？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:530",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「トマトは、冷やしてよし温めてよし潰してよしの万能食材よ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:531",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「ぐちゅぐちゅが嫌などとのたまう輩は、煉獄で焼きトマトとなるがいいわ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:532",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "なんだか物騒なことを口にしている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:533",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "要約すると多分『トマト大好き』なだけだろう…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:534",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「にしても、あなたたち…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:535",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "はぁ、とひとつため息。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:536",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「本当にバカップルね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:537",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "吐き捨てるように罵られる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:538",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ぐっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:539",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「バカップルね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:540",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「二回も言われたっ！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:541",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そして、そのとおりなので、何も言い返せなかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:542",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「どうかしましたかー？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:543",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そして笑顔のクド。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:544",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドだけが何もわかっていなかった…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:545",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "……",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:546",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:547",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "後片付けが終わるころには日が傾いていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:548",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "女子寮へ帰る部長や二木さんを見送る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:549",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんは、なにやらすることがあるらしく、一人でどこかへ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:550",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "騒がしい有月姉妹は、一緒に帰っていった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:551",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ふぅ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:552",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕はタオルで汗を拭くと、ベンチに座った。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:553",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ん…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:554",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "夏の夕焼けは、どこか懐かしい気持ちになる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:555",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「みんな…うまくやってるかな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:556",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "思い浮かぶ顔は様々だったけれど…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:557",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕と同じように、思い出していてくれたらうれしかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:558",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "と、そのとき。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:559",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「っわっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:560",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "頬に、いきなり冷たいものを感じた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:561",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「りーきっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:562",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「びっくりした…驚かさないでよ、クド」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:563",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「お疲れ様でした」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:564",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「お茶とサイダー、どっちがいいですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:565",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「えっと、サイダーで」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:566",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「はい、どうぞ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:567",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "缶ジュースを渡される。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:568",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "かしゅ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:569",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "プルトップを引き上げ、炭酸飲料を飲む。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:570",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ふーっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:571",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「すっきりしゃっきり」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:572",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「なんですか、そのせりふ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:573",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いや、そんなＣＭがあったなぁって」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:574",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「ふふっ、変なＣＭです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:575",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うん…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:576",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ごくごくと飲んでいると、不意に肩に重みを感じた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:577",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「リキ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:578",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「んー？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:579",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「何を考えていますか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:580",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「特に何も…ううん、そうじゃないな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:581",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「夏の夕日って、なんか懐かしさを誘うよねって」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:582",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「友だちと長い間遊んでいて、もうすぐ別れなければいけない…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:583",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「そんな時間を思い出しますか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:584",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クドはどう？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:585",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「うーん、私にはわかりません」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:586",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「外国を回っているときは、そんな経験はありませんでしたから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:587",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「いつも長く伸びる影だけ、つれていましたよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:588",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕の頬を、髪の毛がくすぐる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:589",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "肩の上にあるのは、他人の重み。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:590",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ずしりと重たいような、そうでもないような。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:591",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「でもその影は気まぐれで、一緒に帰ってくれる時間はばらばらなのです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:592",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「早かったり遅かったりします」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:593",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あの街では長くいてくれたのに、違う街だとあっという間にいなくなってしまう…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:594",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「一晩中いてくれたこともありましたけどね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:595",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「白夜？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:596",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「そうです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:597",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「北欧の基地の白夜は、とても美しかったですよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:598",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あれも夏のころの記憶です」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:599",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドはそこでも、ひとりだったのだろうか。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:600",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クドは、どの街が一番好きだった？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:601",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「そんなの、決まってます」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:602",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「私の友だちが、たくさんいる街です」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:603",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「リキがいる…この街です」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:604",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ん…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:605",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぎゅっと、僕のことを抱きしめてくれる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:606",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「私は夕日を見ると、すこし哀しくなります」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:607",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「どうして？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:608",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「どうしようもなく弱くて、逃げることしかできなくて…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:609",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「そんな後悔を、思い出すからです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:610",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クドは、一人じゃないよ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:611",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「はいです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:612",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「もう、一人じゃありません」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:613",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「私を友だちと呼んでくれる、みなさんが…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:614",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「私を好きと言ってくれる、リキがいます」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:615",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「まだ…弱いままですけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:616",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「でも、いまなら…逃げずにいられるかもしれません」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:617",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "なにから、とは聞かなかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:618",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それはきっと、クドの一番大切な想いなのだろう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:619",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "だったら、なにがあろうとも、僕は側にいてあげたいと思った。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:620",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「リキ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:621",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「私に、勇気を与えてくれる人…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:622",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ちゅ、と僕の頬にキスをして。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:623",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕たちは頬を寄せ合って、じっと夕日を眺めていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "path": "PSP_GAME/USRDIR/SCR/start_d.psb",
+  "source_sha256": "03f352cd85d21e00edc7c2b57c4aa973c20e8c738b5b4ec5e254f1ef22fe43eb",
+  "records": [
+    {
+      "line_id": 0,
+      "offset": 1104,
+      "byte_budget": 20,
+      "source": "イベントデバッグ開始",
+      "speaker_offset": 1131,
+      "speaker": "",
+      "id": "start_d:0"
+    },
+    {
+      "line_id": 12,
+      "offset": 1947,
+      "byte_budget": 38,
+      "source": "「さあ、冷める前に食べにいきましょう」",
+      "speaker_offset": 1992,
+      "speaker": "クド",
+      "id": "start_d:12"
+    },
+    {
+      "line_id": 13,
+      "offset": 2038,
+      "byte_budget": 10,
+      "source": "「うん…」",
+      "speaker_offset": 2055,
+      "speaker": "理樹",
+      "id": "start_d:13"
+    },
+    {
+      "line_id": 14,
+      "offset": 2101,
+      "byte_budget": 70,
+      "source": "結局パンツをポケットに忍ばせたまま、部屋を出ることになってしまった…。",
+      "speaker_offset": 2178,
+      "speaker": "",
+      "id": "start_d:14"
+    },
+    {
+      "line_id": 15,
+      "offset": 2714,
+      "byte_budget": 20,
+      "source": "イベント開始待ち完了",
+      "speaker_offset": 2741,
+      "speaker": "",
+      "id": "start_d:15"
+    },
+    {
+      "line_id": 42,
+      "offset": 6971,
+      "byte_budget": 24,
+      "source": "デバッグ用起動スクリプト",
+      "speaker_offset": 7002,
+      "speaker": "",
+      "id": "start_d:42"
+    },
+    {
+      "line_id": 77,
+      "offset": 10224,
+      "byte_budget": 22,
+      "source": "「ちょっと黙ってて！」",
+      "speaker_offset": 10253,
+      "speaker": "三人",
+      "id": "start_d:77"
+    }
+  ]
+}

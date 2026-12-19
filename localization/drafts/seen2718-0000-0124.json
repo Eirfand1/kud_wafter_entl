@@ -1,0 +1,1013 @@
+{
+  "format": 1,
+  "script": "seen2718.psb",
+  "source_sha256": "6f731d0c9d2a1461651c50f5c60ede7a81424bb0d83372971d471e40e5e48eab",
+  "messages": [
+    {
+      "id": "seen2718:0",
+      "speaker_original": "",
+      "original": "心臓がドキドキいっていた。",
+      "translation": "My heart was pounding.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:1",
+      "speaker_original": "",
+      "original": "まるで自分の体じゃないような、そんな過度な緊張…。",
+      "translation": "I was so nervous that my body hardly felt like my own...",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:2",
+      "speaker_original": "",
+      "original": "でも、きっとそれは僕だけじゃない、はず。",
+      "translation": "But surely I wasn't the only one feeling that way.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:3",
+      "speaker_original": "クド",
+      "original": "「そ、それでは…では、ど、どうぞ」",
+      "translation": "W-well, then... um, p-please come in.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:4",
+      "speaker_original": "",
+      "original": "ドアを開けて招き入れられる。",
+      "translation": "She opens the door and invites me inside.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:5",
+      "speaker_original": "",
+      "original": "夜のせいか、部屋はやけに静かに感じる。",
+      "translation": "Maybe it's because it's nighttime, but the room feels strangely quiet.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:6",
+      "speaker_original": "",
+      "original": "それはドアを閉じると、さらに濃いものになって否応なしにお互いを意識してしまう。",
+      "translation": "Once the door closes, that silence deepens, making us painfully aware of each other.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:7",
+      "speaker_original": "",
+      "original": "二人だけの空間がうまれた。",
+      "translation": "Now we're alone, in a space that's just for the two of us.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:8",
+      "speaker_original": "",
+      "original": "ごくりと…唾を飲み込んだ瞬間──",
+      "translation": "Just as I nervously swallow--",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:9",
+      "speaker_original": "クド",
+      "original": "「わふっ！」",
+      "translation": "Waf!",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:10",
+      "speaker_original": "",
+      "original": "部屋の電気は消える。",
+      "translation": "The lights in the room go out.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:11",
+      "speaker_original": "クド",
+      "original": "「わ、わふっ、リキ、そんないきなりなんて…私…」",
+      "translation": "W-waf, Riki! This is so sudden... I...",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:12",
+      "speaker_original": "クド",
+      "original": "「同じ部屋で暮らすというのですから、当然そういうことは意識していましたしっ、あ、あのっ決してそういう期待をしていたわけではないのですが…」",
+      "translation": "Since we'll be living in the same room, of course the thought crossed my mind! B-but, um, please don't think I was expecting anything...",
+      "display_translation": "I knew what sharing a room could mean! B-but I wasn't expecting anything...",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:13",
+      "speaker_original": "クド",
+      "original": "「覚悟もしていましたしそういうお気持ちは大変嬉しいのですがやっぱり怖さもありましてっ」",
+      "translation": "I've prepared myself, and I'm very happy you feel that way, but I'm still a little scared!",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:14",
+      "speaker_original": "クド",
+      "original": "「り、リキも男の子でしょうから、ぇ、え、えっ」",
+      "translation": "Y-you're a boy too, Riki, so, um, er...",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:15",
+      "speaker_original": "クド",
+      "original": "「えっちなことも興味津々でしょうしっ！　私を選んでくれたことはとってもとっても光栄恐悦至極ではありますがっ」",
+      "translation": "I'm sure you're curious about naughty things! And I'm very, very honored that you chose me!",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:16",
+      "speaker_original": "クド",
+      "original": "「は、初めてのことですので、どこまでご期待に添えることができるかわかりませんが、誠心誠意努めさせていただきたい所存でありまして…」",
+      "translation": "I-it's my first time, so I don't know how well I'll live up to your expectations, but I intend to do my very best...",
+      "display_translation": "I-it's my first time. I may not meet your expectations, but I'll do my best...",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:17",
+      "speaker_original": "",
+      "original": "この夏休み…クドと同じ部屋で過ごす初めての夜…。",
+      "translation": "This summer vacation... my first night sharing a room with Kud...",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:18",
+      "speaker_original": "",
+      "original": "どうして僕たちがこんな状況になったのか…。",
+      "translation": "How did the two of us end up in this situation...?",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:19",
+      "speaker_original": "",
+      "original": "これは不幸な事故が偶然重なり…。",
+      "translation": "It all began with a series of unfortunate accidents...",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:20",
+      "speaker_original": "",
+      "original": "そして一握りの勇気と優しさの結果だった。",
+      "translation": "And a little bit of courage and kindness.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:21",
+      "speaker_original": "",
+      "original": "そう、これはクドと過ごす夏の物語──…。",
+      "translation": "Yes, this is the story of a summer spent with Kud--",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:22",
+      "speaker_original": "理樹",
+      "original": "「う…ん…」",
+      "translation": "Mmm...",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:23",
+      "speaker_original": "",
+      "original": "差し込む日の光と、微かな異音で目が覚めた。",
+      "translation": "The sunlight streaming in and a faint, unfamiliar noise wake me.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:24",
+      "speaker_original": "",
+      "original": "枕もとの携帯を見る。",
+      "translation": "I look at the phone beside my pillow.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:25",
+      "speaker_original": "理樹",
+      "original": "「…えっと…」",
+      "translation": "...Um...",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:26",
+      "speaker_original": "",
+      "original": "時間は…、７時半！",
+      "translation": "It's... seven thirty!",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:27",
+      "speaker_original": "理樹",
+      "original": "「寝坊したっ」",
+      "translation": "I overslept!",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:28",
+      "speaker_original": "",
+      "original": "慌てて飛び起きた。",
+      "translation": "I jump out of bed in a panic.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:29",
+      "speaker_original": "",
+      "original": "改めて携帯をチェック。",
+      "translation": "I check my phone again.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:30",
+      "speaker_original": "",
+      "original": "クドからのメールがきていた。",
+      "translation": "There are messages from Kud.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:31",
+      "speaker_original": "",
+      "original": "『ぐっどもーにんぐですー　（＞ω＜）ﾉｼ』",
+      "translation": "'Good morning! (>w<)/'",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:32",
+      "speaker_original": "",
+      "original": "『ぐっどもーにんぐー？　（＞ω＜）ノシ』",
+      "translation": "'Good morning...? (>w<)/'",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:33",
+      "speaker_original": "",
+      "original": "『おはようございますーリキー？　ヽ≡ノ（＞ω＜）』",
+      "translation": "'Good morning, Riki? (>w<)/'",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:34",
+      "speaker_original": "",
+      "original": "『…リキー…』",
+      "translation": "'...Riki...'",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:35",
+      "speaker_original": "",
+      "original": "うわああーっ。",
+      "translation": "Aaaah!",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:36",
+      "speaker_original": "理樹",
+      "original": "「ごめん、今起きたよ…」",
+      "translation": "Sorry, I just woke up...",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:37",
+      "speaker_original": "",
+      "original": "送信。",
+      "translation": "Send.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:38",
+      "speaker_original": "",
+      "original": "すぐ電話が掛かってきた。",
+      "translation": "My phone rings almost immediately.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:39",
+      "speaker_original": "理樹",
+      "original": "「おはようクド」",
+      "translation": "Morning, Kud.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:40",
+      "speaker_original": "クド",
+      "original": "『おはようですー。お寝坊さんですね、リキは』",
+      "translation": "Good morning! You're quite the sleepyhead, Riki.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:41",
+      "speaker_original": "理樹",
+      "original": "「ごめん…」",
+      "translation": "Sorry...",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:42",
+      "speaker_original": "クド",
+      "original": "『いえいえ。お休みですからしょうがないですよ』",
+      "translation": "Oh, don't worry. It's vacation, after all.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:43",
+      "speaker_original": "",
+      "original": "電話の向こうのクドはくすくす笑っている。",
+      "translation": "Kud giggles on the other end of the phone.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:44",
+      "speaker_original": "クド",
+      "original": "『寮の外で待ってますー』",
+      "translation": "I'm waiting outside the dorm!",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:45",
+      "speaker_original": "理樹",
+      "original": "「うん。待っててクド」",
+      "translation": "Okay. I'll be right there, Kud.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:46",
+      "speaker_original": "",
+      "original": "ぴ。携帯をたたみ、僕は急いで身支度を整えにかかった。",
+      "translation": "Beep. I snap my phone shut and hurry to get ready.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:47",
+      "speaker_original": "理樹",
+      "original": "「クド、ごめん。お待たせ」",
+      "translation": "Sorry to keep you waiting, Kud.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:48",
+      "speaker_original": "クド",
+      "original": "「ぐっどもーにんぐなのです」",
+      "translation": "Good morning!",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:49",
+      "speaker_original": "クド",
+      "original": "「ストレルカもヴェルカもご挨拶なのですー」",
+      "translation": "Strelka and Belka say good morning too!",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:50",
+      "speaker_original": "",
+      "original": "オンオン。[cut]ヴァウー。",
+      "translation": "Woof, woof.[cut]Bow-wow!",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:51",
+      "speaker_original": "",
+      "original": "オンオン。ヴァウー。",
+      "translation": "Woof, woof. Bow-wow!",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:52",
+      "speaker_original": "理樹",
+      "original": "「おはよう、ヴェルカ、ストレルカ」",
+      "translation": "Morning, Belka. Morning, Strelka.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:53",
+      "speaker_original": "",
+      "original": "お座りをしたストレルカの頭を軽く撫でる。",
+      "translation": "I gently pat Strelka on the head as she sits there.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:54",
+      "speaker_original": "",
+      "original": "ヴェルカは、と言うと落ち着きなく走り回っていた。",
+      "translation": "Belka, meanwhile, is running around restlessly.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:55",
+      "speaker_original": "",
+      "original": "というよりてこてこと歩き回る子犬たちの行く手を遮って連れ戻すのに忙しいらしい。",
+      "translation": "Or rather, she's busy cutting off the toddling puppies and herding them back.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:56",
+      "speaker_original": "クド",
+      "original": "「ヴェルカもすっかりおねえさんになりましたね」",
+      "translation": "Belka really has become a proper big sister, hasn't she?",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:57",
+      "speaker_original": "",
+      "original": "クドがしみじみと呟くので思わず笑ってしまう。",
+      "translation": "Kud sounds so earnest that I can't help laughing.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:58",
+      "speaker_original": "クド",
+      "original": "「なんですか、リキ？　何かおかしいこと言いましたか、私？」",
+      "translation": "What is it, Riki? Did I say something funny?",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:59",
+      "speaker_original": "理樹",
+      "original": "「ううん。そういうわけじゃないけど」",
+      "translation": "No, it's not that.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:60",
+      "speaker_original": "クド",
+      "original": "「ココナッツもペリメニも、おねえさんの言うことを聞かなきゃダメですよ」",
+      "translation": "Coconut, Pelmeni, you have to listen to your big sister!",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:61",
+      "speaker_original": "",
+      "original": "クドもちょっとお説教口調だ。",
+      "translation": "Now Kud sounds a little like she's giving a lecture too.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:62",
+      "speaker_original": "",
+      "original": "ストレルカはあくびをしている。",
+      "translation": "Strelka yawns.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:63",
+      "speaker_original": "",
+      "original": "ウォオン？",
+      "translation": "Woof?",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:64",
+      "speaker_original": "",
+      "original": "母は強し。",
+      "translation": "Mothers really are strong.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:65",
+      "speaker_original": "",
+      "original": "のんきなものだった。",
+      "translation": "She's completely unconcerned.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:66",
+      "speaker_original": "",
+      "original": "子犬たちは少し前に産まれたストレルカのこどもたち。",
+      "translation": "The puppies are Strelka's children, born not long ago.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:67",
+      "speaker_original": "",
+      "original": "白いのがココナッツ。",
+      "translation": "The white one is Coconut.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:68",
+      "speaker_original": "",
+      "original": "ストレルカそっくりなのがペリメニ。",
+      "translation": "The one who looks just like Strelka is Pelmeni.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:69",
+      "speaker_original": "",
+      "original": "名付け親は鈴と小毬さんだ、と聞いたことがある。",
+      "translation": "I remember hearing that Rin and Komari named them.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:70",
+      "speaker_original": "",
+      "original": "重大なその役目のために、鈴は小毬さんといっしょに一週間以上悩んで決めたらしい。",
+      "translation": "Apparently, Rin and Komari spent over a week agonizing over that important responsibility.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:71",
+      "speaker_original": "",
+      "original": "両方とも食べ物の名前なのがふたりらしいというかなんというか。",
+      "translation": "Somehow, the fact that they're both named after food seems just like those two.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:72",
+      "speaker_original": "",
+      "original": "なんでも伝統なんだそうだ。何の伝統か僕にはさっぱりわからない。",
+      "translation": "It's a tradition, apparently. What sort of tradition, I have absolutely no idea.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:73",
+      "speaker_original": "理樹",
+      "original": "「ココナッツはどうして真っ白いんだろうね、クド」",
+      "translation": "Why is Coconut completely white, Kud?",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:74",
+      "speaker_original": "クド",
+      "original": "「ストレルカの母系血統は白いアラスカンマラミュートだったらしいですから、隔世遺伝かもしれませんね」",
+      "translation": "Apparently Strelka's maternal line includes a white Alaskan Malamute, so it might be a throwback.",
+      "display_translation": "Strelka has white Alaskan Malamutes on her mother's side. Perhaps it's a throwback.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:75",
+      "speaker_original": "",
+      "original": "アラスカンマラミュートはシベリアンハスキー同様、犬種の名前だ。",
+      "translation": "Like the Siberian Husky, the Alaskan Malamute is a breed of dog.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:76",
+      "speaker_original": "",
+      "original": "アラスカとシベリアという異なった土地で飼われていた犬種。",
+      "translation": "The breeds were raised in different places: Alaska and Siberia.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:77",
+      "speaker_original": "",
+      "original": "ペリメニのほうはココナッツと違い灰色の体毛を持っている。",
+      "translation": "Unlike Coconut, Pelmeni has gray fur.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:78",
+      "speaker_original": "",
+      "original": "背中にはすっと黒帯が走っていて、いかにもシベリアンハスキー、という模様だ。",
+      "translation": "A black stripe runs down Pelmeni's back, a pattern that looks unmistakably Siberian Husky.",
+      "display_translation": "A black stripe down Pelmeni's back gives that classic Siberian Husky look.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:79",
+      "speaker_original": "クド",
+      "original": "「同じおかあさんからでも、まったく違う模様の子が産まれるものです」",
+      "translation": "Even puppies with the same mother can have completely different markings.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:80",
+      "speaker_original": "理樹",
+      "original": "「そう考えるとふしぎだね」",
+      "translation": "It's strange when you think about it.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:81",
+      "speaker_original": "クド",
+      "original": "「というより、同じ模様の子は産まれない、と言うべきでしょうか」",
+      "translation": "Or perhaps I should say that no two puppies are born with exactly the same markings.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:82",
+      "speaker_original": "",
+      "original": "クドはしゃがみこんでペリメニを指で呼ぶ。",
+      "translation": "Kud crouches down and beckons Pelmeni over with a finger.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:83",
+      "speaker_original": "",
+      "original": "子犬のやわらかそうな耳の後ろをなでてやりながら、クドは言う。",
+      "translation": "She speaks as she strokes the puppy behind those soft-looking ears.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:84",
+      "speaker_original": "クド",
+      "original": "「だから『ちがう』ということを気にしなくてもいいのかもしれませんね」",
+      "translation": "So perhaps we don't need to worry so much about being different.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:85",
+      "speaker_original": "クド",
+      "original": "「みんな『ちがう』のですから」",
+      "translation": "After all, everyone is different.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:86",
+      "speaker_original": "クド",
+      "original": "「みんなと同じであることは、大して価値がなかったりするのでしょう…」",
+      "translation": "Maybe being the same as everyone else isn't worth all that much...",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:87",
+      "speaker_original": "",
+      "original": "ヴァウ。",
+      "translation": "Woof.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:88",
+      "speaker_original": "",
+      "original": "ヴェルカが同意するように吠えた。",
+      "translation": "Belka barks as if in agreement.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:89",
+      "speaker_original": "クド",
+      "original": "「でも首輪はつけましょうね、ヴェルカ」",
+      "translation": "But you still have to wear your collar, Belka.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:90",
+      "speaker_original": "クド",
+      "original": "「首輪は同じにしないとダメですよ」",
+      "translation": "You have to be like everyone else when it comes to collars.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:91",
+      "speaker_original": "",
+      "original": "ヴァウー！",
+      "translation": "Bow-wow!",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:92",
+      "speaker_original": "クド",
+      "original": "「あはは。ほんとうにどうして首輪が苦手なんでしょうねぇ」",
+      "translation": "Ahaha. I really do wonder why you dislike collars so much.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:93",
+      "speaker_original": "",
+      "original": "犬と戯れているクド。",
+      "translation": "Kud plays with the dogs.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:94",
+      "speaker_original": "",
+      "original": "朝日に髪の毛がきらきら輝いているように見えた。",
+      "translation": "Her hair seems to sparkle in the morning sunlight.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:95",
+      "speaker_original": "理樹",
+      "original": "（というより、濡れてる？）",
+      "translation": "Or rather... is it wet?",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:96",
+      "speaker_original": "クド",
+      "original": "「？　どうしましたか、リキ」",
+      "translation": "Hm? What is it, Riki?",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:97",
+      "speaker_original": "クド",
+      "original": "「髪の毛に何かついてますか？」",
+      "translation": "Is there something in my hair?",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:98",
+      "speaker_original": "理樹",
+      "original": "「あ、ううん…髪の毛がなんか光ってるみたいでつい」",
+      "translation": "Oh, no... It just looked like your hair was shining, so I couldn't help looking.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:99",
+      "speaker_original": "クド",
+      "original": "「シャワー浴びた後だから濡れてるだけですよ」",
+      "translation": "It's just wet because I took a shower.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:100",
+      "speaker_original": "クド",
+      "original": "「朝も散歩したところですし」",
+      "translation": "I'd just been out for a walk this morning too.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:101",
+      "speaker_original": "理樹",
+      "original": "「夜だけじゃなくって朝も走ってるの？」",
+      "translation": "You run in the mornings too, not just at night?",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:102",
+      "speaker_original": "クド",
+      "original": "「はい、５時ぐらいに起きて、１時間弱走ってます」",
+      "translation": "Yes. I get up around five and run for a little under an hour.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:103",
+      "speaker_original": "理樹",
+      "original": "「すごいね。まるで真人みたいだ」",
+      "translation": "Wow. You're just like Masato.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:104",
+      "speaker_original": "クド",
+      "original": "「夏休みに入る前に走っていたときは、井ノ原さんとすれ違ったりしてましたよ」",
+      "translation": "Before summer vacation, I would sometimes pass Inohara on my runs.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:105",
+      "speaker_original": "理樹",
+      "original": "「真人がランニング？　筋トレじゃなくって？」",
+      "translation": "Masato goes running? Not just weight training?",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:106",
+      "speaker_original": "クド",
+      "original": "「はい、走り込みは基本のひとつだそうです」",
+      "translation": "Yes. He says running is one of the fundamentals.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:107",
+      "speaker_original": "クド",
+      "original": "「リストウェイトとアンクルウェイトをつけて走っていました」",
+      "translation": "He would run wearing wrist weights and ankle weights.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:108",
+      "speaker_original": "理樹",
+      "original": "「ああ、うんそれは筋トレだね」",
+      "translation": "Oh, right. That counts as weight training, then.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:109",
+      "speaker_original": "クド",
+      "original": "「私も時々、アンクルウェイトを貸してもらったりしていたんです」",
+      "translation": "Sometimes he'd lend me his ankle weights too.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:110",
+      "speaker_original": "理樹",
+      "original": "「え？　そうなの？」",
+      "translation": "Huh? Really?",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:111",
+      "speaker_original": "クド",
+      "original": "「はい。持久力がつくとのことでしたので」",
+      "translation": "Yes. He said they would help build my stamina.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:112",
+      "speaker_original": "理樹",
+      "original": "「そ、そうなんだ」",
+      "translation": "O-oh, I see.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:113",
+      "speaker_original": "クド",
+      "original": "「やはり一人より二人の方が柔軟体操もできて充実します」",
+      "translation": "Training with someone else is more rewarding. You can help each other stretch too.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:114",
+      "speaker_original": "",
+      "original": "知らなかった。まさかクドと真人がそんなことをしていたなんて。",
+      "translation": "I had no idea. I never imagined Kud and Masato had been doing that together.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:115",
+      "speaker_original": "理樹",
+      "original": "「………」",
+      "translation": "...",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:116",
+      "speaker_original": "クド",
+      "original": "「リキ、どうかしましたか？」",
+      "translation": "Riki, is something wrong?",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:117",
+      "speaker_original": "理樹",
+      "original": "「う、ううん、なんでもないよ」",
+      "translation": "N-no, it's nothing.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:118",
+      "speaker_original": "クド",
+      "original": "「そういえば井ノ原さんの手はとても大きいんです。私の背中なんてすっぽり覆われてしまいそうでした」",
+      "translation": "Speaking of which, Inohara's hands are so big! They looked like they could cover my whole back.",
+      "display_translation": "Inohara's hands are huge! They looked big enough to cover my whole back.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:119",
+      "speaker_original": "理樹",
+      "original": "「じゅ、柔軟体操の時とかのことかな」",
+      "translation": "Y-you mean when he was helping you stretch?",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:120",
+      "speaker_original": "",
+      "original": "あの真人が女の子と二人でトレーニングするなんて…。",
+      "translation": "Masato, of all people, training alone with a girl...",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:121",
+      "speaker_original": "クド",
+      "original": "「はい。筋肉の事ならオレに任せておけと。とても丁寧に時間をかけて柔軟体操をしてくれました」",
+      "translation": "Yes. He said, 'Leave anything muscle-related to me!' He took his time and helped me stretch very carefully.",
+      "display_translation": "'Leave muscles to me!' he said, and took his time helping me stretch carefully.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:122",
+      "speaker_original": "理樹",
+      "original": "「へぇ…そうなんだ…」",
+      "translation": "Oh... I see...",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:123",
+      "speaker_original": "",
+      "original": "あれ…なんだろう。とても胸の中がモヤモヤする。",
+      "translation": "Huh...? What's this feeling? Something is bothering me deep inside.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    },
+    {
+      "id": "seen2718:124",
+      "speaker_original": "",
+      "original": "これってもしかして嫉妬？　僕、クドと真人に嫉妬してる？",
+      "translation": "Could this be jealousy? Am I jealous of Kud and Masato?",
+      "status": "draft",
+      "notes": "Full-meaning draft. Not automatically shortened to fit the original slot."
+    }
+  ]
+}

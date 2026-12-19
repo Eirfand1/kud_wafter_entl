@@ -1,0 +1,1824 @@
+{
+  "format": 1,
+  "script": "seen7006.psb",
+  "messages": [
+    {
+      "id": "seen7006:0",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「えっと、それじゃあ氷室さんで」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:1",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふ！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:2",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あら、リャーチカじゃないの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:3",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いや、クドがものすごく怖がってるみたいですから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:4",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "前にやった時も逃げようとしていたし、無理やり連れて行くのもかわいそうだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:5",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「なるほど、つまりリャーチカに飽きたってことね？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:6",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふっ！？　リ、リキ、それは本当ですか…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:7",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「二人とも僕の話聞いてた？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:8",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドがかわいそうだからって言ったのに。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:9",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「まあ、直枝くんが氷室さんに何かするなんてことはないだろうから、大丈夫でしょ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:10",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「逆ならありそうですけどね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:11",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「にゅっふっふ～。そうなったらそうなったで面白そうだし、いいんじゃないかしら」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:12",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「よくないですよ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:13",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「よくないです！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:14",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "もしそんなことになったら、三人同部屋で三角関係になってしまう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:15",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "確かに部長にとっては面白い状況なのかもしれない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:16",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「さて、それじゃあ出発しましょうか！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:17",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "真っ暗な校舎内に足を踏み入れる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:18",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "生徒のいない校舎は信じられないくらい静かで、シーンという音が聞こえてきそうだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:19",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…矛盾してるけど。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:20",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "さて、まずは教室だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:21",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "指示に従って一つ目の教室に入る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:22",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「こう暗いと、なんだか不気味ですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:23",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あ、直枝くん。もうちょっと私の方に寄ってもらえる？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:24",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:25",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「いいから早く、私にぴったり寄り添うように」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:26",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「は、はい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:27",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "どうしたんだろう急に。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:28",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんでもやっぱり、幽霊とか暗いものは苦手なんだろうか？",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:29",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ほら、早くこっち」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:31",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「わかりまし…うわぁぁぁ！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:32",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕の背中に、何か冷たくてぬるっとしたものが押し付けられた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:33",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「び、びっくりした。なんだったんだ、いったい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:34",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「天井の方から、吊るされたコンニャクが降りてきたのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:35",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「で、せっかくだから、落下地点に直枝くんを設置したってわけ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:36",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「設置しないでください！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:37",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そう言って、教室の中を二人で見回す。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:38",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「この教室はコンニャクだけで終わりかしら？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:39",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「みたいですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:40",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「他にも何か落ちてくるなら、直枝くんを設置しようと思ったのに」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:41",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「やめてくださいよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:42",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "次の教室に向かう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:43",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「次は音楽室ですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:44",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「やっぱり、ベートーヴェンやモーツァルトの目が光ったりするのかしら？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:45",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そういうこと言ってもし当たってたら、脅かし役の人たちがやる気なくしちゃいますよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:46",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「まあ、そのくらいじゃ誰も驚かないし、いいんじゃない？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:47",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:48",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "これほどキモ試しに不向きな人がいるのだろうか。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:49",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "とりあえず音楽室に入ると。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:50",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うわ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:51",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ピアノが音を立てたかと思うと、その影から血まみれのベートーヴェンが這い出してきた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:52",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "生徒だろうけどかなり気合が入っている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:53",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「こっちに近寄ってくる」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:54",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「こ…怖いわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:55",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そして予想外なことに氷室さんが怖がっていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:56",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ベートーヴェンって肝硬変で他界したのに、なんで血まみれなの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:57",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「無知って怖いわ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:58",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:59",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "這い出してきたベートーヴェンが膝から崩れ落ちた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:60",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そして少しだけ泣いている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:61",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "これだけ気合入れたのに『無知』なんて斬られ方したんじゃこうなるだろう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:62",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ベートーヴェンに同情しながら音楽室を出た。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:63",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "次は図書室に入った。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:64",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うわっ！　今度は何だ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:65",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "辺りからミシミシと音が聞こえ、照明が何度も点滅する。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:66",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "これはたぶん、ラップ現象だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:67",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「んーっと」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:68",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんは図書室に入ると、ある場所に向かっていき。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:69",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "――バチン",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:70",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「これでよし」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:71",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「えー…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:72",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "図書室のブレーカーを落としたらしい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:73",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "まさかこんな対処をするなんて。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:74",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「普通に考えて目に悪いでしょ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:75",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「私やリャーチカが目指している職業は視力が必須なのよ。こんなところで落としたくないの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:76",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それにしてもだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:77",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "この人は怖がる気配すらない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:78",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あとは戻るだけですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:79",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「えっ、もう終わりなの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:80",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「もしかしたら、帰りのルートに何かあるかもしれませんけど、たぶん終わりです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:81",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ふーん。もうちょっと迫力が欲しかったわね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:82",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "迫力はキモ試しに必要ないと思うけど。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:83",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "っていうか、なんでも科学で解明しちゃう氷室さんに、怖い物なんてあるのだろうか。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:84",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そもそも幽霊なんて信じてなさそうだし。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:85",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そもそも氷室さんって、幽霊なんていないと思ってる人ですよね？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:86",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「いると思ってるわよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:87",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え？　そうなんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:88",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "意外な回答だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:89",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「幽霊とか宇宙人とか、信じてないと思ってました」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:90",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんは軽く笑うと、いつものような口調でこう言った。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:91",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ハイズヴィルで行われた公開実験は知ってる？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:92",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いいえ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:93",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「今から幽霊の話をするけど、あんまり驚かないでね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:94",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんの口から、科学用語以外が飛び出すことにまずびっくりだよ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:95",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「古いボストンジャーナルにも載ってるんだけど、５００人が集まる中で実験が行われたの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:96",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「幽霊屋敷と呼ばれてる屋敷で、アルファベットを順に言っていく」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:97",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「すると、ところどころでラップ音が鳴った」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:98",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「反応のあったアルファベットを繋げてみると、こういう文章になったのよ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:99",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんは目を細めて声のトーンを落とし、こう言った。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:100",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「寝室で首を切られました。今、地下に埋められています。墓に葬ってください」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:101",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ってね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:102",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:103",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…普通に怖い話だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:104",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「どう思う？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:105",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…ゾクっとしました」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:106",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「まあ、この話はインチキだって告白されてるんだけどね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:107",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "いやいやいやいや。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:108",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕今かなり信じちゃったけど。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:109",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「えっと、結局なにが言いたいんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:110",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「直枝くんを驚かそうと思っただけよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:111",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「やめてくださいよ、こんな時に」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:112",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "正直、かなり怖かった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:113",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「やっぱり氷室さんは、幽霊とか、ＵＭＡとか、宇宙人とかそういうオカルトっぽいのは信じてないんですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:114",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「『霊を信じてるか』って部分に関しては本当よ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:115",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「またそうやって僕をからかう気ですよね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:116",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「まあ、直枝くんをからかうのは楽しいけど、今のは本当」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:117",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そうね…例えば」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:118",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんは近くにあった水道に駆け寄ると、片方の手を水をすくうような形にした。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:119",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そしてそこに水を貯めると、こちらに戻ってくる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:120",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「この中に魚はいると思う？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:121",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "コップ一杯にも満たないような水量だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:122",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…普通に考えたらいませんよね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:123",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「正解」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:124",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「じゃあ、水たまりくらいの大きさだったらどう？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:125",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「それでもたぶんいませんよね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:126",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そうね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:127",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ならこの水が…そうね、プールと同じくらいあったらどうかしら？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:128",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そのくらいなら、いそうな気がしますけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:129",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「沼や湖と同じくらいだったら？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:130",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うーん…それはたぶん、いるんじゃないですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:131",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「河だったら？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:132",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いない方がおかしいと思います」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:133",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ええ。きっとそうだし、いない方が不自然だと思うわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:134",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そう言って氷室さんは窓の外に目を向ける。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:135",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "空…いや、宇宙を見ているのだろう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:136",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「この宇宙の大きさが海だとしたら、私たちが見ている範囲なんてこの手の平の水にも満たないわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:137",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「でもそれが、水たまりになって、プールになって、沼になって、河になったら」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:138",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「それはやっぱり、いない方が不自然なのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:139",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「直枝くんはこの手の平の水を見て、魚がいるかなんて議論できる？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:140",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いいえ、できません」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:141",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そういうこと。私たちはまだ、議論するほど宇宙のことを知らない」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:142",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「でもそれが、どのくらい大きなものかは知っている」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:143",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「海の大きさを知っているのに、手の平の水を見て『ここに魚はいないから、海にもいない』なんて言えないでしょ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:144",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「だから『いない』なんて絶対に言わない。むしろいない方が不自然」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:145",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「宇宙では想像できないようなことが起きているんだから、人間程度が想像できるようなことはきっと起こるのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:146",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「だから宇宙人も心霊現象も、否定する気なんて全然ないわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:147",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:148",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「どしたの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:149",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いえ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:150",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ちょっと悔しいけど、納得できてしまった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:151",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "改めてこの人はすごい人なんだなって。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:152",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「なんていうか、ちょっと感動しました」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:153",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ふふーん。いいわよ、崇めるように感動しても」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:154",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「それは遠慮しておきます」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:155",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「だけど…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:156",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ん？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:157",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クドが氷室さんに憧れてる理由が、なんとなくわかりました」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:158",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そう」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:159",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ほんの少し嬉しそうに微笑んだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:160",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ってあれ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:161",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ん？　どうしたの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:162",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あそこ…椎菜ちゃんかな？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:163",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「椎菜ちゃん？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:164",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「今、子供が走って行ったように見えたんですけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:165",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "目を凝らすと、遠くの廊下の角を子供が走っていく。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:166",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「最後の仕掛けかしら？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:167",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「かもしれませんね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:168",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あそこの角を曲がったわよね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:169",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「逆にこっちから脅かしてあげましょうか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:170",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんらしい、いたずらっぽい笑みを浮かべて後を追う。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:171",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「直枝くん、靴脱いで」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:172",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「はい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:173",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "お互い靴下になって、足音がしないように忍び足で廊下を歩いた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:174",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そして椎菜ちゃんが曲がった角に辿り着くと。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:175",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:176",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あら？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:177",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いませんね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:178",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「見失ったかしら」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:179",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そうですね。小さいから抜け穴があったのかも」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:180",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「まあいいわ。戻りましょうか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:181",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "こうして僕たちは校舎を後にした。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:182",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「おかえりー二人とも」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:183",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ただいま戻りました」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:184",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「どうでした？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:185",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「なんてことなかったわね。仕掛けもわかりやすいのばっかりだったし」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:186",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ただ、最後のはどういう仕掛けなのかわからなかったわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:187",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ああ、椎菜ちゃんが出てくるやつですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:188",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「はい？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:189",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「えっと、何のことでしょう？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:190",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "有月さんが心底不思議そうな顔を浮かべている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:191",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あの…しぃならここでずっと寝てましたけど？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:192",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「え？　私たち、校内で子供が走ってるのを見たんだけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:193",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「ずっとここにいましたけど？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:194",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それじゃあ、僕達が見た子供って。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:195",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふ！？　ストレルカもおおすみさんもどうしましたか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:196",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "二匹が僕達の近くに吠えかかっている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:197",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:198",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "考えないようにした方がいいかもしれない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:199",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「か、解散にしましょうか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:200",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「そ、そうですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:201",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふ～…なにか聞いてはいけないことを聞いてしまった気がします」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:202",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "その夜、誰もがなかなか寝付けなかったのは言うまでもない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+# Game images and archives
+*.[iI][sS][oO]
+*.[cC][sS][oO]
+*.[dD][aA][xX]
+*.7[zZ]
+*.[zZ][iI][pP]
+*.[rR][aA][rR]
+*.tar
+*.tar.*
+
+# Extracted game binaries (keep *.psb.json translation files)
+/PSP_GAME/
+*.[bB][iI][nN]
+*.psb
+*.pak
+*.prx
+*.pmf
+
+# Legacy exports and generated probe data
+/translations/
+/font-trial/*.psb.json
+/scale-probe/*.psb.json
+
+# Generated validation reports, not translation JSON or technical manifests
+/localization/validation*.json
+/localization/drafts/*-validation.json
+/localization/drafts/*.assessment.json
+
+# Local screenshots and incomplete downloads
+/WhatsApp Image *
+/texerror*.jpg
+*.part
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local configuration and temporary files
+.env
+.env.*
+!.env.example
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db

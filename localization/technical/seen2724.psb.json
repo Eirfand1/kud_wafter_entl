@@ -1,0 +1,5533 @@
+{
+  "format": 1,
+  "path": "PSP_GAME/USRDIR/SCR/seen2724.psb",
+  "source_sha256": "caf817ed897892343996d3ba236781e5ac42848e1850220bb326b9a03d99b6b2",
+  "records": [
+    {
+      "line_id": 0,
+      "offset": 1724,
+      "byte_budget": 24,
+      "source": "今日は自然に目が覚めた。",
+      "speaker_offset": 1755,
+      "speaker": "",
+      "id": "seen2724:0"
+    },
+    {
+      "line_id": 1,
+      "offset": 1826,
+      "byte_budget": 6,
+      "source": "「ん」",
+      "speaker_offset": 1839,
+      "speaker": "理樹",
+      "id": "seen2724:1"
+    },
+    {
+      "line_id": 2,
+      "offset": 1885,
+      "byte_budget": 34,
+      "source": "無意識的に何かを探る手は空を切る。",
+      "speaker_offset": 1926,
+      "speaker": "",
+      "id": "seen2724:2"
+    },
+    {
+      "line_id": 3,
+      "offset": 1968,
+      "byte_budget": 10,
+      "source": "「クド？」",
+      "speaker_offset": 1985,
+      "speaker": "理樹",
+      "id": "seen2724:3"
+    },
+    {
+      "line_id": 4,
+      "offset": 2031,
+      "byte_budget": 10,
+      "source": "ぷにょん。",
+      "speaker_offset": 2048,
+      "speaker": "",
+      "id": "seen2724:4"
+    },
+    {
+      "line_id": 5,
+      "offset": 2090,
+      "byte_budget": 16,
+      "source": "「…ク…ド…？」",
+      "speaker_offset": 2113,
+      "speaker": "理樹",
+      "id": "seen2724:5"
+    },
+    {
+      "line_id": 6,
+      "offset": 2159,
+      "byte_budget": 44,
+      "source": "あり得ないほど柔らかな感触に、指先が触れた。",
+      "speaker_offset": 2210,
+      "speaker": "",
+      "id": "seen2724:6"
+    },
+    {
+      "line_id": 7,
+      "offset": 2252,
+      "byte_budget": 42,
+      "source": "クドでは決して持ち得ない、ふくよかな丸み。",
+      "speaker_offset": 2301,
+      "speaker": "",
+      "id": "seen2724:7"
+    },
+    {
+      "line_id": 8,
+      "offset": 2388,
+      "byte_budget": 12,
+      "source": "「うぅん…」",
+      "speaker_offset": 2407,
+      "speaker": "氷室",
+      "id": "seen2724:8"
+    },
+    {
+      "line_id": 9,
+      "offset": 2453,
+      "byte_budget": 44,
+      "source": "そして聞こえてくるのは、色っぽさを含んだ声。",
+      "speaker_offset": 2504,
+      "speaker": "",
+      "id": "seen2724:9"
+    },
+    {
+      "line_id": 10,
+      "offset": 2546,
+      "byte_budget": 32,
+      "source": "（こ、これって…もしかして…？）",
+      "speaker_offset": 2585,
+      "speaker": "理樹",
+      "id": "seen2724:10"
+    },
+    {
+      "line_id": 11,
+      "offset": 2631,
+      "byte_budget": 18,
+      "source": "一気に目が覚める。",
+      "speaker_offset": 2656,
+      "speaker": "",
+      "id": "seen2724:11"
+    },
+    {
+      "line_id": 12,
+      "offset": 2698,
+      "byte_budget": 30,
+      "source": "怖々と、手の先を確認してみた。",
+      "speaker_offset": 2735,
+      "speaker": "",
+      "id": "seen2724:12"
+    },
+    {
+      "line_id": 13,
+      "offset": 3066,
+      "byte_budget": 14,
+      "source": "（…ふともも）",
+      "speaker_offset": 3087,
+      "speaker": "理樹",
+      "id": "seen2724:13"
+    },
+    {
+      "line_id": 14,
+      "offset": 3133,
+      "byte_budget": 14,
+      "source": "ほっと、一息。",
+      "speaker_offset": 3154,
+      "speaker": "",
+      "id": "seen2724:14"
+    },
+    {
+      "line_id": 15,
+      "offset": 3196,
+      "byte_budget": 24,
+      "source": "クドを裏切らずに済んだ。",
+      "speaker_offset": 3227,
+      "speaker": "",
+      "id": "seen2724:15"
+    },
+    {
+      "line_id": 16,
+      "offset": 3269,
+      "byte_budget": 54,
+      "source": "ふとももなら、触ってもいいってものじゃないんだけど…。",
+      "speaker_offset": 3330,
+      "speaker": "",
+      "id": "seen2724:16"
+    },
+    {
+      "line_id": 17,
+      "offset": 3372,
+      "byte_budget": 50,
+      "source": "それにしても氷室さん、なんて格好で寝ているんだ…。",
+      "speaker_offset": 3429,
+      "speaker": "",
+      "id": "seen2724:17"
+    },
+    {
+      "line_id": 18,
+      "offset": 3471,
+      "byte_budget": 24,
+      "source": "（そっと手を下ろそう…）",
+      "speaker_offset": 3502,
+      "speaker": "理樹",
+      "id": "seen2724:18"
+    },
+    {
+      "line_id": 19,
+      "offset": 3873,
+      "byte_budget": 10,
+      "source": "「…ん？」",
+      "speaker_offset": 3890,
+      "speaker": "氷室",
+      "id": "seen2724:19"
+    },
+    {
+      "line_id": 20,
+      "offset": 3936,
+      "byte_budget": 10,
+      "source": "「えっ…」",
+      "speaker_offset": 3953,
+      "speaker": "理樹",
+      "id": "seen2724:20"
+    },
+    {
+      "line_id": 21,
+      "offset": 4356,
+      "byte_budget": 12,
+      "source": "「侵入者！」",
+      "speaker_offset": 4375,
+      "speaker": "氷室",
+      "id": "seen2724:21"
+    },
+    {
+      "line_id": 24,
+      "offset": 4887,
+      "byte_budget": 46,
+      "source": "手を離そうとしたところで、腕を極められていた！",
+      "speaker_offset": 4940,
+      "speaker": "",
+      "id": "seen2724:24"
+    },
+    {
+      "line_id": 25,
+      "offset": 4982,
+      "byte_budget": 42,
+      "source": "ベッドに顔を押しつけられて周りが見えない！",
+      "speaker_offset": 5031,
+      "speaker": "",
+      "id": "seen2724:25"
+    },
+    {
+      "line_id": 26,
+      "offset": 5109,
+      "byte_budget": 56,
+      "source": "「宇宙工学拳・腕ひしぎ｜北十字《ノーザンクロス》固め！」",
+      "speaker_offset": 5172,
+      "speaker": "氷室",
+      "id": "seen2724:26"
+    },
+    {
+      "line_id": 27,
+      "offset": 5218,
+      "byte_budget": 26,
+      "source": "ぎりぎり…ぎりぎりぎり…。",
+      "speaker_offset": 5251,
+      "speaker": "",
+      "id": "seen2724:27"
+    },
+    {
+      "line_id": 28,
+      "offset": 5329,
+      "byte_budget": 44,
+      "source": "「力のモーメントを応用した、人体破壊術よ…」",
+      "speaker_offset": 5380,
+      "speaker": "氷室",
+      "id": "seen2724:28"
+    },
+    {
+      "line_id": 29,
+      "offset": 5426,
+      "byte_budget": 14,
+      "source": "「あ…あぁ…」",
+      "speaker_offset": 5447,
+      "speaker": "理樹",
+      "id": "seen2724:29"
+    },
+    {
+      "line_id": 30,
+      "offset": 5493,
+      "byte_budget": 46,
+      "source": "女性の力なのに、まったく身動きができない…？！",
+      "speaker_offset": 5546,
+      "speaker": "",
+      "id": "seen2724:30"
+    },
+    {
+      "line_id": 31,
+      "offset": 5624,
+      "byte_budget": 22,
+      "source": "「その定義はＮ＝ｒＦ」",
+      "speaker_offset": 5653,
+      "speaker": "氷室",
+      "id": "seen2724:31"
+    },
+    {
+      "line_id": 32,
+      "offset": 5735,
+      "byte_budget": 60,
+      "source": "「Ｎｅｄａｙａｓｈｉ＝ｒｏｒｉｋｏｎ×Ｆｕｓｈｉｎｓｈａ…」",
+      "speaker_offset": 5802,
+      "speaker": "氷室",
+      "id": "seen2724:32"
+    },
+    {
+      "line_id": 33,
+      "offset": 5848,
+      "byte_budget": 10,
+      "source": "「………」",
+      "speaker_offset": 5865,
+      "speaker": "氷室",
+      "id": "seen2724:33"
+    },
+    {
+      "line_id": 34,
+      "offset": 5911,
+      "byte_budget": 30,
+      "source": "「あ、あれ？　なんだか力が…」",
+      "speaker_offset": 5948,
+      "speaker": "理樹",
+      "id": "seen2724:34"
+    },
+    {
+      "line_id": 35,
+      "offset": 5994,
+      "byte_budget": 60,
+      "source": "あれほどガッチリ決まっていた関節技が、徐々に緩くなっていく。",
+      "speaker_offset": 6061,
+      "speaker": "",
+      "id": "seen2724:35"
+    },
+    {
+      "line_id": 36,
+      "offset": 6428,
+      "byte_budget": 8,
+      "source": "「くー」",
+      "speaker_offset": 6443,
+      "speaker": "氷室",
+      "id": "seen2724:36"
+    },
+    {
+      "line_id": 37,
+      "offset": 6489,
+      "byte_budget": 12,
+      "source": "「…寝てる」",
+      "speaker_offset": 6508,
+      "speaker": "理樹",
+      "id": "seen2724:37"
+    },
+    {
+      "line_id": 38,
+      "offset": 6554,
+      "byte_budget": 34,
+      "source": "いまのは寝ぼけていたのだろうか…？",
+      "speaker_offset": 6595,
+      "speaker": "",
+      "id": "seen2724:38"
+    },
+    {
+      "line_id": 39,
+      "offset": 6637,
+      "byte_budget": 26,
+      "source": "つくづく、危険な人だった。",
+      "speaker_offset": 6670,
+      "speaker": "",
+      "id": "seen2724:39"
+    },
+    {
+      "line_id": 40,
+      "offset": 7013,
+      "byte_budget": 22,
+      "source": "時計を見ると、六時半。",
+      "speaker_offset": 7042,
+      "speaker": "",
+      "id": "seen2724:40"
+    },
+    {
+      "line_id": 41,
+      "offset": 7084,
+      "byte_budget": 34,
+      "source": "クドはランニングに行ったのだろう。",
+      "speaker_offset": 7125,
+      "speaker": "",
+      "id": "seen2724:41"
+    },
+    {
+      "line_id": 42,
+      "offset": 7167,
+      "byte_budget": 26,
+      "source": "（とっとと追いかけよう…）",
+      "speaker_offset": 7200,
+      "speaker": "理樹",
+      "id": "seen2724:42"
+    },
+    {
+      "line_id": 43,
+      "offset": 7873,
+      "byte_budget": 64,
+      "source": "どうもクドとは走るコースがずれていたようで、見つけられなかった。",
+      "speaker_offset": 7944,
+      "speaker": "",
+      "id": "seen2724:43"
+    },
+    {
+      "line_id": 44,
+      "offset": 7986,
+      "byte_budget": 48,
+      "source": "しょうがないのでシャワーを浴びて部室へと向かう。",
+      "speaker_offset": 8041,
+      "speaker": "",
+      "id": "seen2724:44"
+    },
+    {
+      "line_id": 45,
+      "offset": 8681,
+      "byte_budget": 46,
+      "source": "…部室にはご飯が炊けるときの匂いが充ちていた。",
+      "speaker_offset": 8734,
+      "speaker": "",
+      "id": "seen2724:45"
+    },
+    {
+      "line_id": 46,
+      "offset": 8776,
+      "byte_budget": 16,
+      "source": "「おはようクド」",
+      "speaker_offset": 8799,
+      "speaker": "理樹",
+      "id": "seen2724:46"
+    },
+    {
+      "line_id": 47,
+      "offset": 9170,
+      "byte_budget": 60,
+      "source": "「ぐっどもーにんぐです、リキ。もうちょっとお待ちくださいね」",
+      "speaker_offset": 9237,
+      "speaker": "クド",
+      "id": "seen2724:47"
+    },
+    {
+      "line_id": 48,
+      "offset": 9283,
+      "byte_budget": 26,
+      "source": "まな板の上で包丁の踊る音。",
+      "speaker_offset": 9316,
+      "speaker": "",
+      "id": "seen2724:48"
+    },
+    {
+      "line_id": 49,
+      "offset": 9358,
+      "byte_budget": 24,
+      "source": "「うん。お皿、並べる？」",
+      "speaker_offset": 9389,
+      "speaker": "理樹",
+      "id": "seen2724:49"
+    },
+    {
+      "line_id": 50,
+      "offset": 9471,
+      "byte_budget": 18,
+      "source": "「お願いしまーす」",
+      "speaker_offset": 9496,
+      "speaker": "クド",
+      "id": "seen2724:50"
+    },
+    {
+      "line_id": 51,
+      "offset": 10123,
+      "byte_budget": 30,
+      "source": "というわけで朝食が並べられた。",
+      "speaker_offset": 10160,
+      "speaker": "",
+      "id": "seen2724:51"
+    },
+    {
+      "line_id": 52,
+      "offset": 10202,
+      "byte_budget": 24,
+      "source": "「いつも思うんだけどさ」",
+      "speaker_offset": 10233,
+      "speaker": "理樹",
+      "id": "seen2724:52"
+    },
+    {
+      "line_id": 53,
+      "offset": 10279,
+      "byte_budget": 34,
+      "source": "僕は自分の定位置に座りながら言う。",
+      "speaker_offset": 10320,
+      "speaker": "",
+      "id": "seen2724:53"
+    },
+    {
+      "line_id": 54,
+      "offset": 10362,
+      "byte_budget": 40,
+      "source": "「料理の下ごしらえっていつやってるの？」",
+      "speaker_offset": 10409,
+      "speaker": "理樹",
+      "id": "seen2724:54"
+    },
+    {
+      "line_id": 55,
+      "offset": 10706,
+      "byte_budget": 28,
+      "source": "「基本的には前の日ですねぇ」",
+      "speaker_offset": 10741,
+      "speaker": "クド",
+      "id": "seen2724:55"
+    },
+    {
+      "line_id": 56,
+      "offset": 11038,
+      "byte_budget": 50,
+      "source": "「あとは手早くこなせるように鍛錬をしているのです」",
+      "speaker_offset": 11095,
+      "speaker": "クド",
+      "id": "seen2724:56"
+    },
+    {
+      "line_id": 57,
+      "offset": 11394,
+      "byte_budget": 52,
+      "source": "「とはいえ、あんまり大したことしてないのですけどね」",
+      "speaker_offset": 11453,
+      "speaker": "クド",
+      "id": "seen2724:57"
+    },
+    {
+      "line_id": 58,
+      "offset": 11711,
+      "byte_budget": 52,
+      "source": "手伝おう手伝おうとしているのに大抵はもうできている。",
+      "speaker_offset": 11770,
+      "speaker": "",
+      "id": "seen2724:58"
+    },
+    {
+      "line_id": 59,
+      "offset": 11812,
+      "byte_budget": 48,
+      "source": "そしてお皿を並べる仕事しか残っていないのだった。",
+      "speaker_offset": 11867,
+      "speaker": "",
+      "id": "seen2724:59"
+    },
+    {
+      "line_id": 60,
+      "offset": 11909,
+      "byte_budget": 102,
+      "source": "「クドが大したことをしてないっていうのなら、僕の食事時の役割なんかなんていったらいいのかわからないよ」",
+      "speaker_offset": 12018,
+      "speaker": "理樹",
+      "id": "seen2724:60"
+    },
+    {
+      "line_id": 61,
+      "offset": 12315,
+      "byte_budget": 40,
+      "source": "「お皿並べはとても大事なお仕事ですよ？」",
+      "speaker_offset": 12362,
+      "speaker": "クド",
+      "id": "seen2724:61"
+    },
+    {
+      "line_id": 62,
+      "offset": 12408,
+      "byte_budget": 14,
+      "source": "「そうかなぁ」",
+      "speaker_offset": 12429,
+      "speaker": "理樹",
+      "id": "seen2724:62"
+    },
+    {
+      "line_id": 63,
+      "offset": 12475,
+      "byte_budget": 64,
+      "source": "最近は手慣れてしまったので箸やら調味料やらも並べたりしてるけど。",
+      "speaker_offset": 12546,
+      "speaker": "",
+      "id": "seen2724:63"
+    },
+    {
+      "line_id": 64,
+      "offset": 12588,
+      "byte_budget": 14,
+      "source": "少しむなしい。",
+      "speaker_offset": 12609,
+      "speaker": "",
+      "id": "seen2724:64"
+    },
+    {
+      "line_id": 65,
+      "offset": 12902,
+      "byte_budget": 32,
+      "source": "「お茶碗の選び方とか面白いです」",
+      "speaker_offset": 12941,
+      "speaker": "クド",
+      "id": "seen2724:65"
+    },
+    {
+      "line_id": 66,
+      "offset": 12987,
+      "byte_budget": 10,
+      "source": "「そう？」",
+      "speaker_offset": 13004,
+      "speaker": "理樹",
+      "id": "seen2724:66"
+    },
+    {
+      "line_id": 67,
+      "offset": 13301,
+      "byte_budget": 44,
+      "source": "「いつも同じお茶碗をリキは選んでいますよね」",
+      "speaker_offset": 13352,
+      "speaker": "クド",
+      "id": "seen2724:67"
+    },
+    {
+      "line_id": 68,
+      "offset": 13398,
+      "byte_budget": 24,
+      "source": "「うん、なんとなく、ね」",
+      "speaker_offset": 13429,
+      "speaker": "理樹",
+      "id": "seen2724:68"
+    },
+    {
+      "line_id": 69,
+      "offset": 13475,
+      "byte_budget": 20,
+      "source": "「クドもそうだよね」",
+      "speaker_offset": 13502,
+      "speaker": "理樹",
+      "id": "seen2724:69"
+    },
+    {
+      "line_id": 70,
+      "offset": 13799,
+      "byte_budget": 12,
+      "source": "「はいです」",
+      "speaker_offset": 13818,
+      "speaker": "クド",
+      "id": "seen2724:70"
+    },
+    {
+      "line_id": 71,
+      "offset": 14076,
+      "byte_budget": 58,
+      "source": "クドが使っている茶碗は、緑色の矢印が模様となっているもの。",
+      "speaker_offset": 14141,
+      "speaker": "",
+      "id": "seen2724:71"
+    },
+    {
+      "line_id": 72,
+      "offset": 14183,
+      "byte_budget": 94,
+      "source": "これは想像でしかないのだが、多分その矢印が『ロケットっぽい』から使っているんじゃないだろうか。",
+      "speaker_offset": 14284,
+      "speaker": "",
+      "id": "seen2724:72"
+    },
+    {
+      "line_id": 73,
+      "offset": 14326,
+      "byte_budget": 56,
+      "source": "僕が使っているのはそれの色違いで、桜色になっているもの。",
+      "speaker_offset": 14389,
+      "speaker": "",
+      "id": "seen2724:73"
+    },
+    {
+      "line_id": 74,
+      "offset": 14431,
+      "byte_budget": 38,
+      "source": "どうしてこれを使っているかというと…。",
+      "speaker_offset": 14476,
+      "speaker": "",
+      "id": "seen2724:74"
+    },
+    {
+      "line_id": 75,
+      "offset": 14769,
+      "byte_budget": 50,
+      "source": "「リキはどうしてそのお茶碗を使っているのですか？」",
+      "speaker_offset": 14826,
+      "speaker": "クド",
+      "id": "seen2724:75"
+    },
+    {
+      "line_id": 76,
+      "offset": 14872,
+      "byte_budget": 22,
+      "source": "「…特に理由はないよ」",
+      "speaker_offset": 14901,
+      "speaker": "理樹",
+      "id": "seen2724:76"
+    },
+    {
+      "line_id": 77,
+      "offset": 15200,
+      "byte_budget": 26,
+      "source": "「おそろいだからですか？」",
+      "speaker_offset": 15233,
+      "speaker": "クド",
+      "id": "seen2724:77"
+    },
+    {
+      "line_id": 78,
+      "offset": 15279,
+      "byte_budget": 12,
+      "source": "「…ぶっ！」",
+      "speaker_offset": 15298,
+      "speaker": "理樹",
+      "id": "seen2724:78"
+    },
+    {
+      "line_id": 79,
+      "offset": 15344,
+      "byte_budget": 34,
+      "source": "味噌汁を思わず吐き出してしまった。",
+      "speaker_offset": 15385,
+      "speaker": "",
+      "id": "seen2724:79"
+    },
+    {
+      "line_id": 80,
+      "offset": 15679,
+      "byte_budget": 30,
+      "source": "「あぁっ…リキ、ごめんなさい」",
+      "speaker_offset": 15716,
+      "speaker": "クド",
+      "id": "seen2724:80"
+    },
+    {
+      "line_id": 81,
+      "offset": 15762,
+      "byte_budget": 32,
+      "source": "「あ、ううん、こっちこそごめん」",
+      "speaker_offset": 15801,
+      "speaker": "理樹",
+      "id": "seen2724:81"
+    },
+    {
+      "line_id": 82,
+      "offset": 15847,
+      "byte_budget": 28,
+      "source": "手元の布巾でちゃぶ台を拭く。",
+      "speaker_offset": 15882,
+      "speaker": "",
+      "id": "seen2724:82"
+    },
+    {
+      "line_id": 83,
+      "offset": 15924,
+      "byte_budget": 42,
+      "source": "「クド、どうしてそういうこと言うのかな…」",
+      "speaker_offset": 15973,
+      "speaker": "理樹",
+      "id": "seen2724:83"
+    },
+    {
+      "line_id": 84,
+      "offset": 16270,
+      "byte_budget": 68,
+      "source": "「いえ、その、そうかなぁ、そうだといいなぁと思って…だめでしたか？」",
+      "speaker_offset": 16345,
+      "speaker": "クド",
+      "id": "seen2724:84"
+    },
+    {
+      "line_id": 85,
+      "offset": 16391,
+      "byte_budget": 32,
+      "source": "「だ、だめってことはないけど…」",
+      "speaker_offset": 16430,
+      "speaker": "理樹",
+      "id": "seen2724:85"
+    },
+    {
+      "line_id": 86,
+      "offset": 16688,
+      "byte_budget": 22,
+      "source": "そう、深い意味はない。",
+      "speaker_offset": 16717,
+      "speaker": "",
+      "id": "seen2724:86"
+    },
+    {
+      "line_id": 87,
+      "offset": 16759,
+      "byte_budget": 66,
+      "source": "けれど同じ模様を使った茶碗を捜したら『それ』だった、というだけだ。",
+      "speaker_offset": 16832,
+      "speaker": "",
+      "id": "seen2724:87"
+    },
+    {
+      "line_id": 88,
+      "offset": 16874,
+      "byte_budget": 34,
+      "source": "選ぶ際に少し悩んだことを思い出す。",
+      "speaker_offset": 16915,
+      "speaker": "",
+      "id": "seen2724:88"
+    },
+    {
+      "line_id": 89,
+      "offset": 16957,
+      "byte_budget": 80,
+      "source": "まるで女の子が使いそうな桜色がファンシーさを強調しすぎて難点といえば難点だった。",
+      "speaker_offset": 17044,
+      "speaker": "",
+      "id": "seen2724:89"
+    },
+    {
+      "line_id": 90,
+      "offset": 17339,
+      "byte_budget": 22,
+      "source": "「お箸もそうですよね」",
+      "speaker_offset": 17368,
+      "speaker": "クド",
+      "id": "seen2724:90"
+    },
+    {
+      "line_id": 91,
+      "offset": 17414,
+      "byte_budget": 8,
+      "source": "「……」",
+      "speaker_offset": 17429,
+      "speaker": "理樹",
+      "id": "seen2724:91"
+    },
+    {
+      "line_id": 92,
+      "offset": 17475,
+      "byte_budget": 34,
+      "source": "僕はもう無言でおかずを食べている。",
+      "speaker_offset": 17516,
+      "speaker": "",
+      "id": "seen2724:92"
+    },
+    {
+      "line_id": 93,
+      "offset": 17558,
+      "byte_budget": 12,
+      "source": "恥ずかしい。",
+      "speaker_offset": 17577,
+      "speaker": "",
+      "id": "seen2724:93"
+    },
+    {
+      "line_id": 94,
+      "offset": 17619,
+      "byte_budget": 20,
+      "source": "とにかく恥ずかしい。",
+      "speaker_offset": 17646,
+      "speaker": "",
+      "id": "seen2724:94"
+    },
+    {
+      "line_id": 95,
+      "offset": 17940,
+      "byte_budget": 14,
+      "source": "「…リキー？」",
+      "speaker_offset": 17961,
+      "speaker": "クド",
+      "id": "seen2724:95"
+    },
+    {
+      "line_id": 96,
+      "offset": 18007,
+      "byte_budget": 12,
+      "source": "「おかわり」",
+      "speaker_offset": 18026,
+      "speaker": "理樹",
+      "id": "seen2724:96"
+    },
+    {
+      "line_id": 97,
+      "offset": 18072,
+      "byte_budget": 30,
+      "source": "そっぽを向きながら茶碗を出す。",
+      "speaker_offset": 18109,
+      "speaker": "",
+      "id": "seen2724:97"
+    },
+    {
+      "line_id": 98,
+      "offset": 18402,
+      "byte_budget": 14,
+      "source": "「…はいです」",
+      "speaker_offset": 18423,
+      "speaker": "クド",
+      "id": "seen2724:98"
+    },
+    {
+      "line_id": 99,
+      "offset": 18469,
+      "byte_budget": 26,
+      "source": "笑われている気配がする…。",
+      "speaker_offset": 18502,
+      "speaker": "",
+      "id": "seen2724:99"
+    },
+    {
+      "line_id": 100,
+      "offset": 18544,
+      "byte_budget": 52,
+      "source": "首筋が熱いままの食事の時間がしばらく続いたのだった。",
+      "speaker_offset": 18603,
+      "speaker": "",
+      "id": "seen2724:100"
+    },
+    {
+      "line_id": 101,
+      "offset": 19317,
+      "byte_budget": 60,
+      "source": "すっかり秘密基地へ向かう山道を登るのが日課となってしまった。",
+      "speaker_offset": 19384,
+      "speaker": "",
+      "id": "seen2724:101"
+    },
+    {
+      "line_id": 102,
+      "offset": 19426,
+      "byte_budget": 30,
+      "source": "木々の中を縫うようにして歩く。",
+      "speaker_offset": 19463,
+      "speaker": "",
+      "id": "seen2724:102"
+    },
+    {
+      "line_id": 103,
+      "offset": 19522,
+      "byte_budget": 62,
+      "source": "自転車を使わないのは、かさばるものばかり持ってきているせいだ。",
+      "speaker_offset": 19591,
+      "speaker": "",
+      "id": "seen2724:103"
+    },
+    {
+      "line_id": 104,
+      "offset": 19883,
+      "byte_budget": 30,
+      "source": "「リキ、だいじょうぶですか？」",
+      "speaker_offset": 19920,
+      "speaker": "クド",
+      "id": "seen2724:104"
+    },
+    {
+      "line_id": 105,
+      "offset": 19966,
+      "byte_budget": 24,
+      "source": "「うん、全然問題ないよ」",
+      "speaker_offset": 19997,
+      "speaker": "理樹",
+      "id": "seen2724:105"
+    },
+    {
+      "line_id": 106,
+      "offset": 20255,
+      "byte_budget": 50,
+      "source": "僕が背負っているのはプラスチックボードの束だった。",
+      "speaker_offset": 20312,
+      "speaker": "",
+      "id": "seen2724:106"
+    },
+    {
+      "line_id": 107,
+      "offset": 20354,
+      "byte_budget": 46,
+      "source": "腕で抱え込むことができるぐらいの大きさのもの。",
+      "speaker_offset": 20407,
+      "speaker": "",
+      "id": "seen2724:107"
+    },
+    {
+      "line_id": 108,
+      "offset": 20449,
+      "byte_budget": 30,
+      "source": "それを抱えながら山道を登った。",
+      "speaker_offset": 20486,
+      "speaker": "",
+      "id": "seen2724:108"
+    },
+    {
+      "line_id": 109,
+      "offset": 21126,
+      "byte_budget": 86,
+      "source": "クドはいつものように木陰にレジャーシートを広げると、帽子とマントを外して準備を始めた。",
+      "speaker_offset": 21219,
+      "speaker": "",
+      "id": "seen2724:109"
+    },
+    {
+      "line_id": 110,
+      "offset": 21261,
+      "byte_budget": 42,
+      "source": "その間に僕はボードを降ろしてひと息ついた。",
+      "speaker_offset": 21310,
+      "speaker": "",
+      "id": "seen2724:110"
+    },
+    {
+      "line_id": 111,
+      "offset": 21352,
+      "byte_budget": 8,
+      "source": "「ふぅ」",
+      "speaker_offset": 21367,
+      "speaker": "理樹",
+      "id": "seen2724:111"
+    },
+    {
+      "line_id": 112,
+      "offset": 21413,
+      "byte_budget": 36,
+      "source": "秘密基地の木陰は下とは違って涼しい。",
+      "speaker_offset": 21456,
+      "speaker": "",
+      "id": "seen2724:112"
+    },
+    {
+      "line_id": 113,
+      "offset": 21498,
+      "byte_budget": 16,
+      "source": "程よく風が吹く。",
+      "speaker_offset": 21521,
+      "speaker": "",
+      "id": "seen2724:113"
+    },
+    {
+      "line_id": 114,
+      "offset": 21563,
+      "byte_budget": 22,
+      "source": "「良い風がふいてるね」",
+      "speaker_offset": 21592,
+      "speaker": "理樹",
+      "id": "seen2724:114"
+    },
+    {
+      "line_id": 115,
+      "offset": 21889,
+      "byte_budget": 12,
+      "source": "「はいです」",
+      "speaker_offset": 21908,
+      "speaker": "クド",
+      "id": "seen2724:115"
+    },
+    {
+      "line_id": 116,
+      "offset": 21954,
+      "byte_budget": 28,
+      "source": "「じゃあさっそく始めようか」",
+      "speaker_offset": 21989,
+      "speaker": "理樹",
+      "id": "seen2724:116"
+    },
+    {
+      "line_id": 117,
+      "offset": 22247,
+      "byte_budget": 50,
+      "source": "僕たちはペットボトルロケットの制作に取りかかった。",
+      "speaker_offset": 22304,
+      "speaker": "",
+      "id": "seen2724:117"
+    },
+    {
+      "line_id": 118,
+      "offset": 22346,
+      "byte_budget": 60,
+      "source": "昨日話したとおり、クドは多段式にするための機構を作り始める。",
+      "speaker_offset": 22413,
+      "speaker": "",
+      "id": "seen2724:118"
+    },
+    {
+      "line_id": 119,
+      "offset": 22455,
+      "byte_budget": 97,
+      "source": "僕はというと、500ミリのペットボトルを使い、ロケットの先端部を仮想して翼を取り付け、飛ばしていた。",
+      "speaker_offset": 22559,
+      "speaker": "",
+      "id": "seen2724:119"
+    },
+    {
+      "line_id": 120,
+      "offset": 22601,
+      "byte_budget": 66,
+      "source": "文字通り付け焼き刃で作った翼は、僕の思い描いた形で飛んでくれない。",
+      "speaker_offset": 22674,
+      "speaker": "",
+      "id": "seen2724:120"
+    },
+    {
+      "line_id": 121,
+      "offset": 22716,
+      "byte_budget": 60,
+      "source": "なんというか…飛ぶというよりは、ただ投げているだけみたいだ。",
+      "speaker_offset": 22783,
+      "speaker": "",
+      "id": "seen2724:121"
+    },
+    {
+      "line_id": 122,
+      "offset": 22825,
+      "byte_budget": 52,
+      "source": "翼を軽くすると強度が下がり、勢いですぐにへしゃげる。",
+      "speaker_offset": 22884,
+      "speaker": "",
+      "id": "seen2724:122"
+    },
+    {
+      "line_id": 123,
+      "offset": 22926,
+      "byte_budget": 12,
+      "source": "「うーん…」",
+      "speaker_offset": 22945,
+      "speaker": "理樹",
+      "id": "seen2724:123"
+    },
+    {
+      "line_id": 124,
+      "offset": 22991,
+      "byte_budget": 8,
+      "source": "難しい。",
+      "speaker_offset": 23006,
+      "speaker": "",
+      "id": "seen2724:124"
+    },
+    {
+      "line_id": 125,
+      "offset": 23048,
+      "byte_budget": 108,
+      "source": "翼は小さくても風に乗らないし、あまり大きすぎると、その翼が空気抵抗に変わってロケットその物の推進を邪魔する。",
+      "speaker_offset": 23163,
+      "speaker": "",
+      "id": "seen2724:125"
+    },
+    {
+      "line_id": 126,
+      "offset": 23205,
+      "byte_budget": 84,
+      "source": "いや、ある程度の大きさで、空気抵抗をあまり受けない『形』を見つけ出すのが僕の役割か。",
+      "speaker_offset": 23296,
+      "speaker": "",
+      "id": "seen2724:126"
+    },
+    {
+      "line_id": 127,
+      "offset": 23338,
+      "byte_budget": 72,
+      "source": "レジャーシートの上に座って、各ロケットの接合部分を作っていくクドを見る。",
+      "speaker_offset": 23417,
+      "speaker": "",
+      "id": "seen2724:127"
+    },
+    {
+      "line_id": 128,
+      "offset": 23674,
+      "byte_budget": 16,
+      "source": "真剣な眼差しだ。",
+      "speaker_offset": 23697,
+      "speaker": "",
+      "id": "seen2724:128"
+    },
+    {
+      "line_id": 129,
+      "offset": 23739,
+      "byte_budget": 48,
+      "source": "僕が見ていることに気付かないくらい集中している。",
+      "speaker_offset": 23794,
+      "speaker": "",
+      "id": "seen2724:129"
+    },
+    {
+      "line_id": 130,
+      "offset": 23836,
+      "byte_budget": 24,
+      "source": "（僕も色々な翼を試そう）",
+      "speaker_offset": 23867,
+      "speaker": "理樹",
+      "id": "seen2724:130"
+    },
+    {
+      "line_id": 131,
+      "offset": 23913,
+      "byte_budget": 22,
+      "source": "考えるより、飛ばそう。",
+      "speaker_offset": 23942,
+      "speaker": "",
+      "id": "seen2724:131"
+    },
+    {
+      "line_id": 132,
+      "offset": 23984,
+      "byte_budget": 50,
+      "source": "今はきっとわずかでも経験を重ねる方が力になるはず。",
+      "speaker_offset": 24041,
+      "speaker": "",
+      "id": "seen2724:132"
+    },
+    {
+      "line_id": 133,
+      "offset": 24083,
+      "byte_budget": 38,
+      "source": "僕は翼の素材を探しにテントへ向かった。",
+      "speaker_offset": 24128,
+      "speaker": "",
+      "id": "seen2724:133"
+    },
+    {
+      "line_id": 134,
+      "offset": 25003,
+      "byte_budget": 20,
+      "source": "「お腹すきました！」",
+      "speaker_offset": 25030,
+      "speaker": "クド",
+      "id": "seen2724:134"
+    },
+    {
+      "line_id": 135,
+      "offset": 25329,
+      "byte_budget": 20,
+      "source": "「お昼にしましょう」",
+      "speaker_offset": 25356,
+      "speaker": "クド",
+      "id": "seen2724:135"
+    },
+    {
+      "line_id": 136,
+      "offset": 25402,
+      "byte_budget": 54,
+      "source": "太陽が真上から少し過ぎた頃、クドが僕に声をかけてきた。",
+      "speaker_offset": 25463,
+      "speaker": "",
+      "id": "seen2724:136"
+    },
+    {
+      "line_id": 137,
+      "offset": 25505,
+      "byte_budget": 36,
+      "source": "そう言われてみればお腹が空いている。",
+      "speaker_offset": 25548,
+      "speaker": "",
+      "id": "seen2724:137"
+    },
+    {
+      "line_id": 138,
+      "offset": 25590,
+      "byte_budget": 62,
+      "source": "いつの間にか僕も周りが見えなくなるくらい集中していたみたいだ。",
+      "speaker_offset": 25659,
+      "speaker": "",
+      "id": "seen2724:138"
+    },
+    {
+      "line_id": 139,
+      "offset": 25701,
+      "byte_budget": 62,
+      "source": "切り取った部品を輪ゴムでまとめて、クドのリュックの中に入れた。",
+      "speaker_offset": 25770,
+      "speaker": "",
+      "id": "seen2724:139"
+    },
+    {
+      "line_id": 140,
+      "offset": 25812,
+      "byte_budget": 32,
+      "source": "「ご飯はどうするの？　部室かな」",
+      "speaker_offset": 25851,
+      "speaker": "理樹",
+      "id": "seen2724:140"
+    },
+    {
+      "line_id": 141,
+      "offset": 26148,
+      "byte_budget": 28,
+      "source": "「今日はお弁当を作りました」",
+      "speaker_offset": 26183,
+      "speaker": "クド",
+      "id": "seen2724:141"
+    },
+    {
+      "line_id": 142,
+      "offset": 26229,
+      "byte_budget": 16,
+      "source": "「え、ほんと？」",
+      "speaker_offset": 26252,
+      "speaker": "理樹",
+      "id": "seen2724:142"
+    },
+    {
+      "line_id": 143,
+      "offset": 26549,
+      "byte_budget": 48,
+      "source": "「とはいってもおにぎりだけで少し手抜きですけど」",
+      "speaker_offset": 26604,
+      "speaker": "クド",
+      "id": "seen2724:143"
+    },
+    {
+      "line_id": 144,
+      "offset": 26650,
+      "byte_budget": 40,
+      "source": "リュックからアルミホイルを取り出すクド。",
+      "speaker_offset": 26697,
+      "speaker": "",
+      "id": "seen2724:144"
+    },
+    {
+      "line_id": 145,
+      "offset": 26990,
+      "byte_budget": 16,
+      "source": "「どうぞ、リキ」",
+      "speaker_offset": 27013,
+      "speaker": "クド",
+      "id": "seen2724:145"
+    },
+    {
+      "line_id": 146,
+      "offset": 27059,
+      "byte_budget": 12,
+      "source": "「ありがと」",
+      "speaker_offset": 27078,
+      "speaker": "理樹",
+      "id": "seen2724:146"
+    },
+    {
+      "line_id": 147,
+      "offset": 27375,
+      "byte_budget": 44,
+      "source": "「あ、お茶を忘れてきました。取ってきますね」",
+      "speaker_offset": 27426,
+      "speaker": "クド",
+      "id": "seen2724:147"
+    },
+    {
+      "line_id": 148,
+      "offset": 28304,
+      "byte_budget": 16,
+      "source": "「ただいまです」",
+      "speaker_offset": 28327,
+      "speaker": "クド",
+      "id": "seen2724:148"
+    },
+    {
+      "line_id": 149,
+      "offset": 28373,
+      "byte_budget": 18,
+      "source": "「ペットボトル？」",
+      "speaker_offset": 28398,
+      "speaker": "理樹",
+      "id": "seen2724:149"
+    },
+    {
+      "line_id": 150,
+      "offset": 28695,
+      "byte_budget": 58,
+      "source": "「井戸水を汲んでおいて、中にいれて冷やしておいたんですよ」",
+      "speaker_offset": 28760,
+      "speaker": "クド",
+      "id": "seen2724:150"
+    },
+    {
+      "line_id": 151,
+      "offset": 28806,
+      "byte_budget": 30,
+      "source": "紙コップに中身を注いでくれる。",
+      "speaker_offset": 28843,
+      "speaker": "",
+      "id": "seen2724:151"
+    },
+    {
+      "line_id": 152,
+      "offset": 29097,
+      "byte_budget": 6,
+      "source": "一口。",
+      "speaker_offset": 29110,
+      "speaker": "",
+      "id": "seen2724:152"
+    },
+    {
+      "line_id": 153,
+      "offset": 29152,
+      "byte_budget": 28,
+      "source": "よく冷えたウーロン茶だった。",
+      "speaker_offset": 29187,
+      "speaker": "",
+      "id": "seen2724:153"
+    },
+    {
+      "line_id": 154,
+      "offset": 29229,
+      "byte_budget": 46,
+      "source": "アルミホイルを開くとおにぎりが三つ入っていた。",
+      "speaker_offset": 29282,
+      "speaker": "",
+      "id": "seen2724:154"
+    },
+    {
+      "line_id": 155,
+      "offset": 29324,
+      "byte_budget": 36,
+      "source": "脇にはたくあんとたこさんウィンナー。",
+      "speaker_offset": 29367,
+      "speaker": "",
+      "id": "seen2724:155"
+    },
+    {
+      "line_id": 156,
+      "offset": 29409,
+      "byte_budget": 52,
+      "source": "「朝ご飯のときに作ってたんだね。気がつかなかったよ」",
+      "speaker_offset": 29468,
+      "speaker": "理樹",
+      "id": "seen2724:156"
+    },
+    {
+      "line_id": 157,
+      "offset": 29765,
+      "byte_budget": 42,
+      "source": "「おにぎりを手早く握るのはお手の物ですよ」",
+      "speaker_offset": 29814,
+      "speaker": "クド",
+      "id": "seen2724:157"
+    },
+    {
+      "line_id": 158,
+      "offset": 29860,
+      "byte_budget": 50,
+      "source": "「炊きたてのご飯って熱いよね。どうやって握るの？」",
+      "speaker_offset": 29917,
+      "speaker": "理樹",
+      "id": "seen2724:158"
+    },
+    {
+      "line_id": 159,
+      "offset": 30214,
+      "byte_budget": 72,
+      "source": "「一度お茶碗に盛ってから、ラップで手早く整える、という感じでしょうか？」",
+      "speaker_offset": 30293,
+      "speaker": "クド",
+      "id": "seen2724:159"
+    },
+    {
+      "line_id": 160,
+      "offset": 30590,
+      "byte_budget": 34,
+      "source": "「あら熱を取る、ということですね」",
+      "speaker_offset": 30631,
+      "speaker": "クド",
+      "id": "seen2724:160"
+    },
+    {
+      "line_id": 161,
+      "offset": 30928,
+      "byte_budget": 48,
+      "source": "「手慣れたひとなら熱いまま握ってしまうようです」",
+      "speaker_offset": 30983,
+      "speaker": "クド",
+      "id": "seen2724:161"
+    },
+    {
+      "line_id": 162,
+      "offset": 31029,
+      "byte_budget": 18,
+      "source": "「ふーん、そっか」",
+      "speaker_offset": 31054,
+      "speaker": "理樹",
+      "id": "seen2724:162"
+    },
+    {
+      "line_id": 163,
+      "offset": 31351,
+      "byte_budget": 78,
+      "source": "「ちなみに中身はしゃけとこんぶと梅干しです。リキは嫌いなものありましたっけ？」",
+      "speaker_offset": 31436,
+      "speaker": "クド",
+      "id": "seen2724:163"
+    },
+    {
+      "line_id": 164,
+      "offset": 31482,
+      "byte_budget": 34,
+      "source": "「特にはないからだいじょうぶだよ」",
+      "speaker_offset": 31523,
+      "speaker": "理樹",
+      "id": "seen2724:164"
+    },
+    {
+      "line_id": 165,
+      "offset": 31781,
+      "byte_budget": 32,
+      "source": "クドもアルミホイルを開けている。",
+      "speaker_offset": 31820,
+      "speaker": "",
+      "id": "seen2724:165"
+    },
+    {
+      "line_id": 166,
+      "offset": 31862,
+      "byte_budget": 36,
+      "source": "小さめのおにぎりがふたつ入っていた。",
+      "speaker_offset": 31905,
+      "speaker": "",
+      "id": "seen2724:166"
+    },
+    {
+      "line_id": 167,
+      "offset": 31947,
+      "byte_budget": 22,
+      "source": "僕のはそれより大きい。",
+      "speaker_offset": 31976,
+      "speaker": "",
+      "id": "seen2724:167"
+    },
+    {
+      "line_id": 168,
+      "offset": 32018,
+      "byte_budget": 42,
+      "source": "多分僕のために多めに握ってくれたのだろう。",
+      "speaker_offset": 32067,
+      "speaker": "",
+      "id": "seen2724:168"
+    },
+    {
+      "line_id": 169,
+      "offset": 32109,
+      "byte_budget": 40,
+      "source": "（些細な気遣いだけれど、それが嬉しいな）",
+      "speaker_offset": 32156,
+      "speaker": "理樹",
+      "id": "seen2724:169"
+    },
+    {
+      "line_id": 170,
+      "offset": 32202,
+      "byte_budget": 32,
+      "source": "そんなことを思いながら口にする。",
+      "speaker_offset": 32241,
+      "speaker": "",
+      "id": "seen2724:170"
+    },
+    {
+      "line_id": 171,
+      "offset": 32283,
+      "byte_budget": 40,
+      "source": "しっとりとした海苔、適度にまぶされた塩。",
+      "speaker_offset": 32330,
+      "speaker": "",
+      "id": "seen2724:171"
+    },
+    {
+      "line_id": 172,
+      "offset": 32372,
+      "byte_budget": 36,
+      "source": "あっという間に一つが胃の中に消えた。",
+      "speaker_offset": 32415,
+      "speaker": "",
+      "id": "seen2724:172"
+    },
+    {
+      "line_id": 173,
+      "offset": 32708,
+      "byte_budget": 48,
+      "source": "「どうでしょう？　お塩、きつくなかったですか？」",
+      "speaker_offset": 32763,
+      "speaker": "クド",
+      "id": "seen2724:173"
+    },
+    {
+      "line_id": 174,
+      "offset": 32809,
+      "byte_budget": 26,
+      "source": "「そんなことはなかったよ」",
+      "speaker_offset": 32842,
+      "speaker": "理樹",
+      "id": "seen2724:174"
+    },
+    {
+      "line_id": 175,
+      "offset": 33139,
+      "byte_budget": 32,
+      "source": "「よかったです。お茶をどうぞ～」",
+      "speaker_offset": 33178,
+      "speaker": "クド",
+      "id": "seen2724:175"
+    },
+    {
+      "line_id": 176,
+      "offset": 33224,
+      "byte_budget": 14,
+      "source": "「ありがとう」",
+      "speaker_offset": 33245,
+      "speaker": "理樹",
+      "id": "seen2724:176"
+    },
+    {
+      "line_id": 177,
+      "offset": 33291,
+      "byte_budget": 8,
+      "source": "「ふぅ」",
+      "speaker_offset": 33306,
+      "speaker": "理樹",
+      "id": "seen2724:177"
+    },
+    {
+      "line_id": 178,
+      "offset": 33352,
+      "byte_budget": 20,
+      "source": "お茶を飲んでひと息。",
+      "speaker_offset": 33379,
+      "speaker": "",
+      "id": "seen2724:178"
+    },
+    {
+      "line_id": 179,
+      "offset": 33421,
+      "byte_budget": 32,
+      "source": "「ピクニックに来てるみたいだね」",
+      "speaker_offset": 33460,
+      "speaker": "理樹",
+      "id": "seen2724:179"
+    },
+    {
+      "line_id": 180,
+      "offset": 33718,
+      "byte_budget": 20,
+      "source": "木々の梢を見上げる。",
+      "speaker_offset": 33745,
+      "speaker": "",
+      "id": "seen2724:180"
+    },
+    {
+      "line_id": 181,
+      "offset": 33787,
+      "byte_budget": 34,
+      "source": "入道雲がもくもくと立ち上っていた。",
+      "speaker_offset": 33828,
+      "speaker": "",
+      "id": "seen2724:181"
+    },
+    {
+      "line_id": 182,
+      "offset": 33870,
+      "byte_budget": 34,
+      "source": "暑いことは暑いけれど不快ではない。",
+      "speaker_offset": 33911,
+      "speaker": "",
+      "id": "seen2724:182"
+    },
+    {
+      "line_id": 183,
+      "offset": 33953,
+      "byte_budget": 28,
+      "source": "蒸し暑さがないせいだろうか。",
+      "speaker_offset": 33988,
+      "speaker": "",
+      "id": "seen2724:183"
+    },
+    {
+      "line_id": 184,
+      "offset": 34281,
+      "byte_budget": 24,
+      "source": "「ぴくにっくですかぁ…」",
+      "speaker_offset": 34312,
+      "speaker": "クド",
+      "id": "seen2724:184"
+    },
+    {
+      "line_id": 185,
+      "offset": 34358,
+      "byte_budget": 34,
+      "source": "クドが妙に懐かしそうな口調で言う。",
+      "speaker_offset": 34399,
+      "speaker": "",
+      "id": "seen2724:185"
+    },
+    {
+      "line_id": 186,
+      "offset": 34441,
+      "byte_budget": 52,
+      "source": "「外国にいるとき、よくピクニックとか行ったりした？」",
+      "speaker_offset": 34500,
+      "speaker": "理樹",
+      "id": "seen2724:186"
+    },
+    {
+      "line_id": 187,
+      "offset": 34797,
+      "byte_budget": 62,
+      "source": "「そうですね…ストレルカたちといっしょに出かけたりしましたよ」",
+      "speaker_offset": 34866,
+      "speaker": "クド",
+      "id": "seen2724:187"
+    },
+    {
+      "line_id": 188,
+      "offset": 35163,
+      "byte_budget": 42,
+      "source": "「お弁当はそういえば大抵おにぎりでしたね」",
+      "speaker_offset": 35212,
+      "speaker": "クド",
+      "id": "seen2724:188"
+    },
+    {
+      "line_id": 189,
+      "offset": 35258,
+      "byte_budget": 44,
+      "source": "「そっか、それでヴェルカは海苔が好きなんだ」",
+      "speaker_offset": 35309,
+      "speaker": "理樹",
+      "id": "seen2724:189"
+    },
+    {
+      "line_id": 190,
+      "offset": 35606,
+      "byte_budget": 32,
+      "source": "「あはは。そんな話もしましたね」",
+      "speaker_offset": 35645,
+      "speaker": "クド",
+      "id": "seen2724:190"
+    },
+    {
+      "line_id": 191,
+      "offset": 35903,
+      "byte_budget": 66,
+      "source": "校内デートでクドとフライングディスクで遊んでいたときの話だったか。",
+      "speaker_offset": 35976,
+      "speaker": "",
+      "id": "seen2724:191"
+    },
+    {
+      "line_id": 192,
+      "offset": 36018,
+      "byte_budget": 36,
+      "source": "ざわざわと木立が風に揺らされている。",
+      "speaker_offset": 36061,
+      "speaker": "",
+      "id": "seen2724:192"
+    },
+    {
+      "line_id": 193,
+      "offset": 36103,
+      "byte_budget": 24,
+      "source": "のんびりと食事をとった。",
+      "speaker_offset": 36134,
+      "speaker": "",
+      "id": "seen2724:193"
+    },
+    {
+      "line_id": 194,
+      "offset": 36812,
+      "byte_budget": 16,
+      "source": "「ごちそうさま」",
+      "speaker_offset": 36835,
+      "speaker": "理樹",
+      "id": "seen2724:194"
+    },
+    {
+      "line_id": 195,
+      "offset": 37134,
+      "byte_budget": 20,
+      "source": "「お粗末さまでした」",
+      "speaker_offset": 37161,
+      "speaker": "クド",
+      "id": "seen2724:195"
+    },
+    {
+      "line_id": 196,
+      "offset": 37419,
+      "byte_budget": 12,
+      "source": "「ふーーっ」",
+      "speaker_offset": 37438,
+      "speaker": "理樹",
+      "id": "seen2724:196"
+    },
+    {
+      "line_id": 197,
+      "offset": 37484,
+      "byte_budget": 38,
+      "source": "レジャーシートの上にごろんと寝転がる。",
+      "speaker_offset": 37529,
+      "speaker": "",
+      "id": "seen2724:197"
+    },
+    {
+      "line_id": 198,
+      "offset": 37822,
+      "byte_budget": 26,
+      "source": "「リキ、お行儀悪いですよ」",
+      "speaker_offset": 37855,
+      "speaker": "クド",
+      "id": "seen2724:198"
+    },
+    {
+      "line_id": 199,
+      "offset": 37937,
+      "byte_budget": 72,
+      "source": "「食べてからすぐ寝ると牛さんになるっておかあさんに習いませんでしたかっ」",
+      "speaker_offset": 38016,
+      "speaker": "クド",
+      "id": "seen2724:199"
+    },
+    {
+      "line_id": 200,
+      "offset": 38062,
+      "byte_budget": 24,
+      "source": "「習ったことはないなぁ」",
+      "speaker_offset": 38093,
+      "speaker": "理樹",
+      "id": "seen2724:200"
+    },
+    {
+      "line_id": 201,
+      "offset": 38390,
+      "byte_budget": 8,
+      "source": "「あ…」",
+      "speaker_offset": 38405,
+      "speaker": "クド",
+      "id": "seen2724:201"
+    },
+    {
+      "line_id": 202,
+      "offset": 38451,
+      "byte_budget": 14,
+      "source": "「あ、うん？」",
+      "speaker_offset": 38472,
+      "speaker": "理樹",
+      "id": "seen2724:202"
+    },
+    {
+      "line_id": 203,
+      "offset": 38769,
+      "byte_budget": 16,
+      "source": "「すみません…」",
+      "speaker_offset": 38792,
+      "speaker": "クド",
+      "id": "seen2724:203"
+    },
+    {
+      "line_id": 204,
+      "offset": 38838,
+      "byte_budget": 28,
+      "source": "申し訳なさそうにクドが謝る。",
+      "speaker_offset": 38873,
+      "speaker": "",
+      "id": "seen2724:204"
+    },
+    {
+      "line_id": 205,
+      "offset": 38915,
+      "byte_budget": 64,
+      "source": "僕の両親が既に亡いものであることに対する失言だと思ったのだろう。",
+      "speaker_offset": 38986,
+      "speaker": "",
+      "id": "seen2724:205"
+    },
+    {
+      "line_id": 206,
+      "offset": 39028,
+      "byte_budget": 32,
+      "source": "「ううん、いいよ、気にしないで」",
+      "speaker_offset": 39067,
+      "speaker": "理樹",
+      "id": "seen2724:206"
+    },
+    {
+      "line_id": 207,
+      "offset": 39113,
+      "byte_budget": 26,
+      "source": "僕は軽く笑って受け流した。",
+      "speaker_offset": 39146,
+      "speaker": "",
+      "id": "seen2724:207"
+    },
+    {
+      "line_id": 208,
+      "offset": 39188,
+      "byte_budget": 50,
+      "source": "「そういうことはあまり気にしないひとだったからさ」",
+      "speaker_offset": 39245,
+      "speaker": "理樹",
+      "id": "seen2724:208"
+    },
+    {
+      "line_id": 209,
+      "offset": 39542,
+      "byte_budget": 12,
+      "source": "「……わふ」",
+      "speaker_offset": 39561,
+      "speaker": "クド",
+      "id": "seen2724:209"
+    },
+    {
+      "line_id": 210,
+      "offset": 39607,
+      "byte_budget": 56,
+      "source": "「栄養学的には消化を助けるんだ、って言ってた気もするな」",
+      "speaker_offset": 39670,
+      "speaker": "理樹",
+      "id": "seen2724:210"
+    },
+    {
+      "line_id": 211,
+      "offset": 39931,
+      "byte_budget": 58,
+      "source": "ちらりとクドを見ると、クドはどこかまじめな顔でうなずいた。",
+      "speaker_offset": 39996,
+      "speaker": "",
+      "id": "seen2724:211"
+    },
+    {
+      "line_id": 212,
+      "offset": 40074,
+      "byte_budget": 30,
+      "source": "「そういうお話も、ありますね」",
+      "speaker_offset": 40111,
+      "speaker": "クド",
+      "id": "seen2724:212"
+    },
+    {
+      "line_id": 213,
+      "offset": 40157,
+      "byte_budget": 30,
+      "source": "「クドはそう言われて育った？」",
+      "speaker_offset": 40194,
+      "speaker": "理樹",
+      "id": "seen2724:213"
+    },
+    {
+      "line_id": 214,
+      "offset": 40491,
+      "byte_budget": 34,
+      "source": "「おばあ様がよくそう言ってました」",
+      "speaker_offset": 40532,
+      "speaker": "クド",
+      "id": "seen2724:214"
+    },
+    {
+      "line_id": 215,
+      "offset": 40578,
+      "byte_budget": 24,
+      "source": "「おかあさんのほうは？」",
+      "speaker_offset": 40609,
+      "speaker": "理樹",
+      "id": "seen2724:215"
+    },
+    {
+      "line_id": 216,
+      "offset": 40906,
+      "byte_budget": 36,
+      "source": "「たくさん食べて一緒に寝てました…」",
+      "speaker_offset": 40949,
+      "speaker": "クド",
+      "id": "seen2724:216"
+    },
+    {
+      "line_id": 217,
+      "offset": 40995,
+      "byte_budget": 12,
+      "source": "「あははっ」",
+      "speaker_offset": 41014,
+      "speaker": "理樹",
+      "id": "seen2724:217"
+    },
+    {
+      "line_id": 218,
+      "offset": 41060,
+      "byte_budget": 60,
+      "source": "「そういえば昨日だよね、クドのお母さんがテレビに出ていたね」",
+      "speaker_offset": 41127,
+      "speaker": "理樹",
+      "id": "seen2724:218"
+    },
+    {
+      "line_id": 219,
+      "offset": 41173,
+      "byte_budget": 34,
+      "source": "「クドとは全然タイプが違うんだね」",
+      "speaker_offset": 41214,
+      "speaker": "理樹",
+      "id": "seen2724:219"
+    },
+    {
+      "line_id": 220,
+      "offset": 41511,
+      "byte_budget": 22,
+      "source": "「そうなんですよねー」",
+      "speaker_offset": 41540,
+      "speaker": "クド",
+      "id": "seen2724:220"
+    },
+    {
+      "line_id": 221,
+      "offset": 41837,
+      "byte_budget": 80,
+      "source": "「おかあさんは色々あばうとでてきとーで行き当たりばったりだったりするんですけど」",
+      "speaker_offset": 41924,
+      "speaker": "クド",
+      "id": "seen2724:221"
+    },
+    {
+      "line_id": 222,
+      "offset": 42221,
+      "byte_budget": 30,
+      "source": "「それに前向きで楽天家ですし」",
+      "speaker_offset": 42258,
+      "speaker": "クド",
+      "id": "seen2724:222"
+    },
+    {
+      "line_id": 223,
+      "offset": 42555,
+      "byte_budget": 54,
+      "source": "「それなのにどうして娘の私はこんななのでしょうねぇ…」",
+      "speaker_offset": 42616,
+      "speaker": "クド",
+      "id": "seen2724:223"
+    },
+    {
+      "line_id": 224,
+      "offset": 42662,
+      "byte_budget": 8,
+      "source": "「……」",
+      "speaker_offset": 42677,
+      "speaker": "理樹",
+      "id": "seen2724:224"
+    },
+    {
+      "line_id": 225,
+      "offset": 42723,
+      "byte_budget": 24,
+      "source": "クドの横顔をじっと見る。",
+      "speaker_offset": 42754,
+      "speaker": "",
+      "id": "seen2724:225"
+    },
+    {
+      "line_id": 226,
+      "offset": 43047,
+      "byte_budget": 22,
+      "source": "「どうかしましたか？」",
+      "speaker_offset": 43076,
+      "speaker": "クド",
+      "id": "seen2724:226"
+    },
+    {
+      "line_id": 227,
+      "offset": 43122,
+      "byte_budget": 26,
+      "source": "「ううん。なんでもないよ」",
+      "speaker_offset": 43155,
+      "speaker": "理樹",
+      "id": "seen2724:227"
+    },
+    {
+      "line_id": 228,
+      "offset": 43413,
+      "byte_budget": 84,
+      "source": "ただ、そうやって語ることができるってことが、少しだけうらやましくなったんだよ、クド。",
+      "speaker_offset": 43504,
+      "speaker": "",
+      "id": "seen2724:228"
+    },
+    {
+      "line_id": 229,
+      "offset": 43546,
+      "byte_budget": 36,
+      "source": "でも僕の思いは言葉にはならなかった。",
+      "speaker_offset": 43589,
+      "speaker": "",
+      "id": "seen2724:229"
+    },
+    {
+      "line_id": 230,
+      "offset": 43631,
+      "byte_budget": 22,
+      "source": "ちくり、と胸がうずく。",
+      "speaker_offset": 43660,
+      "speaker": "",
+      "id": "seen2724:230"
+    },
+    {
+      "line_id": 231,
+      "offset": 43953,
+      "byte_budget": 8,
+      "source": "「……」",
+      "speaker_offset": 43968,
+      "speaker": "クド",
+      "id": "seen2724:231"
+    },
+    {
+      "line_id": 232,
+      "offset": 44265,
+      "byte_budget": 8,
+      "source": "「リキ」",
+      "speaker_offset": 44280,
+      "speaker": "クド",
+      "id": "seen2724:232"
+    },
+    {
+      "line_id": 233,
+      "offset": 44326,
+      "byte_budget": 38,
+      "source": "しばらく僕を見ていたクドは座り直した。",
+      "speaker_offset": 44371,
+      "speaker": "",
+      "id": "seen2724:233"
+    },
+    {
+      "line_id": 234,
+      "offset": 44413,
+      "byte_budget": 10,
+      "source": "「うん？」",
+      "speaker_offset": 44430,
+      "speaker": "理樹",
+      "id": "seen2724:234"
+    },
+    {
+      "line_id": 235,
+      "offset": 44691,
+      "byte_budget": 30,
+      "source": "ぽんぽん、と太ももを叩くクド。",
+      "speaker_offset": 44728,
+      "speaker": "",
+      "id": "seen2724:235"
+    },
+    {
+      "line_id": 236,
+      "offset": 44770,
+      "byte_budget": 48,
+      "source": "その仕草が意味することを見て取って、僕は訊ねる。",
+      "speaker_offset": 44825,
+      "speaker": "",
+      "id": "seen2724:236"
+    },
+    {
+      "line_id": 237,
+      "offset": 44867,
+      "byte_budget": 12,
+      "source": "「いいの？」",
+      "speaker_offset": 44886,
+      "speaker": "理樹",
+      "id": "seen2724:237"
+    },
+    {
+      "line_id": 238,
+      "offset": 45183,
+      "byte_budget": 12,
+      "source": "「はいです」",
+      "speaker_offset": 45202,
+      "speaker": "クド",
+      "id": "seen2724:238"
+    },
+    {
+      "line_id": 239,
+      "offset": 45827,
+      "byte_budget": 18,
+      "source": "「あー、なんか…」",
+      "speaker_offset": 45852,
+      "speaker": "理樹",
+      "id": "seen2724:239"
+    },
+    {
+      "line_id": 240,
+      "offset": 45934,
+      "byte_budget": 10,
+      "source": "「はい？」",
+      "speaker_offset": 45951,
+      "speaker": "クド",
+      "id": "seen2724:240"
+    },
+    {
+      "line_id": 241,
+      "offset": 45997,
+      "byte_budget": 18,
+      "source": "「癒されるような」",
+      "speaker_offset": 46022,
+      "speaker": "理樹",
+      "id": "seen2724:241"
+    },
+    {
+      "line_id": 242,
+      "offset": 46104,
+      "byte_budget": 22,
+      "source": "「あはは。そうですか」",
+      "speaker_offset": 46133,
+      "speaker": "クド",
+      "id": "seen2724:242"
+    },
+    {
+      "line_id": 243,
+      "offset": 46179,
+      "byte_budget": 34,
+      "source": "クドのスカート越しに太ももの感触。",
+      "speaker_offset": 46220,
+      "speaker": "",
+      "id": "seen2724:243"
+    },
+    {
+      "line_id": 244,
+      "offset": 46262,
+      "byte_budget": 60,
+      "source": "ほっそりと見えるけれど運動しているせいか、程よい弾力がある。",
+      "speaker_offset": 46329,
+      "speaker": "",
+      "id": "seen2724:244"
+    },
+    {
+      "line_id": 245,
+      "offset": 46407,
+      "byte_budget": 38,
+      "source": "「り、リキっ。頭動かさないでください」",
+      "speaker_offset": 46452,
+      "speaker": "クド",
+      "id": "seen2724:245"
+    },
+    {
+      "line_id": 246,
+      "offset": 46534,
+      "byte_budget": 24,
+      "source": "「くすぐったいですよっ」",
+      "speaker_offset": 46565,
+      "speaker": "クド",
+      "id": "seen2724:246"
+    },
+    {
+      "line_id": 247,
+      "offset": 46611,
+      "byte_budget": 10,
+      "source": "「んー…」",
+      "speaker_offset": 46628,
+      "speaker": "理樹",
+      "id": "seen2724:247"
+    },
+    {
+      "line_id": 248,
+      "offset": 46674,
+      "byte_budget": 32,
+      "source": "後頭部をぐりぐりしたりしてみる。",
+      "speaker_offset": 46713,
+      "speaker": "",
+      "id": "seen2724:248"
+    },
+    {
+      "line_id": 249,
+      "offset": 46791,
+      "byte_budget": 20,
+      "source": "「どうしましたか？」",
+      "speaker_offset": 46818,
+      "speaker": "クド",
+      "id": "seen2724:249"
+    },
+    {
+      "line_id": 250,
+      "offset": 46864,
+      "byte_budget": 38,
+      "source": "「太ももの筋肉を味わってる…のかな？」",
+      "speaker_offset": 46909,
+      "speaker": "理樹",
+      "id": "seen2724:250"
+    },
+    {
+      "line_id": 251,
+      "offset": 46991,
+      "byte_budget": 8,
+      "source": "「わふ」",
+      "speaker_offset": 47006,
+      "speaker": "クド",
+      "id": "seen2724:251"
+    },
+    {
+      "line_id": 252,
+      "offset": 47052,
+      "byte_budget": 24,
+      "source": "「筋肉って素晴しいよね」",
+      "speaker_offset": 47083,
+      "speaker": "理樹",
+      "id": "seen2724:252"
+    },
+    {
+      "line_id": 253,
+      "offset": 47165,
+      "byte_budget": 24,
+      "source": "「いきなりですね、リキ」",
+      "speaker_offset": 47196,
+      "speaker": "クド",
+      "id": "seen2724:253"
+    },
+    {
+      "line_id": 254,
+      "offset": 47242,
+      "byte_budget": 32,
+      "source": "「だってこれはクドの筋肉だよね」",
+      "speaker_offset": 47281,
+      "speaker": "理樹",
+      "id": "seen2724:254"
+    },
+    {
+      "line_id": 255,
+      "offset": 47327,
+      "byte_budget": 22,
+      "source": "ふよふよ、とした感触。",
+      "speaker_offset": 47356,
+      "speaker": "",
+      "id": "seen2724:255"
+    },
+    {
+      "line_id": 256,
+      "offset": 47434,
+      "byte_budget": 22,
+      "source": "「それはそうですけど」",
+      "speaker_offset": 47463,
+      "speaker": "クド",
+      "id": "seen2724:256"
+    },
+    {
+      "line_id": 257,
+      "offset": 47509,
+      "byte_budget": 38,
+      "source": "「大腿筋って分類のひとつなんだよねぇ」",
+      "speaker_offset": 47554,
+      "speaker": "理樹",
+      "id": "seen2724:257"
+    },
+    {
+      "line_id": 258,
+      "offset": 47600,
+      "byte_budget": 52,
+      "source": "「ほんとはもっと細かい筋肉の名前がついてるんだって」",
+      "speaker_offset": 47659,
+      "speaker": "理樹",
+      "id": "seen2724:258"
+    },
+    {
+      "line_id": 259,
+      "offset": 47741,
+      "byte_budget": 36,
+      "source": "「筋肉講座が始まってしまいましたっ」",
+      "speaker_offset": 47784,
+      "speaker": "クド",
+      "id": "seen2724:259"
+    },
+    {
+      "line_id": 260,
+      "offset": 47830,
+      "byte_budget": 30,
+      "source": "「だってクドの筋肉なんだよ？」",
+      "speaker_offset": 47867,
+      "speaker": "理樹",
+      "id": "seen2724:260"
+    },
+    {
+      "line_id": 261,
+      "offset": 47949,
+      "byte_budget": 34,
+      "source": "「リキは時々おかしくなりますねぇ」",
+      "speaker_offset": 47990,
+      "speaker": "クド",
+      "id": "seen2724:261"
+    },
+    {
+      "line_id": 262,
+      "offset": 48036,
+      "byte_budget": 18,
+      "source": "「え、そうかなぁ」",
+      "speaker_offset": 48061,
+      "speaker": "理樹",
+      "id": "seen2724:262"
+    },
+    {
+      "line_id": 263,
+      "offset": 48143,
+      "byte_budget": 36,
+      "source": "「わかってないあたりが天然さんです」",
+      "speaker_offset": 48186,
+      "speaker": "クド",
+      "id": "seen2724:263"
+    },
+    {
+      "line_id": 264,
+      "offset": 48232,
+      "byte_budget": 36,
+      "source": "クドにそう言われるのもどうかと思う。",
+      "speaker_offset": 48275,
+      "speaker": "",
+      "id": "seen2724:264"
+    },
+    {
+      "line_id": 265,
+      "offset": 48607,
+      "byte_budget": 10,
+      "source": "「ふー…」",
+      "speaker_offset": 48624,
+      "speaker": "理樹",
+      "id": "seen2724:265"
+    },
+    {
+      "line_id": 266,
+      "offset": 48670,
+      "byte_budget": 12,
+      "source": "目を閉じる。",
+      "speaker_offset": 48689,
+      "speaker": "",
+      "id": "seen2724:266"
+    },
+    {
+      "line_id": 267,
+      "offset": 48731,
+      "byte_budget": 36,
+      "source": "その上から暖かいものがまぶたを覆う。",
+      "speaker_offset": 48774,
+      "speaker": "",
+      "id": "seen2724:267"
+    },
+    {
+      "line_id": 268,
+      "offset": 48816,
+      "byte_budget": 10,
+      "source": "「クド？」",
+      "speaker_offset": 48833,
+      "speaker": "理樹",
+      "id": "seen2724:268"
+    },
+    {
+      "line_id": 269,
+      "offset": 48915,
+      "byte_budget": 24,
+      "source": "「ふー・あむ・あーい？」",
+      "speaker_offset": 48946,
+      "speaker": "クド",
+      "id": "seen2724:269"
+    },
+    {
+      "line_id": 270,
+      "offset": 48992,
+      "byte_budget": 30,
+      "source": "「ここでそれをするかな、クド」",
+      "speaker_offset": 49029,
+      "speaker": "理樹",
+      "id": "seen2724:270"
+    },
+    {
+      "line_id": 271,
+      "offset": 49111,
+      "byte_budget": 30,
+      "source": "「さて、私はだれでしょーかっ」",
+      "speaker_offset": 49148,
+      "speaker": "クド",
+      "id": "seen2724:271"
+    },
+    {
+      "line_id": 272,
+      "offset": 49194,
+      "byte_budget": 26,
+      "source": "「懐かしいね目隠しゲーム」",
+      "speaker_offset": 49227,
+      "speaker": "理樹",
+      "id": "seen2724:272"
+    },
+    {
+      "line_id": 273,
+      "offset": 49309,
+      "byte_budget": 24,
+      "source": "「…ふー・あむ・あい？」",
+      "speaker_offset": 49340,
+      "speaker": "クド",
+      "id": "seen2724:273"
+    },
+    {
+      "line_id": 274,
+      "offset": 49386,
+      "byte_budget": 50,
+      "source": "再びの問いかけは、優しさがこもったささやきだった。",
+      "speaker_offset": 49443,
+      "speaker": "",
+      "id": "seen2724:274"
+    },
+    {
+      "line_id": 275,
+      "offset": 49485,
+      "byte_budget": 8,
+      "source": "「クド」",
+      "speaker_offset": 49500,
+      "speaker": "理樹",
+      "id": "seen2724:275"
+    },
+    {
+      "line_id": 276,
+      "offset": 49582,
+      "byte_budget": 36,
+      "source": "「ぶっぶー、正解ですけど不正解です」",
+      "speaker_offset": 49625,
+      "speaker": "クド",
+      "id": "seen2724:276"
+    },
+    {
+      "line_id": 277,
+      "offset": 49671,
+      "byte_budget": 8,
+      "source": "「えー」",
+      "speaker_offset": 49686,
+      "speaker": "理樹",
+      "id": "seen2724:277"
+    },
+    {
+      "line_id": 278,
+      "offset": 49768,
+      "byte_budget": 28,
+      "source": "「さ、リキ。答えをどうぞっ」",
+      "speaker_offset": 49803,
+      "speaker": "クド",
+      "id": "seen2724:278"
+    },
+    {
+      "line_id": 279,
+      "offset": 49849,
+      "byte_budget": 10,
+      "source": "「うーん」",
+      "speaker_offset": 49866,
+      "speaker": "理樹",
+      "id": "seen2724:279"
+    },
+    {
+      "line_id": 283,
+      "offset": 50102,
+      "byte_budget": 18,
+      "source": "「僕の恋人、かな」",
+      "speaker_offset": 50127,
+      "speaker": "理樹",
+      "id": "seen2724:283"
+    },
+    {
+      "line_id": 284,
+      "offset": 50209,
+      "byte_budget": 12,
+      "source": "「わふっ！」",
+      "speaker_offset": 50228,
+      "speaker": "クド",
+      "id": "seen2724:284"
+    },
+    {
+      "line_id": 285,
+      "offset": 50310,
+      "byte_budget": 14,
+      "source": "「正解ですっ」",
+      "speaker_offset": 50331,
+      "speaker": "クド",
+      "id": "seen2724:285"
+    },
+    {
+      "line_id": 286,
+      "offset": 50417,
+      "byte_budget": 18,
+      "source": "「カノジョさん？」",
+      "speaker_offset": 50442,
+      "speaker": "理樹",
+      "id": "seen2724:286"
+    },
+    {
+      "line_id": 287,
+      "offset": 50524,
+      "byte_budget": 28,
+      "source": "「わふーっ！　大正解ですっ」",
+      "speaker_offset": 50559,
+      "speaker": "クド",
+      "id": "seen2724:287"
+    },
+    {
+      "line_id": 288,
+      "offset": 50645,
+      "byte_budget": 19,
+      "source": "「My little lover」",
+      "speaker_offset": 50671,
+      "speaker": "理樹",
+      "id": "seen2724:288"
+    },
+    {
+      "line_id": 289,
+      "offset": 50753,
+      "byte_budget": 10,
+      "source": "「はい？」",
+      "speaker_offset": 50770,
+      "speaker": "クド",
+      "id": "seen2724:289"
+    },
+    {
+      "line_id": 290,
+      "offset": 50816,
+      "byte_budget": 8,
+      "source": "「……」",
+      "speaker_offset": 50831,
+      "speaker": "理樹",
+      "id": "seen2724:290"
+    },
+    {
+      "line_id": 291,
+      "offset": 50913,
+      "byte_budget": 8,
+      "source": "「……」",
+      "speaker_offset": 50928,
+      "speaker": "クド",
+      "id": "seen2724:291"
+    },
+    {
+      "line_id": 292,
+      "offset": 50974,
+      "byte_budget": 22,
+      "source": "「聞き取れなかった？」",
+      "speaker_offset": 51003,
+      "speaker": "理樹",
+      "id": "seen2724:292"
+    },
+    {
+      "line_id": 293,
+      "offset": 51085,
+      "byte_budget": 58,
+      "source": "「らばー？　｜騾馬《らば》ですか？　荷物運びに使われる？」",
+      "speaker_offset": 51150,
+      "speaker": "クド",
+      "id": "seen2724:293"
+    },
+    {
+      "line_id": 294,
+      "offset": 51196,
+      "byte_budget": 16,
+      "source": "「全然違うっ！」",
+      "speaker_offset": 51219,
+      "speaker": "理樹",
+      "id": "seen2724:294"
+    },
+    {
+      "line_id": 295,
+      "offset": 51265,
+      "byte_budget": 52,
+      "source": "ちなみに｜騾馬《らば》は雌の馬と雄のロバとの交配種。",
+      "speaker_offset": 51324,
+      "speaker": "",
+      "id": "seen2724:295"
+    },
+    {
+      "line_id": 296,
+      "offset": 51366,
+      "byte_budget": 32,
+      "source": "小柄だが頑丈な体質を持つ生き物。",
+      "speaker_offset": 51405,
+      "speaker": "",
+      "id": "seen2724:296"
+    },
+    {
+      "line_id": 297,
+      "offset": 51447,
+      "byte_budget": 40,
+      "source": "クドの英語が不得意なのは健在だったなぁ。",
+      "speaker_offset": 51494,
+      "speaker": "",
+      "id": "seen2724:297"
+    },
+    {
+      "line_id": 298,
+      "offset": 51536,
+      "byte_budget": 26,
+      "source": "…分かりやすく言い直そう。",
+      "speaker_offset": 51569,
+      "speaker": "",
+      "id": "seen2724:298"
+    },
+    {
+      "line_id": 299,
+      "offset": 52190,
+      "byte_budget": 10,
+      "source": "「あはは」",
+      "speaker_offset": 52207,
+      "speaker": "クド",
+      "id": "seen2724:299"
+    },
+    {
+      "line_id": 300,
+      "offset": 52253,
+      "byte_budget": 52,
+      "source": "「相変わらず僕たち、恥ずかしいやりとりしてない…？」",
+      "speaker_offset": 52312,
+      "speaker": "理樹",
+      "id": "seen2724:300"
+    },
+    {
+      "line_id": 301,
+      "offset": 52609,
+      "byte_budget": 18,
+      "source": "「そうかもですー」",
+      "speaker_offset": 52634,
+      "speaker": "クド",
+      "id": "seen2724:301"
+    },
+    {
+      "line_id": 302,
+      "offset": 52680,
+      "byte_budget": 54,
+      "source": "そんな会話をしながらお昼ご飯後の休息を取ったのだった。",
+      "speaker_offset": 52741,
+      "speaker": "",
+      "id": "seen2724:302"
+    },
+    {
+      "line_id": 303,
+      "offset": 53481,
+      "byte_budget": 14,
+      "source": "「…ふー…っ」",
+      "speaker_offset": 53502,
+      "speaker": "理樹",
+      "id": "seen2724:303"
+    },
+    {
+      "line_id": 304,
+      "offset": 53548,
+      "byte_budget": 44,
+      "source": "手元に落としていた視線を戻して空を見上げた。",
+      "speaker_offset": 53599,
+      "speaker": "",
+      "id": "seen2724:304"
+    },
+    {
+      "line_id": 305,
+      "offset": 53641,
+      "byte_budget": 62,
+      "source": "セミの鳴き声はヒグラシのものが多くなっていることに気がついた。",
+      "speaker_offset": 53710,
+      "speaker": "",
+      "id": "seen2724:305"
+    },
+    {
+      "line_id": 306,
+      "offset": 53752,
+      "byte_budget": 28,
+      "source": "日が傾きかけているのだった。",
+      "speaker_offset": 53787,
+      "speaker": "",
+      "id": "seen2724:306"
+    },
+    {
+      "line_id": 307,
+      "offset": 53846,
+      "byte_budget": 8,
+      "source": "「クド」",
+      "speaker_offset": 53861,
+      "speaker": "理樹",
+      "id": "seen2724:307"
+    },
+    {
+      "line_id": 308,
+      "offset": 54158,
+      "byte_budget": 12,
+      "source": "「あ、はい」",
+      "speaker_offset": 54177,
+      "speaker": "クド",
+      "id": "seen2724:308"
+    },
+    {
+      "line_id": 309,
+      "offset": 54223,
+      "byte_budget": 44,
+      "source": "「調子はどう？　日が沈む前に切り上げようか」",
+      "speaker_offset": 54274,
+      "speaker": "理樹",
+      "id": "seen2724:309"
+    },
+    {
+      "line_id": 310,
+      "offset": 54571,
+      "byte_budget": 14,
+      "source": "「はいです…」",
+      "speaker_offset": 54592,
+      "speaker": "クド",
+      "id": "seen2724:310"
+    },
+    {
+      "line_id": 311,
+      "offset": 54889,
+      "byte_budget": 28,
+      "source": "「リキのほうはどうですか？」",
+      "speaker_offset": 54924,
+      "speaker": "クド",
+      "id": "seen2724:311"
+    },
+    {
+      "line_id": 312,
+      "offset": 54970,
+      "byte_budget": 60,
+      "source": "「何度か飛ばしてみたんだけど、思ったよりうまくいかなかった」",
+      "speaker_offset": 55037,
+      "speaker": "理樹",
+      "id": "seen2724:312"
+    },
+    {
+      "line_id": 313,
+      "offset": 55083,
+      "byte_budget": 72,
+      "source": "「飛ばすのはここよりグラウンドとかでやったほうがいいような気がするんだ」",
+      "speaker_offset": 55162,
+      "speaker": "理樹",
+      "id": "seen2724:313"
+    },
+    {
+      "line_id": 314,
+      "offset": 55208,
+      "byte_budget": 54,
+      "source": "確かペットボトルは河川敷公園で飛ばす予定だったはずだ。",
+      "speaker_offset": 55269,
+      "speaker": "",
+      "id": "seen2724:314"
+    },
+    {
+      "line_id": 315,
+      "offset": 55562,
+      "byte_budget": 16,
+      "source": "「そうですね…」",
+      "speaker_offset": 55585,
+      "speaker": "クド",
+      "id": "seen2724:315"
+    },
+    {
+      "line_id": 316,
+      "offset": 55882,
+      "byte_budget": 8,
+      "source": "「ふぅ」",
+      "speaker_offset": 55897,
+      "speaker": "クド",
+      "id": "seen2724:316"
+    },
+    {
+      "line_id": 317,
+      "offset": 55943,
+      "byte_budget": 74,
+      "source": "クドは組み立てたペットボトルロケットを、ぽんとレジャーシートの上に立てた。",
+      "speaker_offset": 56024,
+      "speaker": "",
+      "id": "seen2724:317"
+    },
+    {
+      "line_id": 318,
+      "offset": 56066,
+      "byte_budget": 44,
+      "source": "「すごい、本当にロケットの形になっているよ」",
+      "speaker_offset": 56117,
+      "speaker": "理樹",
+      "id": "seen2724:318"
+    },
+    {
+      "line_id": 319,
+      "offset": 56163,
+      "byte_budget": 70,
+      "source": "一番先端のロケットには、僕の作った翼をつけるだろう空白の部分があった。",
+      "speaker_offset": 56240,
+      "speaker": "",
+      "id": "seen2724:319"
+    },
+    {
+      "line_id": 320,
+      "offset": 56533,
+      "byte_budget": 34,
+      "source": "「明日は試験飛行ができそうですね」",
+      "speaker_offset": 56574,
+      "speaker": "クド",
+      "id": "seen2724:320"
+    },
+    {
+      "line_id": 321,
+      "offset": 56871,
+      "byte_budget": 58,
+      "source": "「データ整理と改良の手間を考えると余裕ある日程といえます」",
+      "speaker_offset": 56936,
+      "speaker": "クド",
+      "id": "seen2724:321"
+    },
+    {
+      "line_id": 322,
+      "offset": 56982,
+      "byte_budget": 8,
+      "source": "「うん」",
+      "speaker_offset": 56997,
+      "speaker": "理樹",
+      "id": "seen2724:322"
+    },
+    {
+      "line_id": 323,
+      "offset": 57296,
+      "byte_budget": 36,
+      "source": "「今日の作業をここまでにしましょう」",
+      "speaker_offset": 57339,
+      "speaker": "クド",
+      "id": "seen2724:323"
+    },
+    {
+      "line_id": 324,
+      "offset": 57597,
+      "byte_budget": 66,
+      "source": "クドは帽子とマントを身に付けると、手を洗いに井戸のほうへ向かった。",
+      "speaker_offset": 57670,
+      "speaker": "",
+      "id": "seen2724:324"
+    },
+    {
+      "line_id": 325,
+      "offset": 57712,
+      "byte_budget": 44,
+      "source": "その間に僕はテントの中に機体や工具をしまう。",
+      "speaker_offset": 57763,
+      "speaker": "",
+      "id": "seen2724:325"
+    },
+    {
+      "line_id": 326,
+      "offset": 57805,
+      "byte_budget": 10,
+      "source": "「あれ？」",
+      "speaker_offset": 57822,
+      "speaker": "理樹",
+      "id": "seen2724:326"
+    },
+    {
+      "line_id": 327,
+      "offset": 57868,
+      "byte_budget": 84,
+      "source": "レジャーシートを畳むためばさばさと砂を払っているところへ、クドが小走りで戻ってくる。",
+      "speaker_offset": 57959,
+      "speaker": "",
+      "id": "seen2724:327"
+    },
+    {
+      "line_id": 328,
+      "offset": 58001,
+      "byte_budget": 16,
+      "source": "「どうしたの？」",
+      "speaker_offset": 58024,
+      "speaker": "理樹",
+      "id": "seen2724:328"
+    },
+    {
+      "line_id": 329,
+      "offset": 58320,
+      "byte_budget": 64,
+      "source": "「ペットボトル、入れっぱなしなのがもう一本あるのを忘れてました」",
+      "speaker_offset": 58391,
+      "speaker": "クド",
+      "id": "seen2724:329"
+    },
+    {
+      "line_id": 330,
+      "offset": 58437,
+      "byte_budget": 38,
+      "source": "５００ミリのペットボトルを手渡される。",
+      "speaker_offset": 58482,
+      "speaker": "",
+      "id": "seen2724:330"
+    },
+    {
+      "line_id": 331,
+      "offset": 58524,
+      "byte_budget": 26,
+      "source": "緑茶のペットボトルだった。",
+      "speaker_offset": 58557,
+      "speaker": "",
+      "id": "seen2724:331"
+    },
+    {
+      "line_id": 332,
+      "offset": 58849,
+      "byte_budget": 16,
+      "source": "「どうぞ、リキ」",
+      "speaker_offset": 58872,
+      "speaker": "クド",
+      "id": "seen2724:332"
+    },
+    {
+      "line_id": 333,
+      "offset": 58918,
+      "byte_budget": 16,
+      "source": "「うわ、冷たっ」",
+      "speaker_offset": 58941,
+      "speaker": "理樹",
+      "id": "seen2724:333"
+    },
+    {
+      "line_id": 334,
+      "offset": 58987,
+      "byte_budget": 32,
+      "source": "「ここの井戸水はほんと冷えるね」",
+      "speaker_offset": 59026,
+      "speaker": "理樹",
+      "id": "seen2724:334"
+    },
+    {
+      "line_id": 335,
+      "offset": 59072,
+      "byte_budget": 50,
+      "source": "「スイカとか入れたらすごく美味しく食べられるかも」",
+      "speaker_offset": 59129,
+      "speaker": "理樹",
+      "id": "seen2724:335"
+    },
+    {
+      "line_id": 336,
+      "offset": 59425,
+      "byte_budget": 42,
+      "source": "「でしょうねぇ。でも問題がひとつあります」",
+      "speaker_offset": 59474,
+      "speaker": "クド",
+      "id": "seen2724:336"
+    },
+    {
+      "line_id": 337,
+      "offset": 59520,
+      "byte_budget": 10,
+      "source": "「うん？」",
+      "speaker_offset": 59537,
+      "speaker": "理樹",
+      "id": "seen2724:337"
+    },
+    {
+      "line_id": 338,
+      "offset": 59833,
+      "byte_budget": 58,
+      "source": "「この山の上まで重たいスイカを運ばなくてはならないのです」",
+      "speaker_offset": 59898,
+      "speaker": "クド",
+      "id": "seen2724:338"
+    },
+    {
+      "line_id": 339,
+      "offset": 59944,
+      "byte_budget": 22,
+      "source": "「…それは盲点だった」",
+      "speaker_offset": 59973,
+      "speaker": "理樹",
+      "id": "seen2724:339"
+    },
+    {
+      "line_id": 340,
+      "offset": 60019,
+      "byte_budget": 32,
+      "source": "「ロケットでなんとか運べない？」",
+      "speaker_offset": 60058,
+      "speaker": "理樹",
+      "id": "seen2724:340"
+    },
+    {
+      "line_id": 341,
+      "offset": 60354,
+      "byte_budget": 50,
+      "source": "「スイカを運べそうなぐらいの推力は難しいですねぇ」",
+      "speaker_offset": 60411,
+      "speaker": "クド",
+      "id": "seen2724:341"
+    },
+    {
+      "line_id": 342,
+      "offset": 60457,
+      "byte_budget": 46,
+      "source": "「うん、まぁ、わかってるけど言ってみただけ…」",
+      "speaker_offset": 60510,
+      "speaker": "理樹",
+      "id": "seen2724:342"
+    },
+    {
+      "line_id": 343,
+      "offset": 60806,
+      "byte_budget": 38,
+      "source": "「あはは。でも、スイカ食べたいですね」",
+      "speaker_offset": 60851,
+      "speaker": "クド",
+      "id": "seen2724:343"
+    },
+    {
+      "line_id": 344,
+      "offset": 61147,
+      "byte_budget": 66,
+      "source": "「小振りのものが手に入らないかどうか、八百屋さんに訊いてみますね」",
+      "speaker_offset": 61220,
+      "speaker": "クド",
+      "id": "seen2724:344"
+    },
+    {
+      "line_id": 345,
+      "offset": 61266,
+      "byte_budget": 16,
+      "source": "「お願いするよ」",
+      "speaker_offset": 61289,
+      "speaker": "理樹",
+      "id": "seen2724:345"
+    },
+    {
+      "line_id": 346,
+      "offset": 61585,
+      "byte_budget": 12,
+      "source": "「さて、と」",
+      "speaker_offset": 61604,
+      "speaker": "クド",
+      "id": "seen2724:346"
+    },
+    {
+      "line_id": 347,
+      "offset": 61650,
+      "byte_budget": 48,
+      "source": "テントの幕を下ろし、入口のジッパーを閉じるクド。",
+      "speaker_offset": 61705,
+      "speaker": "",
+      "id": "seen2724:347"
+    },
+    {
+      "line_id": 348,
+      "offset": 61747,
+      "byte_budget": 40,
+      "source": "ジッパーには南京錠を通す穴がついている。",
+      "speaker_offset": 61794,
+      "speaker": "",
+      "id": "seen2724:348"
+    },
+    {
+      "line_id": 349,
+      "offset": 61836,
+      "byte_budget": 38,
+      "source": "それに差し込んでかちり、と鍵を掛けた。",
+      "speaker_offset": 61881,
+      "speaker": "",
+      "id": "seen2724:349"
+    },
+    {
+      "line_id": 350,
+      "offset": 62173,
+      "byte_budget": 22,
+      "source": "「では降りましょうっ」",
+      "speaker_offset": 62202,
+      "speaker": "クド",
+      "id": "seen2724:350"
+    },
+    {
+      "line_id": 351,
+      "offset": 62864,
+      "byte_budget": 46,
+      "source": "…グラウンドに降りると、人影がそこにはあった。",
+      "speaker_offset": 62917,
+      "speaker": "",
+      "id": "seen2724:351"
+    },
+    {
+      "line_id": 352,
+      "offset": 63209,
+      "byte_budget": 24,
+      "source": "「氷室さんみたいですね」",
+      "speaker_offset": 63240,
+      "speaker": "クド",
+      "id": "seen2724:352"
+    },
+    {
+      "line_id": 353,
+      "offset": 63501,
+      "byte_budget": 50,
+      "source": "降りてくる途中、木々の梢の隙間から見えていた人影。",
+      "speaker_offset": 63558,
+      "speaker": "",
+      "id": "seen2724:353"
+    },
+    {
+      "line_id": 354,
+      "offset": 63600,
+      "byte_budget": 30,
+      "source": "白衣をグラウンドに翻している。",
+      "speaker_offset": 63637,
+      "speaker": "",
+      "id": "seen2724:354"
+    },
+    {
+      "line_id": 355,
+      "offset": 63679,
+      "byte_budget": 62,
+      "source": "ひゅ、と風を切る音がして、氷室さんの足下から何かが飛び出した。",
+      "speaker_offset": 63748,
+      "speaker": "",
+      "id": "seen2724:355"
+    },
+    {
+      "line_id": 356,
+      "offset": 64041,
+      "byte_budget": 12,
+      "source": "「わ…っ！」",
+      "speaker_offset": 64060,
+      "speaker": "クド",
+      "id": "seen2724:356"
+    },
+    {
+      "line_id": 357,
+      "offset": 64106,
+      "byte_budget": 34,
+      "source": "クドが手を揃えて口元へ持っていく。",
+      "speaker_offset": 64147,
+      "speaker": "",
+      "id": "seen2724:357"
+    },
+    {
+      "line_id": 358,
+      "offset": 64189,
+      "byte_budget": 10,
+      "source": "驚きの声。",
+      "speaker_offset": 64206,
+      "speaker": "",
+      "id": "seen2724:358"
+    },
+    {
+      "line_id": 359,
+      "offset": 64460,
+      "byte_budget": 8,
+      "source": "「……」",
+      "speaker_offset": 64475,
+      "speaker": "理樹",
+      "id": "seen2724:359"
+    },
+    {
+      "line_id": 360,
+      "offset": 64521,
+      "byte_budget": 40,
+      "source": "ぐんぐん『それ』は飛距離を伸ばしていく。",
+      "speaker_offset": 64568,
+      "speaker": "",
+      "id": "seen2724:360"
+    },
+    {
+      "line_id": 361,
+      "offset": 64610,
+      "byte_budget": 66,
+      "source": "ちょうど吹いてきた山からの追い風に乗ったのか、落ちそうで落ちない。",
+      "speaker_offset": 64683,
+      "speaker": "",
+      "id": "seen2724:361"
+    },
+    {
+      "line_id": 362,
+      "offset": 64725,
+      "byte_budget": 70,
+      "source": "しばらく見守っていると、やがてトーンと固いグラウンドに落ちる音がした。",
+      "speaker_offset": 64802,
+      "speaker": "",
+      "id": "seen2724:362"
+    },
+    {
+      "line_id": 363,
+      "offset": 64844,
+      "byte_budget": 26,
+      "source": "その足下を駆け回る黒い影。",
+      "speaker_offset": 64877,
+      "speaker": "",
+      "id": "seen2724:363"
+    },
+    {
+      "line_id": 364,
+      "offset": 64919,
+      "byte_budget": 22,
+      "source": "きっとヴェルカだろう。",
+      "speaker_offset": 64948,
+      "speaker": "",
+      "id": "seen2724:364"
+    },
+    {
+      "line_id": 365,
+      "offset": 64990,
+      "byte_budget": 8,
+      "source": "「……」",
+      "speaker_offset": 65005,
+      "speaker": "理樹",
+      "id": "seen2724:365"
+    },
+    {
+      "line_id": 366,
+      "offset": 65087,
+      "byte_budget": 10,
+      "source": "「リキ？」",
+      "speaker_offset": 65104,
+      "speaker": "クド",
+      "id": "seen2724:366"
+    },
+    {
+      "line_id": 367,
+      "offset": 65150,
+      "byte_budget": 28,
+      "source": "「あ、うん？　なに、クド？」",
+      "speaker_offset": 65185,
+      "speaker": "理樹",
+      "id": "seen2724:367"
+    },
+    {
+      "line_id": 368,
+      "offset": 65481,
+      "byte_budget": 8,
+      "source": "「……」",
+      "speaker_offset": 65496,
+      "speaker": "クド",
+      "id": "seen2724:368"
+    },
+    {
+      "line_id": 369,
+      "offset": 65542,
+      "byte_budget": 66,
+      "source": "クドの問いかけに振り向くと、クドはなんとも言い難い表情をしていた。",
+      "speaker_offset": 65615,
+      "speaker": "",
+      "id": "seen2724:369"
+    },
+    {
+      "line_id": 370,
+      "offset": 66343,
+      "byte_budget": 62,
+      "source": "何か言いたげだったけれど、結局首を振っていつもの笑顔に戻った。",
+      "speaker_offset": 66412,
+      "speaker": "",
+      "id": "seen2724:370"
+    },
+    {
+      "line_id": 371,
+      "offset": 66490,
+      "byte_budget": 26,
+      "source": "「リキ、どうかしました？」",
+      "speaker_offset": 66523,
+      "speaker": "クド",
+      "id": "seen2724:371"
+    },
+    {
+      "line_id": 372,
+      "offset": 66569,
+      "byte_budget": 22,
+      "source": "「うん…なんだろう…」",
+      "speaker_offset": 66598,
+      "speaker": "理樹",
+      "id": "seen2724:372"
+    },
+    {
+      "line_id": 373,
+      "offset": 66644,
+      "byte_budget": 32,
+      "source": "「何かさみしげだなーって思って」",
+      "speaker_offset": 66683,
+      "speaker": "理樹",
+      "id": "seen2724:373"
+    },
+    {
+      "line_id": 374,
+      "offset": 66979,
+      "byte_budget": 24,
+      "source": "「氷室さんが、ですか？」",
+      "speaker_offset": 67010,
+      "speaker": "クド",
+      "id": "seen2724:374"
+    },
+    {
+      "line_id": 375,
+      "offset": 67056,
+      "byte_budget": 8,
+      "source": "「うん」",
+      "speaker_offset": 67071,
+      "speaker": "理樹",
+      "id": "seen2724:375"
+    },
+    {
+      "line_id": 376,
+      "offset": 67329,
+      "byte_budget": 48,
+      "source": "ペットボトルを拾うと、再び足下にセットしている。",
+      "speaker_offset": 67384,
+      "speaker": "",
+      "id": "seen2724:376"
+    },
+    {
+      "line_id": 377,
+      "offset": 67426,
+      "byte_budget": 52,
+      "source": "しゃがんでごそごそしているかと思うと、動きを止めた。",
+      "speaker_offset": 67485,
+      "speaker": "",
+      "id": "seen2724:377"
+    },
+    {
+      "line_id": 378,
+      "offset": 67560,
+      "byte_budget": 8,
+      "source": "ヴァウ！",
+      "speaker_offset": 67575,
+      "speaker": "",
+      "id": "seen2724:378"
+    },
+    {
+      "line_id": 379,
+      "offset": 67617,
+      "byte_budget": 38,
+      "source": "風に乗ってヴェルカの鳴き声が聞こえた。",
+      "speaker_offset": 67662,
+      "speaker": "",
+      "id": "seen2724:379"
+    },
+    {
+      "line_id": 380,
+      "offset": 67972,
+      "byte_budget": 8,
+      "source": "「…？」",
+      "speaker_offset": 67987,
+      "speaker": "氷室",
+      "id": "seen2724:380"
+    },
+    {
+      "line_id": 381,
+      "offset": 68033,
+      "byte_budget": 54,
+      "source": "ヴェルカのおかげで氷室さんがこちらに気がついたようだ。",
+      "speaker_offset": 68094,
+      "speaker": "",
+      "id": "seen2724:381"
+    },
+    {
+      "line_id": 382,
+      "offset": 68387,
+      "byte_budget": 24,
+      "source": "「直枝くん、リャーチカ」",
+      "speaker_offset": 68418,
+      "speaker": "氷室",
+      "id": "seen2724:382"
+    },
+    {
+      "line_id": 383,
+      "offset": 68715,
+      "byte_budget": 66,
+      "source": "「このグラウンドから見る夕焼けはまるで｜永久《とこしえ》の楽園ね」",
+      "speaker_offset": 68788,
+      "speaker": "氷室",
+      "id": "seen2724:383"
+    },
+    {
+      "line_id": 384,
+      "offset": 68834,
+      "byte_budget": 14,
+      "source": "「とこしえ？」",
+      "speaker_offset": 68855,
+      "speaker": "理樹",
+      "id": "seen2724:384"
+    },
+    {
+      "line_id": 385,
+      "offset": 69151,
+      "byte_budget": 34,
+      "source": "「えたーなる夕焼けってことですね」",
+      "speaker_offset": 69192,
+      "speaker": "クド",
+      "id": "seen2724:385"
+    },
+    {
+      "line_id": 386,
+      "offset": 69238,
+      "byte_budget": 42,
+      "source": "途端に何か別のものに感じられるよ、クドっ！",
+      "speaker_offset": 69287,
+      "speaker": "",
+      "id": "seen2724:386"
+    },
+    {
+      "line_id": 387,
+      "offset": 69580,
+      "byte_budget": 30,
+      "source": "「それぐらいきれいってことよ」",
+      "speaker_offset": 69617,
+      "speaker": "氷室",
+      "id": "seen2724:387"
+    },
+    {
+      "line_id": 388,
+      "offset": 69663,
+      "byte_budget": 44,
+      "source": "「最初からきれい、だけでいいじゃないですか」",
+      "speaker_offset": 69714,
+      "speaker": "理樹",
+      "id": "seen2724:388"
+    },
+    {
+      "line_id": 389,
+      "offset": 70011,
+      "byte_budget": 36,
+      "source": "「科学者は時々ポエマーになるものよ」",
+      "speaker_offset": 70054,
+      "speaker": "氷室",
+      "id": "seen2724:389"
+    },
+    {
+      "line_id": 390,
+      "offset": 70351,
+      "byte_budget": 46,
+      "source": "「力拔山兮氣蓋世（力山を抜き、気世を蓋う）…」",
+      "speaker_offset": 70404,
+      "speaker": "氷室",
+      "id": "seen2724:390"
+    },
+    {
+      "line_id": 391,
+      "offset": 70450,
+      "byte_budget": 76,
+      "source": "「すごく誇らしげに詠ってますけど、｜垓下《がいか》の歌は悲しい歌ですからっ」",
+      "speaker_offset": 70533,
+      "speaker": "理樹",
+      "id": "seen2724:391"
+    },
+    {
+      "line_id": 392,
+      "offset": 70579,
+      "byte_budget": 56,
+      "source": "ちなみに項羽というひとが四面楚歌状態のときに歌った詩だ。",
+      "speaker_offset": 70642,
+      "speaker": "",
+      "id": "seen2724:392"
+    },
+    {
+      "line_id": 393,
+      "offset": 70935,
+      "byte_budget": 20,
+      "source": "「あれ、そうなの？」",
+      "speaker_offset": 70962,
+      "speaker": "氷室",
+      "id": "seen2724:393"
+    },
+    {
+      "line_id": 394,
+      "offset": 71259,
+      "byte_budget": 54,
+      "source": "「自分の力は偉大だ、って世界に誇ってる歌だと思ってた」",
+      "speaker_offset": 71320,
+      "speaker": "氷室",
+      "id": "seen2724:394"
+    },
+    {
+      "line_id": 395,
+      "offset": 71366,
+      "byte_budget": 38,
+      "source": "知識の肝心なところが抜けてるひとだ…。",
+      "speaker_offset": 71411,
+      "speaker": "",
+      "id": "seen2724:395"
+    },
+    {
+      "line_id": 396,
+      "offset": 71703,
+      "byte_budget": 58,
+      "source": "「あはは。でも科学者は詩人だ、という意見には私も賛成です」",
+      "speaker_offset": 71768,
+      "speaker": "クド",
+      "id": "seen2724:396"
+    },
+    {
+      "line_id": 397,
+      "offset": 72065,
+      "byte_budget": 24,
+      "source": "「でしょう、でしょうっ」",
+      "speaker_offset": 72096,
+      "speaker": "氷室",
+      "id": "seen2724:397"
+    },
+    {
+      "line_id": 398,
+      "offset": 72393,
+      "byte_budget": 14,
+      "source": "「うんうんっ」",
+      "speaker_offset": 72414,
+      "speaker": "氷室",
+      "id": "seen2724:398"
+    },
+    {
+      "line_id": 399,
+      "offset": 72710,
+      "byte_budget": 52,
+      "source": "「おかあさんも詩集はたくさん持っていましたよ、リキ」",
+      "speaker_offset": 72769,
+      "speaker": "クド",
+      "id": "seen2724:399"
+    },
+    {
+      "line_id": 400,
+      "offset": 72815,
+      "byte_budget": 24,
+      "source": "「そういうものなのかな」",
+      "speaker_offset": 72846,
+      "speaker": "理樹",
+      "id": "seen2724:400"
+    },
+    {
+      "line_id": 401,
+      "offset": 73142,
+      "byte_budget": 48,
+      "source": "「バーンズやキーツの詩集集めとかもしてましたし」",
+      "speaker_offset": 73197,
+      "speaker": "クド",
+      "id": "seen2724:401"
+    },
+    {
+      "line_id": 402,
+      "offset": 73243,
+      "byte_budget": 14,
+      "source": "「詩集集め？」",
+      "speaker_offset": 73264,
+      "speaker": "理樹",
+      "id": "seen2724:402"
+    },
+    {
+      "line_id": 403,
+      "offset": 73561,
+      "byte_budget": 112,
+      "source": "「あのひとは｜３カ国語話者《トライリンガル》のせいか、どんな本でも最低三つの翻訳言語版を手に入れようとしてたの」",
+      "speaker_offset": 73680,
+      "speaker": "氷室",
+      "id": "seen2724:403"
+    },
+    {
+      "line_id": 404,
+      "offset": 73726,
+      "byte_budget": 26,
+      "source": "「へー…変わった趣味だね」",
+      "speaker_offset": 73759,
+      "speaker": "理樹",
+      "id": "seen2724:404"
+    },
+    {
+      "line_id": 405,
+      "offset": 74017,
+      "byte_budget": 32,
+      "source": "そう返事をしながらふと気がつく。",
+      "speaker_offset": 74056,
+      "speaker": "",
+      "id": "seen2724:405"
+    },
+    {
+      "line_id": 406,
+      "offset": 74098,
+      "byte_budget": 52,
+      "source": "氷室さんもクドのおかあさんのことを知っているらしい。",
+      "speaker_offset": 74157,
+      "speaker": "",
+      "id": "seen2724:406"
+    },
+    {
+      "line_id": 407,
+      "offset": 74199,
+      "byte_budget": 72,
+      "source": "（でも考えたら故国で知り合いだったんだから、知っててもおかしくないか…）",
+      "speaker_offset": 74278,
+      "speaker": "理樹",
+      "id": "seen2724:407"
+    },
+    {
+      "line_id": 408,
+      "offset": 74538,
+      "byte_budget": 68,
+      "source": "「…そういえばクドのおじいさんも日本語の辞書を集めているんだったね」",
+      "speaker_offset": 74613,
+      "speaker": "理樹",
+      "id": "seen2724:408"
+    },
+    {
+      "line_id": 409,
+      "offset": 74909,
+      "byte_budget": 38,
+      "source": "「あ、お話ししたことありましたっけ？」",
+      "speaker_offset": 74954,
+      "speaker": "クド",
+      "id": "seen2724:409"
+    },
+    {
+      "line_id": 410,
+      "offset": 75000,
+      "byte_budget": 28,
+      "source": "「うん、聞いた覚えがあるよ」",
+      "speaker_offset": 75035,
+      "speaker": "理樹",
+      "id": "seen2724:410"
+    },
+    {
+      "line_id": 411,
+      "offset": 75331,
+      "byte_budget": 62,
+      "source": "「そのあたりの語学的なものの興味は遺伝なのかもしれませんねぇ」",
+      "speaker_offset": 75400,
+      "speaker": "クド",
+      "id": "seen2724:411"
+    },
+    {
+      "line_id": 412,
+      "offset": 75696,
+      "byte_budget": 32,
+      "source": "「私にその才能はないのですけど」",
+      "speaker_offset": 75735,
+      "speaker": "クド",
+      "id": "seen2724:412"
+    },
+    {
+      "line_id": 413,
+      "offset": 75781,
+      "byte_budget": 32,
+      "source": "ちょっとしょんぼりしているクド。",
+      "speaker_offset": 75820,
+      "speaker": "",
+      "id": "seen2724:413"
+    },
+    {
+      "line_id": 414,
+      "offset": 75862,
+      "byte_budget": 50,
+      "source": "「オーストロネシアの神話知識はその流れじゃない？」",
+      "speaker_offset": 75919,
+      "speaker": "理樹",
+      "id": "seen2724:414"
+    },
+    {
+      "line_id": 415,
+      "offset": 76215,
+      "byte_budget": 44,
+      "source": "「あぁ、言われてみればそうかもしれませんね」",
+      "speaker_offset": 76266,
+      "speaker": "クド",
+      "id": "seen2724:415"
+    },
+    {
+      "line_id": 416,
+      "offset": 76562,
+      "byte_budget": 44,
+      "source": "「色々な国の神話について読むのは好きですー」",
+      "speaker_offset": 76613,
+      "speaker": "クド",
+      "id": "seen2724:416"
+    },
+    {
+      "line_id": 417,
+      "offset": 76909,
+      "byte_budget": 72,
+      "source": "「小さい頃はアンドロメダやオトタチバナによく感情移入して泣いてましたよ」",
+      "speaker_offset": 76988,
+      "speaker": "クド",
+      "id": "seen2724:417"
+    },
+    {
+      "line_id": 418,
+      "offset": 77034,
+      "byte_budget": 16,
+      "source": "クドらしいなぁ。",
+      "speaker_offset": 77057,
+      "speaker": "",
+      "id": "seen2724:418"
+    },
+    {
+      "line_id": 419,
+      "offset": 77350,
+      "byte_budget": 50,
+      "source": "「ところでリャーチカ、ロケット作成のほうはどう？」",
+      "speaker_offset": 77407,
+      "speaker": "氷室",
+      "id": "seen2724:419"
+    },
+    {
+      "line_id": 420,
+      "offset": 77703,
+      "byte_budget": 48,
+      "source": "「明日から組み立てテストをしようかと思ってます」",
+      "speaker_offset": 77758,
+      "speaker": "クド",
+      "id": "seen2724:420"
+    },
+    {
+      "line_id": 421,
+      "offset": 78055,
+      "byte_budget": 12,
+      "source": "「そかそか」",
+      "speaker_offset": 78074,
+      "speaker": "氷室",
+      "id": "seen2724:421"
+    },
+    {
+      "line_id": 422,
+      "offset": 78120,
+      "byte_budget": 42,
+      "source": "氷室さんはクドの頭に、ぽん、と手を乗せた。",
+      "speaker_offset": 78169,
+      "speaker": "",
+      "id": "seen2724:422"
+    },
+    {
+      "line_id": 423,
+      "offset": 78462,
+      "byte_budget": 16,
+      "source": "「がんばってね」",
+      "speaker_offset": 78485,
+      "speaker": "氷室",
+      "id": "seen2724:423"
+    },
+    {
+      "line_id": 424,
+      "offset": 78782,
+      "byte_budget": 14,
+      "source": "「はいですっ」",
+      "speaker_offset": 78803,
+      "speaker": "クド",
+      "id": "seen2724:424"
+    },
+    {
+      "line_id": 425,
+      "offset": 78849,
+      "byte_budget": 44,
+      "source": "微笑ましい姉妹みたいな光景がそこにはあった。",
+      "speaker_offset": 78900,
+      "speaker": "",
+      "id": "seen2724:425"
+    },
+    {
+      "line_id": 426,
+      "offset": 79192,
+      "byte_budget": 30,
+      "source": "「…氷室さん！　ここでしたか」",
+      "speaker_offset": 79229,
+      "speaker": "佳奈多",
+      "id": "seen2724:426"
+    },
+    {
+      "line_id": 427,
+      "offset": 79528,
+      "byte_budget": 24,
+      "source": "「あ、うん。何か用事？」",
+      "speaker_offset": 79559,
+      "speaker": "氷室",
+      "id": "seen2724:427"
+    },
+    {
+      "line_id": 428,
+      "offset": 79855,
+      "byte_budget": 70,
+      "source": "「用事も何も、あーちゃん先輩をお茶に誘ったのはあなたじゃないですかっ」",
+      "speaker_offset": 79932,
+      "speaker": "佳奈多",
+      "id": "seen2724:428"
+    },
+    {
+      "line_id": 429,
+      "offset": 80231,
+      "byte_budget": 48,
+      "source": "「あー、打ち上げテストに夢中ですっかり忘れてた」",
+      "speaker_offset": 80286,
+      "speaker": "氷室",
+      "id": "seen2724:429"
+    },
+    {
+      "line_id": 430,
+      "offset": 80582,
+      "byte_budget": 36,
+      "source": "「誘ったほうが忘れてどうしますかっ」",
+      "speaker_offset": 80625,
+      "speaker": "佳奈多",
+      "id": "seen2724:430"
+    },
+    {
+      "line_id": 431,
+      "offset": 80924,
+      "byte_budget": 34,
+      "source": "「あーはいはい。怒らない怒らない」",
+      "speaker_offset": 80965,
+      "speaker": "氷室",
+      "id": "seen2724:431"
+    },
+    {
+      "line_id": 432,
+      "offset": 81262,
+      "byte_budget": 64,
+      "source": "「ごめんね、リャーチカ、直枝くん。怒られちゃったから行かなきゃ」",
+      "speaker_offset": 81333,
+      "speaker": "氷室",
+      "id": "seen2724:432"
+    },
+    {
+      "line_id": 433,
+      "offset": 81379,
+      "byte_budget": 14,
+      "source": "「は、ははは」",
+      "speaker_offset": 81400,
+      "speaker": "理樹",
+      "id": "seen2724:433"
+    },
+    {
+      "line_id": 434,
+      "offset": 81696,
+      "byte_budget": 54,
+      "source": "「だめですよ、氷室さん。約束は守らなくちゃいけません」",
+      "speaker_offset": 81757,
+      "speaker": "クド",
+      "id": "seen2724:434"
+    },
+    {
+      "line_id": 435,
+      "offset": 82054,
+      "byte_budget": 38,
+      "source": "「そうだね、きちんと約束守らないとね」",
+      "speaker_offset": 82099,
+      "speaker": "氷室",
+      "id": "seen2724:435"
+    },
+    {
+      "line_id": 436,
+      "offset": 82395,
+      "byte_budget": 26,
+      "source": "「何をひとごとみたいにっ」",
+      "speaker_offset": 82428,
+      "speaker": "佳奈多",
+      "id": "seen2724:436"
+    },
+    {
+      "line_id": 437,
+      "offset": 82476,
+      "byte_budget": 30,
+      "source": "二木さんは青筋を浮かべている。",
+      "speaker_offset": 82513,
+      "speaker": "",
+      "id": "seen2724:437"
+    },
+    {
+      "line_id": 438,
+      "offset": 82805,
+      "byte_budget": 24,
+      "source": "「ほら、いきますからっ」",
+      "speaker_offset": 82836,
+      "speaker": "佳奈多",
+      "id": "seen2724:438"
+    },
+    {
+      "line_id": 439,
+      "offset": 83135,
+      "byte_budget": 28,
+      "source": "「じゃふたりともバイバーイ」",
+      "speaker_offset": 83170,
+      "speaker": "氷室",
+      "id": "seen2724:439"
+    },
+    {
+      "line_id": 440,
+      "offset": 83428,
+      "byte_budget": 60,
+      "source": "二木さんに白衣の裾を引っ張られながら氷室さんは去っていった。",
+      "speaker_offset": 83495,
+      "speaker": "",
+      "id": "seen2724:440"
+    },
+    {
+      "line_id": 441,
+      "offset": 83537,
+      "byte_budget": 18,
+      "source": "「やれやれ、だね」",
+      "speaker_offset": 83562,
+      "speaker": "理樹",
+      "id": "seen2724:441"
+    },
+    {
+      "line_id": 442,
+      "offset": 83858,
+      "byte_budget": 70,
+      "source": "「氷室さんは興味あることになると他のことが吹っ飛んでしまいますからね」",
+      "speaker_offset": 83935,
+      "speaker": "クド",
+      "id": "seen2724:442"
+    },
+    {
+      "line_id": 443,
+      "offset": 83981,
+      "byte_budget": 36,
+      "source": "（…クドもその気があるんだけどね…）",
+      "speaker_offset": 84024,
+      "speaker": "理樹",
+      "id": "seen2724:443"
+    },
+    {
+      "line_id": 444,
+      "offset": 84320,
+      "byte_budget": 8,
+      "source": "「…？」",
+      "speaker_offset": 84335,
+      "speaker": "クド",
+      "id": "seen2724:444"
+    },
+    {
+      "line_id": 445,
+      "offset": 84381,
+      "byte_budget": 28,
+      "source": "「あ、いや。なんでもないよ」",
+      "speaker_offset": 84416,
+      "speaker": "理樹",
+      "id": "seen2724:445"
+    },
+    {
+      "line_id": 446,
+      "offset": 84462,
+      "byte_budget": 28,
+      "source": "「今日のご飯はなに、クド？」",
+      "speaker_offset": 84497,
+      "speaker": "理樹",
+      "id": "seen2724:446"
+    },
+    {
+      "line_id": 447,
+      "offset": 84793,
+      "byte_budget": 48,
+      "source": "「あっと。そうでしたね、夕ご飯を作らなければっ」",
+      "speaker_offset": 84848,
+      "speaker": "クド",
+      "id": "seen2724:447"
+    },
+    {
+      "line_id": 448,
+      "offset": 85144,
+      "byte_budget": 42,
+      "source": "「昨日はお魚だったので、今日はお肉ですね」",
+      "speaker_offset": 85193,
+      "speaker": "クド",
+      "id": "seen2724:448"
+    },
+    {
+      "line_id": 449,
+      "offset": 85239,
+      "byte_budget": 48,
+      "source": "そんな話をしながら、足は自然に部室へと向かった。",
+      "speaker_offset": 85294,
+      "speaker": "",
+      "id": "seen2724:449"
+    },
+    {
+      "line_id": 450,
+      "offset": 85999,
+      "byte_budget": 10,
+      "source": "「うぷっ」",
+      "speaker_offset": 86016,
+      "speaker": "理樹",
+      "id": "seen2724:450"
+    },
+    {
+      "line_id": 451,
+      "offset": 86062,
+      "byte_budget": 28,
+      "source": "「ちょっと食べ過ぎたかも…」",
+      "speaker_offset": 86097,
+      "speaker": "理樹",
+      "id": "seen2724:451"
+    },
+    {
+      "line_id": 452,
+      "offset": 86143,
+      "byte_budget": 36,
+      "source": "夕ご飯のおかずは『ペリメニ』だった。",
+      "speaker_offset": 86186,
+      "speaker": "",
+      "id": "seen2724:452"
+    },
+    {
+      "line_id": 453,
+      "offset": 86228,
+      "byte_budget": 60,
+      "source": "ペリメニはロシア風水餃子、といえばイメージが伝わるだろうか。",
+      "speaker_offset": 86295,
+      "speaker": "",
+      "id": "seen2724:453"
+    },
+    {
+      "line_id": 454,
+      "offset": 86337,
+      "byte_budget": 52,
+      "source": "こっちで食べる餃子とは違って皮がかなり厚めに感じた。",
+      "speaker_offset": 86396,
+      "speaker": "",
+      "id": "seen2724:454"
+    },
+    {
+      "line_id": 455,
+      "offset": 86438,
+      "byte_budget": 28,
+      "source": "中は白菜やキャベツとひき肉。",
+      "speaker_offset": 86473,
+      "speaker": "",
+      "id": "seen2724:455"
+    },
+    {
+      "line_id": 456,
+      "offset": 86515,
+      "byte_budget": 78,
+      "source": "それをサワークリームやバターをつけて食べるのだが、かなりのボリュームがあった。",
+      "speaker_offset": 86600,
+      "speaker": "",
+      "id": "seen2724:456"
+    },
+    {
+      "line_id": 457,
+      "offset": 87293,
+      "byte_budget": 22,
+      "source": "『餃子より丸いんだね』",
+      "speaker_offset": 87322,
+      "speaker": "理樹",
+      "id": "seen2724:457"
+    },
+    {
+      "line_id": 458,
+      "offset": 87643,
+      "byte_budget": 86,
+      "source": "『保存食でもありますからね。シベリアでは氷土の中にいれて冷凍保存とかすると言いますよ』",
+      "speaker_offset": 87736,
+      "speaker": "クド",
+      "id": "seen2724:458"
+    },
+    {
+      "line_id": 459,
+      "offset": 88057,
+      "byte_budget": 60,
+      "source": "『エビやきのこを入れたりもしますね。各家庭ごとで違うのです』",
+      "speaker_offset": 88124,
+      "speaker": "クド",
+      "id": "seen2724:459"
+    },
+    {
+      "line_id": 460,
+      "offset": 88170,
+      "byte_budget": 60,
+      "source": "『じゃクドの家でいう「おかあさんの味」みたいなのかな、これ』",
+      "speaker_offset": 88237,
+      "speaker": "理樹",
+      "id": "seen2724:460"
+    },
+    {
+      "line_id": 461,
+      "offset": 88283,
+      "byte_budget": 82,
+      "source": "クドが作ったペリメニはひき肉の中に梅肉やオクラが入っているあたりが和食っぽかった。",
+      "speaker_offset": 88372,
+      "speaker": "",
+      "id": "seen2724:461"
+    },
+    {
+      "line_id": 462,
+      "offset": 88689,
+      "byte_budget": 68,
+      "source": "『そう言えるかもしれませんね。おりじなるれしぴはおかあさんですから』",
+      "speaker_offset": 88764,
+      "speaker": "クド",
+      "id": "seen2724:462"
+    },
+    {
+      "line_id": 463,
+      "offset": 89422,
+      "byte_budget": 16,
+      "source": "…というわけで。",
+      "speaker_offset": 89445,
+      "speaker": "",
+      "id": "seen2724:463"
+    },
+    {
+      "line_id": 464,
+      "offset": 89487,
+      "byte_budget": 52,
+      "source": "家庭の味、という単語からの連想もおいしさに相乗効果。",
+      "speaker_offset": 89546,
+      "speaker": "",
+      "id": "seen2724:464"
+    },
+    {
+      "line_id": 465,
+      "offset": 89588,
+      "byte_budget": 26,
+      "source": "つい食べ過ぎてしまった…。",
+      "speaker_offset": 89621,
+      "speaker": "",
+      "id": "seen2724:465"
+    },
+    {
+      "line_id": 466,
+      "offset": 89663,
+      "byte_budget": 14,
+      "source": "「…満足満足」",
+      "speaker_offset": 89684,
+      "speaker": "理樹",
+      "id": "seen2724:466"
+    },
+    {
+      "line_id": 467,
+      "offset": 89730,
+      "byte_budget": 32,
+      "source": "こんなに幸せでいいのかなぁ、僕。",
+      "speaker_offset": 89769,
+      "speaker": "",
+      "id": "seen2724:467"
+    },
+    {
+      "line_id": 468,
+      "offset": 89811,
+      "byte_budget": 66,
+      "source": "ちなみにクドは、というと二木さんと部長に呼ばれて新館へ行っている。",
+      "speaker_offset": 89884,
+      "speaker": "",
+      "id": "seen2724:468"
+    },
+    {
+      "line_id": 469,
+      "offset": 89926,
+      "byte_budget": 80,
+      "source": "氷室さんがロシアンティーを飲みたいと言ったらしく、クドに白羽の矢が立ったらしい。",
+      "speaker_offset": 90013,
+      "speaker": "",
+      "id": "seen2724:469"
+    },
+    {
+      "line_id": 470,
+      "offset": 90638,
+      "byte_budget": 78,
+      "source": "ベッドの上に寝転がって図書館で借りてきた本を読んでいると、ドアが開く音がした。",
+      "speaker_offset": 90723,
+      "speaker": "",
+      "id": "seen2724:470"
+    },
+    {
+      "line_id": 471,
+      "offset": 91016,
+      "byte_budget": 16,
+      "source": "「ただいまです」",
+      "speaker_offset": 91039,
+      "speaker": "クド",
+      "id": "seen2724:471"
+    },
+    {
+      "line_id": 472,
+      "offset": 91085,
+      "byte_budget": 18,
+      "source": "「おかえり、クド」",
+      "speaker_offset": 91110,
+      "speaker": "理樹",
+      "id": "seen2724:472"
+    },
+    {
+      "line_id": 473,
+      "offset": 91156,
+      "byte_budget": 16,
+      "source": "「どうだった？」",
+      "speaker_offset": 91179,
+      "speaker": "理樹",
+      "id": "seen2724:473"
+    },
+    {
+      "line_id": 474,
+      "offset": 91476,
+      "byte_budget": 54,
+      "source": "「久しぶりにティーサーバーを使ってお茶を淹れましたよ」",
+      "speaker_offset": 91537,
+      "speaker": "クド",
+      "id": "seen2724:474"
+    },
+    {
+      "line_id": 475,
+      "offset": 91834,
+      "byte_budget": 18,
+      "source": "「緊張しました…」",
+      "speaker_offset": 91859,
+      "speaker": "クド",
+      "id": "seen2724:475"
+    },
+    {
+      "line_id": 476,
+      "offset": 91905,
+      "byte_budget": 58,
+      "source": "「久しぶり？　じゃあ、部室の冷蔵庫にあるアイスティーは？」",
+      "speaker_offset": 91970,
+      "speaker": "理樹",
+      "id": "seen2724:476"
+    },
+    {
+      "line_id": 477,
+      "offset": 92267,
+      "byte_budget": 46,
+      "source": "「手早く作るために実はティーバッグなんですよ」",
+      "speaker_offset": 92320,
+      "speaker": "クド",
+      "id": "seen2724:477"
+    },
+    {
+      "line_id": 478,
+      "offset": 92366,
+      "byte_budget": 18,
+      "source": "「そうだったんだ」",
+      "speaker_offset": 92391,
+      "speaker": "理樹",
+      "id": "seen2724:478"
+    },
+    {
+      "line_id": 479,
+      "offset": 92688,
+      "byte_budget": 78,
+      "source": "「｜茶葉《りーふ》から淹れるのはよほど気合いを入れるときぐらいですね、夏場は」",
+      "speaker_offset": 92773,
+      "speaker": "クド",
+      "id": "seen2724:479"
+    },
+    {
+      "line_id": 480,
+      "offset": 93070,
+      "byte_budget": 76,
+      "source": "「冬は冷たいのを用意する必要はないのでほとんどティーサーバーを使いますけど」",
+      "speaker_offset": 93153,
+      "speaker": "クド",
+      "id": "seen2724:480"
+    },
+    {
+      "line_id": 481,
+      "offset": 93199,
+      "byte_budget": 36,
+      "source": "「冬になったらごちそうしてくれる？」",
+      "speaker_offset": 93242,
+      "speaker": "理樹",
+      "id": "seen2724:481"
+    },
+    {
+      "line_id": 482,
+      "offset": 93539,
+      "byte_budget": 80,
+      "source": "「それはもちろん。コケモモをおばあ様に送ってもらったらジャムを作る予定ですので」",
+      "speaker_offset": 93626,
+      "speaker": "クド",
+      "id": "seen2724:482"
+    },
+    {
+      "line_id": 483,
+      "offset": 93925,
+      "byte_budget": 38,
+      "source": "「美味しいロシアンティーをお楽しみに」",
+      "speaker_offset": 93970,
+      "speaker": "クド",
+      "id": "seen2724:483"
+    },
+    {
+      "line_id": 484,
+      "offset": 94016,
+      "byte_budget": 8,
+      "source": "「うん」",
+      "speaker_offset": 94031,
+      "speaker": "理樹",
+      "id": "seen2724:484"
+    },
+    {
+      "line_id": 485,
+      "offset": 94289,
+      "byte_budget": 48,
+      "source": "クドは身に付けていたマントを脱いで、丁寧に畳む。",
+      "speaker_offset": 94344,
+      "speaker": "",
+      "id": "seen2724:485"
+    },
+    {
+      "line_id": 486,
+      "offset": 94386,
+      "byte_budget": 40,
+      "source": "そして、こっちを振り向いたかと思うと…。",
+      "speaker_offset": 94433,
+      "speaker": "",
+      "id": "seen2724:486"
+    },
+    {
+      "line_id": 487,
+      "offset": 94726,
+      "byte_budget": 34,
+      "source": "「リキ、何を読んでるんですかー？」",
+      "speaker_offset": 94767,
+      "speaker": "クド",
+      "id": "seen2724:487"
+    },
+    {
+      "line_id": 488,
+      "offset": 95025,
+      "byte_budget": 34,
+      "source": "ぴょん、とベッドに飛び乗ってきた。",
+      "speaker_offset": 95066,
+      "speaker": "",
+      "id": "seen2724:488"
+    },
+    {
+      "line_id": 489,
+      "offset": 95108,
+      "byte_budget": 10,
+      "source": "「わっと」",
+      "speaker_offset": 95125,
+      "speaker": "理樹",
+      "id": "seen2724:489"
+    },
+    {
+      "line_id": 490,
+      "offset": 95171,
+      "byte_budget": 64,
+      "source": "のしっと上から乗りかかられる（とはいえクドなので全然重くない）。",
+      "speaker_offset": 95242,
+      "speaker": "",
+      "id": "seen2724:490"
+    },
+    {
+      "line_id": 491,
+      "offset": 95284,
+      "byte_budget": 34,
+      "source": "「この間図書館で借りてきた本だよ」",
+      "speaker_offset": 95325,
+      "speaker": "理樹",
+      "id": "seen2724:491"
+    },
+    {
+      "line_id": 492,
+      "offset": 95622,
+      "byte_budget": 34,
+      "source": "「あ、『フライトデザイン』ですか」",
+      "speaker_offset": 95663,
+      "speaker": "クド",
+      "id": "seen2724:492"
+    },
+    {
+      "line_id": 493,
+      "offset": 95709,
+      "byte_budget": 12,
+      "source": "「そうそう」",
+      "speaker_offset": 95728,
+      "speaker": "理樹",
+      "id": "seen2724:493"
+    },
+    {
+      "line_id": 494,
+      "offset": 95774,
+      "byte_budget": 56,
+      "source": "「氷室さんのペットボトルロケット、すごく飛んでたからさ」",
+      "speaker_offset": 95837,
+      "speaker": "理樹",
+      "id": "seen2724:494"
+    },
+    {
+      "line_id": 495,
+      "offset": 95883,
+      "byte_budget": 32,
+      "source": "「僕らも負けてられないなーって」",
+      "speaker_offset": 95922,
+      "speaker": "理樹",
+      "id": "seen2724:495"
+    },
+    {
+      "line_id": 496,
+      "offset": 96219,
+      "byte_budget": 10,
+      "source": "「…わふ」",
+      "speaker_offset": 96236,
+      "speaker": "クド",
+      "id": "seen2724:496"
+    },
+    {
+      "line_id": 497,
+      "offset": 96282,
+      "byte_budget": 28,
+      "source": "「ん？　どうかした、クド？」",
+      "speaker_offset": 96317,
+      "speaker": "理樹",
+      "id": "seen2724:497"
+    },
+    {
+      "line_id": 498,
+      "offset": 96614,
+      "byte_budget": 14,
+      "source": "「あ、いえ…」",
+      "speaker_offset": 96635,
+      "speaker": "クド",
+      "id": "seen2724:498"
+    },
+    {
+      "line_id": 499,
+      "offset": 96681,
+      "byte_budget": 26,
+      "source": "クドは僕の肩に額を当てた。",
+      "speaker_offset": 96714,
+      "speaker": "",
+      "id": "seen2724:499"
+    },
+    {
+      "line_id": 500,
+      "offset": 96756,
+      "byte_budget": 38,
+      "source": "ふわりと亜麻色の波が僕の鼻をかすめる。",
+      "speaker_offset": 96801,
+      "speaker": "",
+      "id": "seen2724:500"
+    },
+    {
+      "line_id": 501,
+      "offset": 96879,
+      "byte_budget": 34,
+      "source": "「ちょっと感激してしまいました…」",
+      "speaker_offset": 96920,
+      "speaker": "クド",
+      "id": "seen2724:501"
+    },
+    {
+      "line_id": 502,
+      "offset": 96966,
+      "byte_budget": 20,
+      "source": "「そんな大げさだよ」",
+      "speaker_offset": 96993,
+      "speaker": "理樹",
+      "id": "seen2724:502"
+    },
+    {
+      "line_id": 503,
+      "offset": 97290,
+      "byte_budget": 38,
+      "source": "「いえ、リキに応援してもらえるなら…」",
+      "speaker_offset": 97335,
+      "speaker": "クド",
+      "id": "seen2724:503"
+    },
+    {
+      "line_id": 504,
+      "offset": 97632,
+      "byte_budget": 50,
+      "source": "「…私はどんなことでも信じられそうな気がします…」",
+      "speaker_offset": 97689,
+      "speaker": "クド",
+      "id": "seen2724:504"
+    },
+    {
+      "line_id": 505,
+      "offset": 97735,
+      "byte_budget": 66,
+      "source": "額を肩に当てたまま、クドはぎゅ、と両腕を僕に回して抱きしめてきた。",
+      "speaker_offset": 97808,
+      "speaker": "",
+      "id": "seen2724:505"
+    },
+    {
+      "line_id": 506,
+      "offset": 97850,
+      "byte_budget": 34,
+      "source": "ふよん、とした感触が背中に伝わる。",
+      "speaker_offset": 97891,
+      "speaker": "",
+      "id": "seen2724:506"
+    },
+    {
+      "line_id": 507,
+      "offset": 97933,
+      "byte_budget": 14,
+      "source": "「う、うん…」",
+      "speaker_offset": 97954,
+      "speaker": "理樹",
+      "id": "seen2724:507"
+    },
+    {
+      "line_id": 508,
+      "offset": 98000,
+      "byte_budget": 30,
+      "source": "どぎまぎしながら返事をする僕。",
+      "speaker_offset": 98037,
+      "speaker": "",
+      "id": "seen2724:508"
+    },
+    {
+      "line_id": 509,
+      "offset": 98079,
+      "byte_budget": 32,
+      "source": "「が、がんばって賞金ゲットだ！」",
+      "speaker_offset": 98118,
+      "speaker": "理樹",
+      "id": "seen2724:509"
+    },
+    {
+      "line_id": 510,
+      "offset": 98164,
+      "byte_budget": 50,
+      "source": "つい照れ隠しに口にしたのはどうでもいいことだった。",
+      "speaker_offset": 98221,
+      "speaker": "",
+      "id": "seen2724:510"
+    },
+    {
+      "line_id": 511,
+      "offset": 98514,
+      "byte_budget": 10,
+      "source": "「リキ…」",
+      "speaker_offset": 98531,
+      "speaker": "クド",
+      "id": "seen2724:511"
+    },
+    {
+      "line_id": 512,
+      "offset": 98829,
+      "byte_budget": 44,
+      "source": "「あはは、そうですね！　がんばりましょう！」",
+      "speaker_offset": 98880,
+      "speaker": "クド",
+      "id": "seen2724:512"
+    },
+    {
+      "line_id": 513,
+      "offset": 98926,
+      "byte_budget": 68,
+      "source": "僕のほうこそ、クドと一緒ならどんなことでも楽しめる、と思うんだけど。",
+      "speaker_offset": 99001,
+      "speaker": "",
+      "id": "seen2724:513"
+    },
+    {
+      "line_id": 514,
+      "offset": 99043,
+      "byte_budget": 50,
+      "source": "でも恥ずかしいのでそのせりふは口にはできなかった。",
+      "speaker_offset": 99100,
+      "speaker": "",
+      "id": "seen2724:514"
+    },
+    {
+      "line_id": 515,
+      "offset": 99142,
+      "byte_budget": 16,
+      "source": "「ねぇ、クド？」",
+      "speaker_offset": 99165,
+      "speaker": "理樹",
+      "id": "seen2724:515"
+    },
+    {
+      "line_id": 516,
+      "offset": 99462,
+      "byte_budget": 12,
+      "source": "「はいー？」",
+      "speaker_offset": 99481,
+      "speaker": "クド",
+      "id": "seen2724:516"
+    },
+    {
+      "line_id": 517,
+      "offset": 99527,
+      "byte_budget": 44,
+      "source": "背中越しに抱きつかれているので振り向けない。",
+      "speaker_offset": 99578,
+      "speaker": "",
+      "id": "seen2724:517"
+    },
+    {
+      "line_id": 518,
+      "offset": 99620,
+      "byte_budget": 54,
+      "source": "けれどそのまま腕をひねってぽんぽん、と頭を軽く叩いた。",
+      "speaker_offset": 99681,
+      "speaker": "",
+      "id": "seen2724:518"
+    },
+    {
+      "line_id": 519,
+      "offset": 99974,
+      "byte_budget": 32,
+      "source": "「あ、重たいですか、すみません」",
+      "speaker_offset": 100013,
+      "speaker": "クド",
+      "id": "seen2724:519"
+    },
+    {
+      "line_id": 520,
+      "offset": 100059,
+      "byte_budget": 22,
+      "source": "「んーん。重くないよ」",
+      "speaker_offset": 100088,
+      "speaker": "理樹",
+      "id": "seen2724:520"
+    },
+    {
+      "line_id": 521,
+      "offset": 100134,
+      "byte_budget": 20,
+      "source": "「むしろ軽い、かな」",
+      "speaker_offset": 100161,
+      "speaker": "理樹",
+      "id": "seen2724:521"
+    },
+    {
+      "line_id": 522,
+      "offset": 100458,
+      "byte_budget": 8,
+      "source": "「わふ」",
+      "speaker_offset": 100473,
+      "speaker": "クド",
+      "id": "seen2724:522"
+    },
+    {
+      "line_id": 523,
+      "offset": 100770,
+      "byte_budget": 50,
+      "source": "「でも今月に入ってから体重、増え気味なんですよね」",
+      "speaker_offset": 100827,
+      "speaker": "クド",
+      "id": "seen2724:523"
+    },
+    {
+      "line_id": 524,
+      "offset": 100873,
+      "byte_budget": 16,
+      "source": "「どれぐらい？」",
+      "speaker_offset": 100896,
+      "speaker": "理樹",
+      "id": "seen2724:524"
+    },
+    {
+      "line_id": 525,
+      "offset": 101193,
+      "byte_budget": 26,
+      "source": "「２００グラムぐらいです」",
+      "speaker_offset": 101226,
+      "speaker": "クド",
+      "id": "seen2724:525"
+    },
+    {
+      "line_id": 526,
+      "offset": 101272,
+      "byte_budget": 44,
+      "source": "「うーん、それは誤差の範囲内だと思うけどね」",
+      "speaker_offset": 101323,
+      "speaker": "理樹",
+      "id": "seen2724:526"
+    },
+    {
+      "line_id": 527,
+      "offset": 101620,
+      "byte_budget": 52,
+      "source": "「筋肉がつき始めるともう少し重くなるはずなんですよ」",
+      "speaker_offset": 101679,
+      "speaker": "クド",
+      "id": "seen2724:527"
+    },
+    {
+      "line_id": 528,
+      "offset": 101725,
+      "byte_budget": 30,
+      "source": "「今でも結構運動してるのにね」",
+      "speaker_offset": 101762,
+      "speaker": "理樹",
+      "id": "seen2724:528"
+    },
+    {
+      "line_id": 529,
+      "offset": 102059,
+      "byte_budget": 12,
+      "source": "「ですねぇ」",
+      "speaker_offset": 102078,
+      "speaker": "クド",
+      "id": "seen2724:529"
+    },
+    {
+      "line_id": 530,
+      "offset": 102124,
+      "byte_budget": 26,
+      "source": "「でもクドはほんと軽いよ」",
+      "speaker_offset": 102157,
+      "speaker": "理樹",
+      "id": "seen2724:530"
+    },
+    {
+      "line_id": 531,
+      "offset": 102203,
+      "byte_budget": 38,
+      "source": "「今でもなんかふわっとしてるような…」",
+      "speaker_offset": 102248,
+      "speaker": "理樹",
+      "id": "seen2724:531"
+    },
+    {
+      "line_id": 532,
+      "offset": 102294,
+      "byte_budget": 36,
+      "source": "「天使が乗ってるってこんな感じかも」",
+      "speaker_offset": 102337,
+      "speaker": "理樹",
+      "id": "seen2724:532"
+    },
+    {
+      "line_id": 533,
+      "offset": 102634,
+      "byte_budget": 20,
+      "source": "「て、天使ですか…」",
+      "speaker_offset": 102661,
+      "speaker": "クド",
+      "id": "seen2724:533"
+    },
+    {
+      "line_id": 534,
+      "offset": 102707,
+      "byte_budget": 12,
+      "source": "「…うん…」",
+      "speaker_offset": 102726,
+      "speaker": "理樹",
+      "id": "seen2724:534"
+    },
+    {
+      "line_id": 535,
+      "offset": 102772,
+      "byte_budget": 56,
+      "source": "口にしてすごく恥ずかしいせりふだということに気がついた。",
+      "speaker_offset": 102835,
+      "speaker": "",
+      "id": "seen2724:535"
+    },
+    {
+      "line_id": 536,
+      "offset": 103128,
+      "byte_budget": 38,
+      "source": "「まいえんじぇるとか言うかんじですか」",
+      "speaker_offset": 103173,
+      "speaker": "クド",
+      "id": "seen2724:536"
+    },
+    {
+      "line_id": 537,
+      "offset": 103219,
+      "byte_budget": 8,
+      "source": "「……」",
+      "speaker_offset": 103234,
+      "speaker": "理樹",
+      "id": "seen2724:537"
+    },
+    {
+      "line_id": 538,
+      "offset": 103280,
+      "byte_budget": 10,
+      "source": "うひーっ！",
+      "speaker_offset": 103297,
+      "speaker": "",
+      "id": "seen2724:538"
+    },
+    {
+      "line_id": 539,
+      "offset": 103339,
+      "byte_budget": 14,
+      "source": "助けて神さま！",
+      "speaker_offset": 103360,
+      "speaker": "",
+      "id": "seen2724:539"
+    },
+    {
+      "line_id": 540,
+      "offset": 103402,
+      "byte_budget": 28,
+      "source": "「さ、さすがにそこまでは…」",
+      "speaker_offset": 103437,
+      "speaker": "理樹",
+      "id": "seen2724:540"
+    },
+    {
+      "line_id": 541,
+      "offset": 103734,
+      "byte_budget": 56,
+      "source": "「今のリキなら『まいはにー』とか言っちゃいそうですね…」",
+      "speaker_offset": 103797,
+      "speaker": "クド",
+      "id": "seen2724:541"
+    },
+    {
+      "line_id": 542,
+      "offset": 103843,
+      "byte_budget": 32,
+      "source": "「言わない言わない絶対言わない」",
+      "speaker_offset": 103882,
+      "speaker": "理樹",
+      "id": "seen2724:542"
+    },
+    {
+      "line_id": 543,
+      "offset": 104179,
+      "byte_budget": 58,
+      "source": "「で、私が『あなた☆』とか言っちゃったりするわけですね…」",
+      "speaker_offset": 104244,
+      "speaker": "クド",
+      "id": "seen2724:543"
+    },
+    {
+      "line_id": 544,
+      "offset": 104290,
+      "byte_budget": 40,
+      "source": "「え、言っちゃうんだ。それは聞きたいな」",
+      "speaker_offset": 104337,
+      "speaker": "理樹",
+      "id": "seen2724:544"
+    },
+    {
+      "line_id": 545,
+      "offset": 104634,
+      "byte_budget": 22,
+      "source": "「き、聞きたいですか」",
+      "speaker_offset": 104663,
+      "speaker": "クド",
+      "id": "seen2724:545"
+    },
+    {
+      "line_id": 546,
+      "offset": 104709,
+      "byte_budget": 30,
+      "source": "「それはもう是非とも聞きたい」",
+      "speaker_offset": 104746,
+      "speaker": "理樹",
+      "id": "seen2724:546"
+    },
+    {
+      "line_id": 547,
+      "offset": 105043,
+      "byte_budget": 14,
+      "source": "「わ、わふっ」",
+      "speaker_offset": 105064,
+      "speaker": "クド",
+      "id": "seen2724:547"
+    },
+    {
+      "line_id": 548,
+      "offset": 105110,
+      "byte_budget": 12,
+      "source": "「わくわく」",
+      "speaker_offset": 105129,
+      "speaker": "理樹",
+      "id": "seen2724:548"
+    },
+    {
+      "line_id": 549,
+      "offset": 105426,
+      "byte_budget": 14,
+      "source": "「あ、あ…あ」",
+      "speaker_offset": 105447,
+      "speaker": "クド",
+      "id": "seen2724:549"
+    },
+    {
+      "line_id": 550,
+      "offset": 105744,
+      "byte_budget": 14,
+      "source": "「…あなた…」",
+      "speaker_offset": 105765,
+      "speaker": "クド",
+      "id": "seen2724:550"
+    },
+    {
+      "line_id": 551,
+      "offset": 105811,
+      "byte_budget": 8,
+      "source": "「……」",
+      "speaker_offset": 105826,
+      "speaker": "理樹",
+      "id": "seen2724:551"
+    },
+    {
+      "line_id": 552,
+      "offset": 106123,
+      "byte_budget": 14,
+      "source": "「あ、あの？」",
+      "speaker_offset": 106144,
+      "speaker": "クド",
+      "id": "seen2724:552"
+    },
+    {
+      "line_id": 553,
+      "offset": 106190,
+      "byte_budget": 8,
+      "source": "「……」",
+      "speaker_offset": 106205,
+      "speaker": "理樹",
+      "id": "seen2724:553"
+    },
+    {
+      "line_id": 554,
+      "offset": 106502,
+      "byte_budget": 14,
+      "source": "「り、リキ？」",
+      "speaker_offset": 106523,
+      "speaker": "クド",
+      "id": "seen2724:554"
+    },
+    {
+      "line_id": 555,
+      "offset": 106569,
+      "byte_budget": 24,
+      "source": "「は、恥ずかしいーっ！」",
+      "speaker_offset": 106600,
+      "speaker": "理樹",
+      "id": "seen2724:555"
+    },
+    {
+      "line_id": 556,
+      "offset": 106898,
+      "byte_budget": 22,
+      "source": "「なんでですかぁっ！」",
+      "speaker_offset": 106927,
+      "speaker": "クド",
+      "id": "seen2724:556"
+    },
+    {
+      "line_id": 557,
+      "offset": 107225,
+      "byte_budget": 40,
+      "source": "「リキが聞きたいって言うから言ったのに」",
+      "speaker_offset": 107272,
+      "speaker": "クド",
+      "id": "seen2724:557"
+    },
+    {
+      "line_id": 558,
+      "offset": 107570,
+      "byte_budget": 26,
+      "source": "「ひどいですひどいですっ」",
+      "speaker_offset": 107603,
+      "speaker": "クド",
+      "id": "seen2724:558"
+    },
+    {
+      "line_id": 559,
+      "offset": 107649,
+      "byte_budget": 22,
+      "source": "「いや、だって、でも」",
+      "speaker_offset": 107678,
+      "speaker": "理樹",
+      "id": "seen2724:559"
+    },
+    {
+      "line_id": 560,
+      "offset": 107975,
+      "byte_budget": 10,
+      "source": "「あなた」",
+      "speaker_offset": 107992,
+      "speaker": "クド",
+      "id": "seen2724:560"
+    },
+    {
+      "line_id": 561,
+      "offset": 108038,
+      "byte_budget": 20,
+      "source": "ぼそっとクドが呟く。",
+      "speaker_offset": 108065,
+      "speaker": "",
+      "id": "seen2724:561"
+    },
+    {
+      "line_id": 562,
+      "offset": 108107,
+      "byte_budget": 12,
+      "source": "「はぅっ！」",
+      "speaker_offset": 108126,
+      "speaker": "理樹",
+      "id": "seen2724:562"
+    },
+    {
+      "line_id": 563,
+      "offset": 108423,
+      "byte_budget": 26,
+      "source": "「あなた。あーなーーたっ」",
+      "speaker_offset": 108456,
+      "speaker": "クド",
+      "id": "seen2724:563"
+    },
+    {
+      "line_id": 564,
+      "offset": 108502,
+      "byte_budget": 62,
+      "source": "クドの拗ねたような甘えたような声が容赦なく脳内を攻撃してくる。",
+      "speaker_offset": 108571,
+      "speaker": "",
+      "id": "seen2724:564"
+    },
+    {
+      "line_id": 565,
+      "offset": 108613,
+      "byte_budget": 28,
+      "source": "「やめてっ！　クドやめてっ」",
+      "speaker_offset": 108648,
+      "speaker": "理樹",
+      "id": "seen2724:565"
+    },
+    {
+      "line_id": 566,
+      "offset": 108694,
+      "byte_budget": 58,
+      "source": "ごろごろ転がりたいのだがクドが上に乗っているので動けない。",
+      "speaker_offset": 108759,
+      "speaker": "",
+      "id": "seen2724:566"
+    },
+    {
+      "line_id": 567,
+      "offset": 109052,
+      "byte_budget": 38,
+      "source": "「にやにやしてるリキは正直アレですね」",
+      "speaker_offset": 109097,
+      "speaker": "クド",
+      "id": "seen2724:567"
+    },
+    {
+      "line_id": 568,
+      "offset": 109143,
+      "byte_budget": 30,
+      "source": "「え、そんなにやにやしてる？」",
+      "speaker_offset": 109180,
+      "speaker": "理樹",
+      "id": "seen2724:568"
+    },
+    {
+      "line_id": 569,
+      "offset": 109477,
+      "byte_budget": 96,
+      "source": "「もうデレデレです。顔真っ赤です。どうして言ってる本人より聞いてるひとのほうが真っ赤なのですか」",
+      "speaker_offset": 109580,
+      "speaker": "クド",
+      "id": "seen2724:569"
+    },
+    {
+      "line_id": 570,
+      "offset": 109626,
+      "byte_budget": 20,
+      "source": "「…それは、その…」",
+      "speaker_offset": 109653,
+      "speaker": "理樹",
+      "id": "seen2724:570"
+    },
+    {
+      "line_id": 571,
+      "offset": 109699,
+      "byte_budget": 42,
+      "source": "きっとさっきからクドが密着してるせいだよ。",
+      "speaker_offset": 109748,
+      "speaker": "",
+      "id": "seen2724:571"
+    },
+    {
+      "line_id": 572,
+      "offset": 109790,
+      "byte_budget": 44,
+      "source": "なんてことを思いながらもんもんとしている僕。",
+      "speaker_offset": 109841,
+      "speaker": "",
+      "id": "seen2724:572"
+    },
+    {
+      "line_id": 573,
+      "offset": 110135,
+      "byte_budget": 12,
+      "source": "「わふっ！」",
+      "speaker_offset": 110154,
+      "speaker": "クド",
+      "id": "seen2724:573"
+    },
+    {
+      "line_id": 574,
+      "offset": 110200,
+      "byte_budget": 68,
+      "source": "顔を赤くしている僕にようやく気付いたのか、クドは不意に動きを止めた。",
+      "speaker_offset": 110275,
+      "speaker": "",
+      "id": "seen2724:574"
+    },
+    {
+      "line_id": 575,
+      "offset": 110569,
+      "byte_budget": 18,
+      "source": "「…あの、リキ？」",
+      "speaker_offset": 110594,
+      "speaker": "クド",
+      "id": "seen2724:575"
+    },
+    {
+      "line_id": 576,
+      "offset": 110640,
+      "byte_budget": 10,
+      "source": "「うん…」",
+      "speaker_offset": 110657,
+      "speaker": "理樹",
+      "id": "seen2724:576"
+    },
+    {
+      "line_id": 577,
+      "offset": 110703,
+      "byte_budget": 36,
+      "source": "じんわりと首筋に血が上るのを感じる。",
+      "speaker_offset": 110746,
+      "speaker": "",
+      "id": "seen2724:577"
+    },
+    {
+      "line_id": 578,
+      "offset": 110788,
+      "byte_budget": 62,
+      "source": "クドのひとみに僕が映っているのがどうしてか神秘的にすら思えた。",
+      "speaker_offset": 110857,
+      "speaker": "",
+      "id": "seen2724:578"
+    },
+    {
+      "line_id": 579,
+      "offset": 111151,
+      "byte_budget": 26,
+      "source": "「リキに私が映ってますね」",
+      "speaker_offset": 111184,
+      "speaker": "クド",
+      "id": "seen2724:579"
+    },
+    {
+      "line_id": 580,
+      "offset": 111230,
+      "byte_budget": 34,
+      "source": "クドが少しかすれた声でささやいた。",
+      "speaker_offset": 111271,
+      "speaker": "",
+      "id": "seen2724:580"
+    },
+    {
+      "line_id": 581,
+      "offset": 111313,
+      "byte_budget": 40,
+      "source": "「うん。だろうね。クドにも僕が映ってる」",
+      "speaker_offset": 111360,
+      "speaker": "理樹",
+      "id": "seen2724:581"
+    },
+    {
+      "line_id": 582,
+      "offset": 111406,
+      "byte_budget": 56,
+      "source": "じんわりと目元を染めたクドが、そろそろと身を寄せてくる。",
+      "speaker_offset": 111469,
+      "speaker": "",
+      "id": "seen2724:582"
+    },
+    {
+      "line_id": 583,
+      "offset": 111511,
+      "byte_budget": 14,
+      "source": "心地よい重み。",
+      "speaker_offset": 111532,
+      "speaker": "",
+      "id": "seen2724:583"
+    },
+    {
+      "line_id": 584,
+      "offset": 111909,
+      "byte_budget": 12,
+      "source": "「…ん…っ」",
+      "speaker_offset": 111928,
+      "speaker": "クド",
+      "id": "seen2724:584"
+    },
+    {
+      "line_id": 585,
+      "offset": 111974,
+      "byte_budget": 18,
+      "source": "軽く唇が重なった。",
+      "speaker_offset": 111999,
+      "speaker": "",
+      "id": "seen2724:585"
+    },
+    {
+      "line_id": 586,
+      "offset": 112402,
+      "byte_budget": 16,
+      "source": "「たっだいまー」",
+      "speaker_offset": 112425,
+      "speaker": "氷室",
+      "id": "seen2724:586"
+    },
+    {
+      "line_id": 587,
+      "offset": 112471,
+      "byte_budget": 26,
+      "source": "と、氷室さんが帰ってきた。",
+      "speaker_offset": 112504,
+      "speaker": "",
+      "id": "seen2724:587"
+    },
+    {
+      "line_id": 588,
+      "offset": 112798,
+      "byte_budget": 16,
+      "source": "「わ、わふっ…」",
+      "speaker_offset": 112821,
+      "speaker": "クド",
+      "id": "seen2724:588"
+    },
+    {
+      "line_id": 589,
+      "offset": 112867,
+      "byte_budget": 26,
+      "source": "慌てて、僕から離れるクド。",
+      "speaker_offset": 112900,
+      "speaker": "",
+      "id": "seen2724:589"
+    },
+    {
+      "line_id": 590,
+      "offset": 112942,
+      "byte_budget": 22,
+      "source": "顔を真っ赤にしていた。",
+      "speaker_offset": 112971,
+      "speaker": "",
+      "id": "seen2724:590"
+    },
+    {
+      "line_id": 591,
+      "offset": 113264,
+      "byte_budget": 48,
+      "source": "「ひ、氷室さん…その、部室に寄ってくるのでは…」",
+      "speaker_offset": 113319,
+      "speaker": "クド",
+      "id": "seen2724:591"
+    },
+    {
+      "line_id": 592,
+      "offset": 113616,
+      "byte_budget": 38,
+      "source": "「ああ、ちょっと忘れ物しただけだから」",
+      "speaker_offset": 113661,
+      "speaker": "氷室",
+      "id": "seen2724:592"
+    },
+    {
+      "line_id": 593,
+      "offset": 113958,
+      "byte_budget": 16,
+      "source": "「それよりも…」",
+      "speaker_offset": 113981,
+      "speaker": "氷室",
+      "id": "seen2724:593"
+    },
+    {
+      "line_id": 594,
+      "offset": 114027,
+      "byte_budget": 34,
+      "source": "じろじろと、僕たち二人を見比べる。",
+      "speaker_offset": 114068,
+      "speaker": "",
+      "id": "seen2724:594"
+    },
+    {
+      "line_id": 595,
+      "offset": 114361,
+      "byte_budget": 44,
+      "source": "「あんたたち、一戦交えようとしていたわね？」",
+      "speaker_offset": 114412,
+      "speaker": "氷室",
+      "id": "seen2724:595"
+    },
+    {
+      "line_id": 596,
+      "offset": 114458,
+      "byte_budget": 10,
+      "source": "「ぶっ！」",
+      "speaker_offset": 114475,
+      "speaker": "理樹",
+      "id": "seen2724:596"
+    },
+    {
+      "line_id": 597,
+      "offset": 114521,
+      "byte_budget": 22,
+      "source": "「ち、違いますよっ！」",
+      "speaker_offset": 114550,
+      "speaker": "理樹",
+      "id": "seen2724:597"
+    },
+    {
+      "line_id": 598,
+      "offset": 114847,
+      "byte_budget": 10,
+      "source": "「ふーん」",
+      "speaker_offset": 114864,
+      "speaker": "氷室",
+      "id": "seen2724:598"
+    },
+    {
+      "line_id": 599,
+      "offset": 115161,
+      "byte_budget": 42,
+      "source": "「一戦？　リキと喧嘩なんかしないですよー」",
+      "speaker_offset": 115210,
+      "speaker": "クド",
+      "id": "seen2724:599"
+    },
+    {
+      "line_id": 600,
+      "offset": 115256,
+      "byte_budget": 24,
+      "source": "ああ、分かっていない…。",
+      "speaker_offset": 115287,
+      "speaker": "",
+      "id": "seen2724:600"
+    },
+    {
+      "line_id": 601,
+      "offset": 115580,
+      "byte_budget": 16,
+      "source": "「まぁ、いいわ」",
+      "speaker_offset": 115603,
+      "speaker": "氷室",
+      "id": "seen2724:601"
+    },
+    {
+      "line_id": 602,
+      "offset": 115900,
+      "byte_budget": 66,
+      "source": "「リャーチカ、もし拒否したいときがあるのなら、わたしに言いなさい」",
+      "speaker_offset": 115973,
+      "speaker": "氷室",
+      "id": "seen2724:602"
+    },
+    {
+      "line_id": 603,
+      "offset": 116270,
+      "byte_budget": 38,
+      "source": "「うってつけの護身術を教えてあげるわ」",
+      "speaker_offset": 116315,
+      "speaker": "氷室",
+      "id": "seen2724:603"
+    },
+    {
+      "line_id": 604,
+      "offset": 116612,
+      "byte_budget": 42,
+      "source": "「氷室さん、そんなこともできるのですか？」",
+      "speaker_offset": 116661,
+      "speaker": "クド",
+      "id": "seen2724:604"
+    },
+    {
+      "line_id": 605,
+      "offset": 116958,
+      "byte_budget": 30,
+      "source": "「まあ、私が考案したんだけど」",
+      "speaker_offset": 116995,
+      "speaker": "氷室",
+      "id": "seen2724:605"
+    },
+    {
+      "line_id": 606,
+      "offset": 117041,
+      "byte_budget": 44,
+      "source": "それは、朝仕掛けられたあの技のことだろうか。",
+      "speaker_offset": 117092,
+      "speaker": "",
+      "id": "seen2724:606"
+    },
+    {
+      "line_id": 607,
+      "offset": 117386,
+      "byte_budget": 56,
+      "source": "「初心者はまず、ペガスス大四辺固めから学ぶことになるわ」",
+      "speaker_offset": 117449,
+      "speaker": "氷室",
+      "id": "seen2724:607"
+    },
+    {
+      "line_id": 608,
+      "offset": 117747,
+      "byte_budget": 36,
+      "source": "「なんだか、すぺーしーな技名ですっ」",
+      "speaker_offset": 117790,
+      "speaker": "クド",
+      "id": "seen2724:608"
+    },
+    {
+      "line_id": 609,
+      "offset": 118088,
+      "byte_budget": 42,
+      "source": "「それは当たり前よ。宇宙工学拳なんだもの」",
+      "speaker_offset": 118137,
+      "speaker": "氷室",
+      "id": "seen2724:609"
+    },
+    {
+      "line_id": 610,
+      "offset": 118436,
+      "byte_budget": 64,
+      "source": "「すぺーすてくのろじーふぃすとっ！　むちゃくちゃ強そうですっ！」",
+      "speaker_offset": 118507,
+      "speaker": "クド",
+      "id": "seen2724:610"
+    },
+    {
+      "line_id": 611,
+      "offset": 118553,
+      "byte_budget": 34,
+      "source": "どんだけ暇なんだろう、この人は…。",
+      "speaker_offset": 118594,
+      "speaker": "",
+      "id": "seen2724:611"
+    },
+    {
+      "line_id": 612,
+      "offset": 118636,
+      "byte_budget": 38,
+      "source": "そしてクドも興味を示さなくていいから。",
+      "speaker_offset": 118681,
+      "speaker": "",
+      "id": "seen2724:612"
+    },
+    {
+      "line_id": 613,
+      "offset": 118974,
+      "byte_budget": 60,
+      "source": "「でも、リキと喧嘩することはないですから、遠慮しておきます」",
+      "speaker_offset": 119041,
+      "speaker": "クド",
+      "id": "seen2724:613"
+    },
+    {
+      "line_id": 614,
+      "offset": 119338,
+      "byte_budget": 32,
+      "source": "「いままでも、これからも…です」",
+      "speaker_offset": 119377,
+      "speaker": "クド",
+      "id": "seen2724:614"
+    },
+    {
+      "line_id": 615,
+      "offset": 119423,
+      "byte_budget": 10,
+      "source": "「クド…」",
+      "speaker_offset": 119440,
+      "speaker": "理樹",
+      "id": "seen2724:615"
+    },
+    {
+      "line_id": 616,
+      "offset": 119737,
+      "byte_budget": 46,
+      "source": "「いま直枝くんの中に、交戦フラグがたったわね」",
+      "speaker_offset": 119790,
+      "speaker": "氷室",
+      "id": "seen2724:616"
+    },
+    {
+      "line_id": 617,
+      "offset": 119836,
+      "byte_budget": 18,
+      "source": "「たってませんっ」",
+      "speaker_offset": 119861,
+      "speaker": "理樹",
+      "id": "seen2724:617"
+    },
+    {
+      "line_id": 618,
+      "offset": 120208,
+      "byte_budget": 34,
+      "source": "今夜も、寝るまで騒がしそうだった。",
+      "speaker_offset": 120249,
+      "speaker": "",
+      "id": "seen2724:618"
+    }
+  ]
+}

@@ -1,0 +1,1644 @@
+{
+  "format": 1,
+  "script": "seen7005.psb",
+  "messages": [
+    {
+      "id": "seen7005:0",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「やっぱりクドかな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:1",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:2",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「まあ、そうでしょうね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:3",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "他の人たちと話すいい機会だったけど、やっぱりこういうイベントはクドと参加したい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:4",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "リトルバスターズのみんなでやった時は三人一組だったし、二人っきりっていうのはちょっと楽しみだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:5",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「それじゃ、行こうかクド」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:6",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:7",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…あれ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:8",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "返事がない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:9",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「あー…直枝くん、あっち見て」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:10",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:11",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "部長の指さす方に視線を向けると。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:12",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「すみませーん。やっぱり、暗いのも怖いのも嫌なのです！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:13",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "寮に向かって走るクドの姿が見えた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:14",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「クドリャフカ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:15",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…ちょっとショックだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:16",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「待ちなさい！　リャーチカ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:17",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「気持ちはわかるけど、不正は許されないわね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:18",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんと二木さんがクドを追う。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:19",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ストレルカ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:20",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「おおすみさん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:21",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "二匹がヴォフと返事をする。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:22",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「二人を手伝ってきてあげて」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:23",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "もう一度返事をすると、クドの元へと駆けていった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:24",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ほらリャーチカ、覚悟を決めなさい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:25",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「恨むのなら、あなたを指名した直枝を恨みなさい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:26",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふぅ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:27",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "数分後、氷室さんと二木さんに両腕を捕まれたクドが帰ってきた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:28",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "まるで捕らわれた宇宙人みたいだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:29",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ねえリャーチカ、直枝くんが別の女の子と二人っきりで暗がりに行ってもいいの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:30",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「そ、それは…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:31",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「不安よね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:32",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「はい…不安です」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:33",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "嫉妬してくれるのはちょっと嬉しい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:34",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "でも、僕が好きな人はクドだけだから安心してほしい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:35",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「直枝くんはエッチだから、他の子に何するかわからないものね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:36",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「はい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:37",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ちょっと待って！　嫉妬してくれたんじゃないの！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:38",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "すごく不名誉だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:39",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「私も、一緒に入るとなると何をされるか不安です」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:40",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「有月さんまで！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:41",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「さて、どうするの能美さん？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:42",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「怖くても校舎の中に入るのか。それとも彼氏が犯罪者になっちゃうのか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:43",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「なんで僕が誰かに手を出すことが確定しているんですか！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:44",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「大丈夫よ。直枝くんが能美さん以外の子に変なことするなんて誰も思ってないわよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:45",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「能美さんをたきつける為に言ってるだけ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:46",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "だったらいいけど…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:47",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わ、わかりました…校舎に入ります」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:48",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「リキを、くりみなるにさせるわけにはいきません！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:49",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:50",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドが来なくても、犯罪者になることはない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:51",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "でも、それを言ったらクドは校舎に入らないだろうから否定できない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:52",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "すごいジレンマだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:53",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うん…じゃあ行こうか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:54",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "苦笑いしながらクドに声をかける。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:55",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「はい。怖いですけど、リキのためです！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:56",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドがコブシをぐっと握る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:57",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "なんか、すごく不名誉なんだけど…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:58",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "真っ暗な校舎内に足を踏み入れる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:59",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "生徒のいない校舎は信じられないくらい静かで、シーンという音が聞こえてきそうだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:60",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…矛盾してるけど。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:61",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "さて、まずは教室だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:62",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "指示に従って一つ目の教室に入る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:63",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「こう暗いと、なんだか不気味だね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:64",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふー！　何も見えません！　聞こえません！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:65",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "目をつぶって耳も塞いでいる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:66",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "危ないなぁ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:68",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「こうすれば、何も怖く――わふぅぅぅぅぅぅぅぅ！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:69",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え！？　どうしたの！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:70",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「な、なんだかヌルッとしてぷるんとしてこーるどなものが私に触れました！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:71",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドを見てみると。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:72",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:73",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…コンニャクだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:74",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クド、これコンニャクだよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:75",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふぅぅぅぅーーーーー！　こ、コンニャクのごーすとに呪われてしまいました！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:76",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いや、そうじゃなくて」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:77",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "次の教室に向かう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:78",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「次は音楽室だね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:79",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふううううう、かえりたいです、もういやです…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:80",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「写真の目が光ったりするのかな？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:81",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「な、なんてことを言うんですか！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:82",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "音楽室に入ると、クドは写真を警戒しながら奥の方へと進む。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:83",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わ、私はこの下に隠れていますので、終わったら教えてください！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:84",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「まあいいけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:85",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ピアノの下に隠れてしまうクド。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:86",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うわ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:87",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "急にピアノの音が鳴りだした。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:88",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふうぅぅぅぅぅぅぅぅぅぅぅぅ！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:89",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ゴイン！",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:90",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あうちっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:91",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "どうやら、びっくりして立ち上がった結果、ピアノで頭を強打したらしい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:92",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「い、痛いです…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:93",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ピアノの下から這い出してくるクド。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:94",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そしてそれに続いて、血まみれのベートーヴェンが這い出してきた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:95",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "生徒だろうけどかなり気合が入っている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:96",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クド！　後ろ後ろ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:97",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふぅぅぅぅぅ！　なんですか！　誰ですか！　どうして血まみれなのですか！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:98",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ベートーヴェンは、頭を打ったクドを心配そうに見つめている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:99",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "どちらかっていうと、血まみれになってるキミの方を心配するべきだろう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:100",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「は、早く次に行きましょう！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:101",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うん、わかったよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:102",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ピアノの方を見ると、ベートーヴェンがぺこりと頭を下げた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:103",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "律儀な音楽家だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:104",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "次は図書室だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:105",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うわっ！　今度は何だ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:106",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "辺りからミシミシと音が聞こえ、照明が何度も点滅する。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:107",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "これはたぶん、ラップ現象だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:108",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「リ、リキィ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:109",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドが僕に抱き付いてくる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:110",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "やっと恋人同士のキモ試しらしくなってきた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:111",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クド、大丈夫だから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:112",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「こわいですこわいです！　リキ私を離さないでください」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:113",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うん、わかったよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:114",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「帰りたいです！　帰りたいです！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:115",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「帰してください！　帰してください！　帰してください！　帰してください！　帰してください！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:116",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「帰してください！　帰してください！　帰してください！　帰してください！　帰してください！　帰してください！　帰してください！　帰してください！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:117",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クド？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:118",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「離しちゃだめです！　離しちゃだめです！　離しちゃだめです！　離しちゃだめです！　離しちゃだめです！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:119",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「離しちゃだめです！　離しちゃだめです！　離しちゃだめです！　離しちゃだめです！　離しちゃだめです！　離しちゃだめです！　離しちゃだめです！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:120",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いや…あの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:121",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:122",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です、もう嫌です――」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:123",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「もうクドの方が怖いよ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:124",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕達は図書室を後にした。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:125",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あとは戻るだけだね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:126",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「こわいですーこわかったですー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:127",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "よほどの恐怖だったのか、口調がまだおぼつかない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:128",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「もしかしたら、帰りのルートに何かあるかもしれないよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:129",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふっ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:130",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドが僕にギュッとしがみつく。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:131",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「大丈夫だよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:132",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「あの、リキ？　私とくっつきたくて脅かしたりしてますか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:133",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…ちょっとだけね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:134",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふぅ～。そんな意地悪やめてください」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:135",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ごめんごめん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:136",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドはいったん僕から離れると、改めて寄り添った。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:137",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「怖がらなくても、私はリキにくっつきますから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:138",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:139",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "なんとも照れくさい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:140",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "でも、悪い気なんて全然しなかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:141",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ん？　あれって」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:142",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふ？　ま、また脅かしてるんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:143",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ううん、あそこ…椎菜ちゃんかな？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:144",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「椎菜さんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:145",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「今、子供が走って行ったように見えたんですけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:146",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "目を凝らすと、遠くの廊下の角を子供が走っていく。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:147",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「迷い込んでしまわれたのでしょうか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:148",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「かもしれないね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:149",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「では、出口まで連れて行ってあげましょう」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:150",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そうだね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:151",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "椎菜ちゃんを追って廊下を走る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:152",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そして、彼女が曲がった角に辿り着くと。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:153",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:154",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あれ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:155",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「いませんね？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:156",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「どこに行ったんだろう？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:157",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「とりあえず、戻ってみましょうか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:158",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そうだね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:159",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "こうして僕たちは校舎を後にした。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:160",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「おかえりー二人とも」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:161",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ただいま戻りました」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:162",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「どうだった？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:163",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「ものすごく、ものすごく怖かったのです！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:164",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「そ、そんなに？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:165",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「まあ、クドからすればって話です」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:166",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そこまで怖い仕掛けもなかったしなぁ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:167",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あ、そういえば椎菜ちゃんは戻ってきてる？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:168",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「はい？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:169",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「えっと、何のことでしょう？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:170",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "有月さんが心底不思議そうな顔を浮かべている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:171",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あの…しぃならここでずっと寝てましたけど？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:172",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふ？　私たち、校内で子供が走ってるのを見たのですが」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:173",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「ずっとここにいましたけど？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:174",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それじゃあ、僕達が見た子供って。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:175",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ちょっと！？　ストレルカもおおすみさんもどうしたの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:176",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "二匹が僕達の近くに吠えかかっている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:177",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:178",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "考えないようにした方がいいかもしれない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:179",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「か、解散にしましょうか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:180",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「そ、そうですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:181",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ぼ、僕たちの後ろに、何かいるんですかね？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7005:182",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "その後、クドの叫び声が学園中を包んだのは言うまでもない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    }
+  ]
+}

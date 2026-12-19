@@ -1,0 +1,358 @@
+{
+  "format": 1,
+  "path": "PSP_GAME/USRDIR/SCR/z_event_test.psb",
+  "source_sha256": "078eadc61eefd3e6ddbbb05624b90877f633aeb7fd361b604ff68c14ea18fa30",
+  "records": [
+    {
+      "line_id": 0,
+      "offset": 1308,
+      "byte_budget": 10,
+      "source": "「ぜろ！」",
+      "speaker_offset": 1325,
+      "speaker": "全員",
+      "id": "z_event_test:0"
+    },
+    {
+      "line_id": 1,
+      "offset": 1958,
+      "byte_budget": 16,
+      "source": "「やったか！？」",
+      "speaker_offset": 1981,
+      "speaker": "理樹",
+      "id": "z_event_test:1"
+    },
+    {
+      "line_id": 2,
+      "offset": 2080,
+      "byte_budget": 22,
+      "source": "「とんだよぉーーーっ」",
+      "speaker_offset": 2109,
+      "speaker": "椎菜",
+      "id": "z_event_test:2"
+    },
+    {
+      "line_id": 3,
+      "offset": 2191,
+      "byte_budget": 12,
+      "source": "「すごい…」",
+      "speaker_offset": 2210,
+      "speaker": "有月",
+      "id": "z_event_test:3"
+    },
+    {
+      "line_id": 4,
+      "offset": 2292,
+      "byte_budget": 34,
+      "source": "「｜Хорошо《はらしょー》！」",
+      "speaker_offset": 2333,
+      "speaker": "氷室",
+      "id": "z_event_test:4"
+    },
+    {
+      "line_id": 5,
+      "offset": 2379,
+      "byte_budget": 26,
+      "source": "煙は、一切蛇行しなかった。",
+      "speaker_offset": 2412,
+      "speaker": "",
+      "id": "z_event_test:5"
+    },
+    {
+      "line_id": 6,
+      "offset": 2454,
+      "byte_budget": 30,
+      "source": "ただ、ただまっすぐ登っている。",
+      "speaker_offset": 2491,
+      "speaker": "",
+      "id": "z_event_test:6"
+    },
+    {
+      "line_id": 7,
+      "offset": 2533,
+      "byte_budget": 34,
+      "source": "あっという間に、小さい点となった。",
+      "speaker_offset": 2574,
+      "speaker": "",
+      "id": "z_event_test:7"
+    },
+    {
+      "line_id": 8,
+      "offset": 2652,
+      "byte_budget": 10,
+      "source": "「……っ」",
+      "speaker_offset": 2669,
+      "speaker": "クド",
+      "id": "z_event_test:8"
+    },
+    {
+      "line_id": 9,
+      "offset": 2715,
+      "byte_budget": 30,
+      "source": "クドが拳をぎゅっと握っている。",
+      "speaker_offset": 2752,
+      "speaker": "",
+      "id": "z_event_test:9"
+    },
+    {
+      "line_id": 10,
+      "offset": 2794,
+      "byte_budget": 44,
+      "source": "ぱっ、とパラシュートが開いて赤い色が見えた。",
+      "speaker_offset": 2845,
+      "speaker": "",
+      "id": "z_event_test:10"
+    },
+    {
+      "line_id": 11,
+      "offset": 3104,
+      "byte_budget": 38,
+      "source": "そっと隣から伸ばされたクドの手を握る。",
+      "speaker_offset": 3149,
+      "speaker": "",
+      "id": "z_event_test:11"
+    },
+    {
+      "line_id": 12,
+      "offset": 4295,
+      "byte_budget": 58,
+      "source": "「あ、ながれぼし！　ええとおねがいしなくちゃしなくちゃっ」",
+      "speaker_offset": 4360,
+      "speaker": "椎菜",
+      "id": "z_event_test:12"
+    },
+    {
+      "line_id": 13,
+      "offset": 4697,
+      "byte_budget": 70,
+      "source": "氷室さんの言葉に背中を押され、クドはキーボードをゆっくりと叩いていく。",
+      "speaker_offset": 4774,
+      "speaker": "",
+      "id": "z_event_test:13"
+    },
+    {
+      "line_id": 14,
+      "offset": 4816,
+      "byte_budget": 32,
+      "source": "モニターに文字が表示されていく。",
+      "speaker_offset": 4855,
+      "speaker": "",
+      "id": "z_event_test:14"
+    },
+    {
+      "line_id": 15,
+      "offset": 5531,
+      "byte_budget": 50,
+      "source": "ただそのまま読むだけではよくわからない言葉だった。",
+      "speaker_offset": 5588,
+      "speaker": "",
+      "id": "z_event_test:15"
+    },
+    {
+      "line_id": 16,
+      "offset": 5630,
+      "byte_budget": 40,
+      "source": "でも、だからこそのメッセージなのだろう。",
+      "speaker_offset": 5677,
+      "speaker": "",
+      "id": "z_event_test:16"
+    },
+    {
+      "line_id": 17,
+      "offset": 5719,
+      "byte_budget": 48,
+      "source": "この言葉遊びが、クドとクドのお母さんを繋ぐ言葉。",
+      "speaker_offset": 5774,
+      "speaker": "",
+      "id": "z_event_test:17"
+    },
+    {
+      "line_id": 18,
+      "offset": 5816,
+      "byte_budget": 88,
+      "source": "そもそも届くかどうかも不明だし、クドとの言葉遊びを思い出してくれるかどうかも確証がない。",
+      "speaker_offset": 5911,
+      "speaker": "",
+      "id": "z_event_test:18"
+    },
+    {
+      "line_id": 19,
+      "offset": 5953,
+      "byte_budget": 78,
+      "source": "それでも、角度を調整しない限り、あのモジュールは大気圏で燃え尽きてしまうのだ。",
+      "speaker_offset": 6038,
+      "speaker": "",
+      "id": "z_event_test:19"
+    },
+    {
+      "line_id": 20,
+      "offset": 6744,
+      "byte_budget": 10,
+      "source": "「………」",
+      "speaker_offset": 6761,
+      "speaker": "クド",
+      "id": "z_event_test:20"
+    },
+    {
+      "line_id": 21,
+      "offset": 6807,
+      "byte_budget": 69,
+      "source": "言葉を打ち終わったクドは、送信の為のEnterキーを押す直前に手を止めた。",
+      "speaker_offset": 6883,
+      "speaker": "",
+      "id": "z_event_test:21"
+    },
+    {
+      "line_id": 22,
+      "offset": 6925,
+      "byte_budget": 20,
+      "source": "そして空を見上げる。",
+      "speaker_offset": 6952,
+      "speaker": "",
+      "id": "z_event_test:22"
+    },
+    {
+      "line_id": 23,
+      "offset": 6994,
+      "byte_budget": 14,
+      "source": "「大丈夫だよ」",
+      "speaker_offset": 7015,
+      "speaker": "理樹",
+      "id": "z_event_test:23"
+    },
+    {
+      "line_id": 24,
+      "offset": 7097,
+      "byte_budget": 10,
+      "source": "「リキ…」",
+      "speaker_offset": 7114,
+      "speaker": "クド",
+      "id": "z_event_test:24"
+    },
+    {
+      "line_id": 25,
+      "offset": 7162,
+      "byte_budget": 12,
+      "source": "ぴ、ぴ、ぴ…",
+      "speaker_offset": 7181,
+      "speaker": "",
+      "id": "z_event_test:25"
+    },
+    {
+      "line_id": 26,
+      "offset": 7568,
+      "byte_budget": 20,
+      "source": "電子音で目が覚めた。",
+      "speaker_offset": 7595,
+      "speaker": "",
+      "id": "z_event_test:26"
+    },
+    {
+      "line_id": 27,
+      "offset": 7637,
+      "byte_budget": 12,
+      "source": "「う…あ…」",
+      "speaker_offset": 7656,
+      "speaker": "理樹",
+      "id": "z_event_test:27"
+    },
+    {
+      "line_id": 28,
+      "offset": 7702,
+      "byte_budget": 38,
+      "source": "世界からまるで色が抜けているようだ…。",
+      "speaker_offset": 7747,
+      "speaker": "",
+      "id": "z_event_test:28"
+    },
+    {
+      "line_id": 29,
+      "offset": 7789,
+      "byte_budget": 54,
+      "source": "コールタールの海に沈められたかのようにからだが重たい。",
+      "speaker_offset": 7850,
+      "speaker": "",
+      "id": "z_event_test:29"
+    },
+    {
+      "line_id": 30,
+      "offset": 7892,
+      "byte_budget": 34,
+      "source": "目の前のモニターを文字が流れる…。",
+      "speaker_offset": 7933,
+      "speaker": "",
+      "id": "z_event_test:30"
+    },
+    {
+      "line_id": 31,
+      "offset": 7975,
+      "byte_budget": 16,
+      "source": "眩しい文字が…。",
+      "speaker_offset": 7998,
+      "speaker": "",
+      "id": "z_event_test:31"
+    },
+    {
+      "line_id": 32,
+      "offset": 8040,
+      "byte_budget": 48,
+      "source": "僕の目を焼くような白い文字がモニターを流れる…。",
+      "speaker_offset": 8095,
+      "speaker": "",
+      "id": "z_event_test:32"
+    },
+    {
+      "line_id": 33,
+      "offset": 9343,
+      "byte_budget": 12,
+      "source": "「う…う…」",
+      "speaker_offset": 9362,
+      "speaker": "理樹",
+      "id": "z_event_test:33"
+    },
+    {
+      "line_id": 34,
+      "offset": 9408,
+      "byte_budget": 26,
+      "source": "ぶるぶるとこぶしが震えた。",
+      "speaker_offset": 9441,
+      "speaker": "",
+      "id": "z_event_test:34"
+    },
+    {
+      "line_id": 35,
+      "offset": 9883,
+      "byte_budget": 20,
+      "source": "夢は何も見なかった。",
+      "speaker_offset": 9910,
+      "speaker": "",
+      "id": "z_event_test:35"
+    },
+    {
+      "line_id": 36,
+      "offset": 9952,
+      "byte_budget": 40,
+      "source": "ただ胸元にほのかな温もりがずっとあった。",
+      "speaker_offset": 9999,
+      "speaker": "",
+      "id": "z_event_test:36"
+    },
+    {
+      "line_id": 37,
+      "offset": 10041,
+      "byte_budget": 40,
+      "source": "それが夢を見させなかったのかもしれない。",
+      "speaker_offset": 10088,
+      "speaker": "",
+      "id": "z_event_test:37"
+    },
+    {
+      "line_id": 38,
+      "offset": 10378,
+      "byte_budget": 44,
+      "source": "明け方の空に、一筋の銀を見たような気がした。",
+      "speaker_offset": 10429,
+      "speaker": "",
+      "id": "z_event_test:38"
+    }
+  ]
+}

@@ -1,0 +1,4182 @@
+{
+  "format": 1,
+  "script": "seen5002.psb",
+  "messages": [
+    {
+      "id": "seen5002:0",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「座って」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:1",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "促されて隣に座る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:2",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ネットブックを開けた氷室さんはキーボードを叩いた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:3",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "液晶には赤い光点がいくつか現われた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:4",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「これは？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:5",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「通信端末の位置よ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:6",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「校舎の四階のはしっこ、校門、フェンス、体育館の屋上…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:7",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「お、屋上って…まさか登ったんですか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:8",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「登らないと風船はくくりつけられないでしょ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:9",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それは、そうだけど。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:10",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「校舎内をあちこち歩き回っていたのは、この実験のためだったんですか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:11",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そうよ。事故が起こるのは想定外だったけど…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:12",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あの子の前で、あの子のおかあさんから出された課題を解いてみせたかった」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:13",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「…私がここへ来た目的の、ひとつ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:14",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そう呟くと、よけいな思考を追い出すためなのか、氷室さんは頭を振った。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:15",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「今はそんなことより説明を聞きなさい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:16",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…はい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:17",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そうだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:18",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "時間は限られているのだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:19",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ひとつひとつの通信端末の出力は小さいけど、学校内の全部を集めたら通信が安定すると思う」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:20",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「校内に浮かんでるのは氷室さんの試作してたやつですか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:21",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ええ、そうよ。本来ならリャーチカやあなたが作ったようにもう少し大きいものだけれど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:22",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「試作型だから小さいわ。でもその分、やりとりすることは簡単」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:23",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「それで？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:24",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「はい？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:25",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「どんな嘘をつくつもり？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:26",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「……」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:27",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "面と向かって、そう言われると罪悪感が強くなる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:28",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕の表情が曇ったことに気がついたのだろう、氷室さんが言った。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:29",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「嘘は嘘よ。どう取り繕ってもそれは偽り」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:30",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そのことに胸を張る覚悟がないのなら、止めたほうがいいんじゃない？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:31",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「……僕は」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:34",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そんな覚悟はないですけど、でもあんなクドは見ていられない…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:35",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「…そう」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:36",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そう答えると、何故か氷室さんは僕から視線を逸らした。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:37",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…あります」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:38",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「無駄なことをし続けることに意味なんかない」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:39",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「起こったことを受け止めるのも強さのひとつだと…思います」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:40",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「大人の論理ね、それ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:41",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そう、でしょうか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:42",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「でも夢みたいなことばかり言うよりは何倍もマシかもね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:43",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぽつりと口にすると、何故か氷室さんは僕から視線を逸らした。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:44",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あなたが自分で納得しているならそれでいい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:45",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「氷室さんはどう思いますか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:46",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「何、直枝くん。この期に及んでなお、他人の考えが必要なの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:47",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「氷室さんがどんな考えであろうと、僕は僕の思うまま行動します」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:48",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ただ…あなたがどう思っているのか訊きたくなっただけです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:49",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「私は」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:50",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんは俯いた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:51",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あの子には八つ当たりみたいにぶつけてしまったけど、私はあの子を、妬んで羨んでた」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:52",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あの子は飛べて、私は飛べない。それが悔しかったんだ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:53",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「苦くて…とても苦い現実」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:54",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「リャーチカが故郷の学校から逃げたとき、私は悲しくて、苦しくて、でもどこか嬉しくて…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:55",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「嬉しがってる自分が嫌で、大嫌いで、情けなくて怒ってた」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:56",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ほんとはね、私も逃げてきたの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:57",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "顔を上げるとぎこちなく年上のひとは微笑んだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:58",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "力ない笑み。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:59",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そんな…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:60",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんはいつも自信たっぷりで、天上天下唯我独尊を地で行っていると思っていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:61",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そういう私だから、あの子に自分の想いを勝手に重ねていたのかも」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:62",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「それはきっとあまり良くないことだったって自覚はあるのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:63",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「だから、ね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:64",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あの子がやっていることも、直枝くん、あなたがすることも」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:65",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「私には何も言う資格なんてないんだな、って」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:66",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そう思うのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:67",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕はそれこそ何も言えなかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:68",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんが垣間見せた劣等感も、クドと何を言い合ったのかも、僕にはわからない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:69",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ただ、氷室さんは僕を手伝ってくれるということ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:70",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それはつまり僕の考えに賛成してくれているも同じではないか、と思った。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:71",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「氷室さん、モジュールが大気圏に突入するまでどれぐらいありますか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:72",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そうね…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:73",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ネットブックに何かのデータを呼び出して計算する氷室さん。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:74",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「長くて７日。短くて４日」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:75",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「遅くても６日目には大気圏突入角度が修正できない地点に到達すると予測されるわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:76",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それまでの間、嘘を吐き続けるのか…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:77",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クドの願いはモジュールの中のひとが助かることです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:78",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「それが叶わないのであれば、これ以上傷つかないようにしてあげたい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:79",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「…ぎりぎりまで希望を持たせるっていうこと？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:80",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "結局は助からないのに、と氷室さんは呟いた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:81",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「お母さんと最後に何かやりとりができたら…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:82",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…クドは納得してくれるんじゃないかって思います…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:83",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「…そうか…なるほど…確かにね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:84",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "末期の言葉を聞かせる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:85",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それだって十分ひどいことをすると思う。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:86",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "でも、何も聞けず見ているだけの自分でいるよりはましなはずだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:87",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "｜送受信装置《テレメトリ》の電源を入れる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:88",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぶん。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:89",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "緑色のモニタには赤い光点がいくつも浮かぶ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:90",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「今見えているのはあの子と同じものよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:91",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「モジュールは数時間単位で日本に接近する」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:92",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そのタイミングでダミーデータをあの子のもとへ送る」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:93",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「いいわね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:94",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「はい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:95",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「私が手伝うのは初回だけ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:96",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「どの時間にダミーを送るかは資料を置いておくけど…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:97",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「しくじったら直枝くん、あなたの責任。それでいい？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:98",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「はい。構いません」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:99",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…最初だけでも手伝ってくれるとは思いませんでした」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:100",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「データもありがとうございます」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:101",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「お礼なんて言わないで」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:102",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ひどいことしようとしてるのよ、私たち」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:103",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…そう、でしたね…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:104",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あの子と同じように、あなたも寝ることができない」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:105",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「覚悟はいい？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:106",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…はい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:107",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「…じゃ…はじめましょう」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:108",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「嘘つきゲームを」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:109",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぴ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:110",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんは｜送受信装置《テレメトリ》の送信スイッチを押した。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:111",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "嘘をつくときは、少しだけ本当のことを混ぜるといい、と言う。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:112",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕がしていることはそれだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:113",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "モジュールが近づくたびに、ノイズを混ぜてダミーデータを送る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:114",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "モスクワにある飛行管制センター、｜ＴｓＵＰ《ツープ》に交信を求める単文。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:115",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「……」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:116",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "送信ボタンを押すとき、一瞬だけ迷った。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:117",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "始めてしまえば、引き返せない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:118",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "覚悟はあるか、と氷室さんは聞いた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:119",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "（…覚悟なんか…）",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:120",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "その続きは言えなかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:121",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕は目を閉じる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:122",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "指先は、それがまるで義務であるかのように、静かにボタンを押した。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:123",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「リキ！　お母さんから連絡がきました！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:124",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "周期的に回るモジュール。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:125",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "合間に僕は空き地へと通った。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:126",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そのたびに出会うクドは、興奮で顔を紅潮させた笑顔だった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:127",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "山道を登る間に覚悟していたのに、後ろ手に隠した手がひきつる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:128",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "嘘をつくって決めたんだろう、直枝理樹！",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:129",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それなら嘘を突き通せ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:130",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドの笑顔で打ちのめされてちゃだめだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:131",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "平静を装って、けれど、心底驚いているように言葉を放つ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:132",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「連絡！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:133",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「連絡って、モジュールからなにかメッセージがきたの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:134",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「はい！　『通信を確認した』と！　これでリエントリーの角度修正が可能になります！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:135",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「すごい、よかったね、クドっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:136",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ざり、と何かが削れる音が聞こえた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:137",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ほんとにすごい！　やっぱりやるだけやってみるもんだね！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:138",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クドのメッセージは届いて役に立ったんだよ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:139",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "びしり、と薄い膜にひびが入る音がする。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:140",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「いえ、その…私たちのメッセージが届いたかどうかはわかりません」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:141",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「けれど、ミール２モジュールの通信が回復したことがわかっただけでもよかったです…！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:142",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「氷室さん発案の＜Icarus＞がばっちりだったってことです！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:143",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「う、うん…そうだね！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:144",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クドもがんばったよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:145",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「いえ、リキが私を支えてくれたからです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:146",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「そういえば氷室さんにお礼の報告をしたんですけど、お返事がないんです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:147",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「えっと…きっと氷室さんもシステムの調整で忙しいんだよ。必死なんじゃないかな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:148",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ひとつ嘘をつけば、嘘の数がどんどん増える。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:149",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "止めることはできない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:150",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「そうですかー…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:151",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "考え込むクドに、提案する。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:152",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…氷室さんには僕から伝えておくよ。クドはモニタをきちんと確認してて」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:153",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いつおかあさんから通信があるかわからないんだから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:154",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「そ、そうですね！　わかりました！　リキ、ありがとうございますっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:155",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "｜送受信装置《テレメトリ》の元に走って戻るクド…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:156",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…クドが笑っている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:157",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "あんなに憔悴しきっていたクドの笑顔。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:158",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そんなクドの笑顔を前にして、僕も自然と笑みを浮かべていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:159",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "何か大事な物を削りながら…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:160",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "偽りの時間に絡まれながら…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:161",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それでも、今笑顔を取り戻したクドを見て…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:162",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕は偽りの笑顔を浮かべる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:163",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "違う…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:164",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…本心なんだ…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:165",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕は今、心の底から笑顔なんだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:166",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そう──[cut]強く強く言い聞かせた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:167",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そう──強く[cut]強く言い聞かせた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:168",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そう──強く強く言い聞かせた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:169",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "手元に置いたデジタル時計が、日付が変わったことを知らせる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:170",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドはどんな気持ちで短文を見ているだろうか。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:171",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "想像してみた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:172",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "あの笑顔…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:173",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "おかあさんからのメッセージだと信じて疑わない純真なまなざし。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:174",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "（…ひょっとして…残酷すぎるんじゃないだろうか…）",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:175",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "いつか遠い未来に、真実をクドが知ったとしても、謝る必要なんかないはずだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:176",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "人を癒す嘘がある。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:177",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "信じていない言葉でも、ひとを動かすことだってできる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:178",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "空々しい嘘が満ちる世界。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:179",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕は、そのたくさんいる世界中の嘘つきと同じことをしているだけだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:180",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "（…ひどい選択だ…）",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:181",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そんなのは今更だ！",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:182",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "首を振って思考を追い出す。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:183",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "今日も、交信を求める英文を送信する。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:184",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "何かなりたいものがあったはずだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:185",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕は誰かにそう訴えていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:186",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "やりたいことがある。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:187",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "『なれるといいね』",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:188",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "がんばりなさい、とその誰かは僕に言ってくれた気がする…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:189",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…っ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:190",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "はっと顔を上げる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:191",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "校舎の窓からは朝日が差し込んでいた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:192",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "どうも眠ってしまっていたらしい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:193",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "慌ててスケジュールデータを調べた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:194",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…よかった…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:195",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "デジタル時計と見比べる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:196",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "眠りに落ちていたのはほんの数十分のことだったようだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:197",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "モジュールが次に接近する時間にはまだ余裕がある…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:198",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "（今のうちにお腹に何か入れておこう…）",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:199",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "部室はしん、と静まり返っていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:200",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "冷蔵庫を開ける。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:201",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…なにもないや…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:202",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "仕方なくお湯を沸かし、カップラーメンを食べた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:203",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…まずいな、これ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:204",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "夏休みに入る前は気に入っていた味だったのに。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:205",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クドの作ってくれたご飯に慣れすぎてたのかな、僕…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:206",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それはただの炭水化物の塊でしかなかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:207",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "あまりにまずくて舌に苦い。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:208",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「……」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:209",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "半分も食べないうちに、箸が動かなくなった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:210",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "食欲が却って減ってしまった感じだ…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:211",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "食べ残りをごみ箱に捨てた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:212",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "誰もいないベンチにからだを預ける。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:213",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "見上げた空は雲があるけれど青空だった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:214",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "このずっと上に、ひとり取り残されたひとがいる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:215",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そのひとが助かる可能性はない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:216",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "世界中が手段を模索していることだろう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:217",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "でも、ラジオでは生存は絶望的だろう、と告げていた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:218",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ヴァウ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:219",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "グラウンドへやってきた僕を迎えたのはヴェルカだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:220",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…ご主人さまはいるの、ヴェルカ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:221",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ヴァー。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:222",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そっか。いないのか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:223",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕にはヴェルカの言っていることはわからないけれど。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:224",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "なんとなく『いないよ』と言われた気がした。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:225",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ストレルカはまだ治療中だよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:226",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ヴァウヴァウ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:227",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ん…早く治るといいね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:228",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ヴァ～。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:229",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "くるくるとヴェルカは僕の周りを回る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:230",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ヴァウヴァウ！",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:231",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:232",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ヴ～…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:233",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「怒ってるのかな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:234",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ヴェルカは鼻のあたりに皺を寄せてうなっている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:235",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ちらりと見える白い犬歯からすると、やっぱり怒っているのかもしれない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:236",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "視界の隅を、白いものが横切る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:237",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:238",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "白衣を着た氷室さんだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:239",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「氷室さん！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:240",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕が声を掛けると彼女は立ち止まった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:241",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「…ひどい顔ね、直枝くん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:242",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ひとのこと言えませんよ、あなたも」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:243",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そうかもね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:244",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんが片手に持っているのは小さな鞄だった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:245",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…どこか行くんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:246",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「うん。病院へ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:247",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…病院…？　どこか悪いんですか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:248",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「実は病気持ちなのよ、私は」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:249",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「死ぬほどじゃないけどね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:250",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…そんな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:251",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「クドに黙って行くんですか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:252",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そうなるわね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:253",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんは髪の毛をかきあげて、どこか遠いところを見るような目をした。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:254",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あの子が故郷を出たときも、私に何も言わなかったから…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:255",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「これでおあいこね…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:256",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「……氷室さん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:257",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ごめんね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:258",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「どうして謝るんです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:259",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ここまで引っかき回しておいて…今更ではあるんだけど…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:260",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「やっぱり謝っておこうと思うの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:261",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ごめんなさい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:262",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "深々と、年上のそのひとは頭を下げた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:263",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「結末を見る勇気がないの、私は」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:264",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「偉そうなことを言って、その程度なんだわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:265",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「リャーチカに説教する資格なんて本当はないのに…ひどい先輩もいたものね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:266",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "くっく、と自虐的に氷室さんは笑った。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:267",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「直枝くん、あなたがよければだけど、あの子に伝えて欲しいの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:268",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…何を、です？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:269",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「楽しかったって」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:270",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…え？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:271",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「私もひとりだったの。故郷の学校から退学勧告をくらってからはね、ずっとひとりだった」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:272",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「居場所がなかったのよ。私の父も母も亡くなっていたし…親戚は縁遠かったわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:273",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「保護者だったひとは…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:274",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんは空を見上げた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:275",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「保護者…って、もしかして…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:276",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「言わなくていいわ、直枝くん。もう終わってしまうことだし…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:277",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そんなひとりの私はね、きっとこの夏を忘れない」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:278",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「本当に楽しかった、って…そう伝えてくれない？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:279",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…氷室さんが直に言ってあげたほうがいいと…思います」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:280",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「言ったでしょ、資格がないって」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:281",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "うっすらと氷室さんは笑った。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:282",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「じゃ、さようなら」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:283",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「もう二度と会うことはないだろうけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:284",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それだけ言って氷室さんは歩き出した。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:285",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「そうだ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:286",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "不意に氷室さんは立ち止まった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:287",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…なんです？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:288",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「もう会うことはないだろうから…教えてあげる」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:289",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ざぁ、と風が吹いた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:290",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぱたぱたと白衣の裾が揺れる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:291",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドのマントとは違って、それは緩やかに翻ったりはしなかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:292",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "地面に縛られたかのように、小さく揺れるだけだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:293",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「家族しか教えない名前」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:294",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「私はリャーチカの姉でいようと思っていた」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:295",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あのひともそう願い望んでくれたし、あの子も私を慕ってくれた」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:296",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「あの子の家族みたいなものに…なりたかったな」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:297",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "もうなれないけど、と氷室さんは呟く。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:298",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…なれますよ。いや、なっていた」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:299",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あなたはクドのことをよく知ってた。きっと僕以上に」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:300",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「立ち止まってしまうクドを引っかき回し、突き動かし、そして飛ぶために背を押しに来たんだ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:301",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そこまで他人のためにできるひとは少ない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:302",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "家族になろうとまでしたその想いは、消えようとしている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:303",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「もうなれないのよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:304",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんは繰り返す。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:305",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「私自身があの子にふさわしくないとそう結論づけた」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:306",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ただ、それだけ。でもね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:307",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「その代わりに直枝くん。あなたに教えておくわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:308",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「代償行為のつもりですか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:309",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「それぐらいは許してよ。もう二度と会えないんだから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:310",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「氷室さん…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:311",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「私の名前」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:312",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「憂希はね、いつか日本に帰ったときのためにって、父がつけてくれた名前」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:313",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「生まれた国では――」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:314",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「――『アルビナ』って呼ばれてた」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:315",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「アルビナ・セルゲイエヴナ・コロリョワ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:316",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「飛べないアルビナ。白子のアルビナ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:317",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…どういう意味です、それは…？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:318",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「べつに意味なんてないのよ、もう」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:319",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「私の選択肢はもう潰れてしまって…その先はないから」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:320",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「全ての意味は喪失してしまってる」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:321",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「だからこれは八つ当たり。愚痴みたいなもの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:322",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「私は飛べなくて、飛べないままで、消えていく」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:323",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「でもね、直枝くん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:324",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「ここに来てよかった」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:325",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「リャーチカと話せて良かった」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:326",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「他の人たちにも、どうかよろしくと、伝えてほしい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:327",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「Прощай（さようなら）」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:328",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それだけ口にすると、氷室さんは歩き出した。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:329",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "有無を言わせず、声を掛ける隙すら見せず。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:330",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ヴァウ！",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:331",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ヴェルカが吠えても、氷室さんは振り返りもしなかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:332",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "[center]『電池と酸素の残量は…』[/center]",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:333",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "[center]『交信求む』[/center]",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:334",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ダミーデータを送信。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:335",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ボタンを押すときに心はざわめかなくなった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:336",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんも消えたこの学校で、僕はただひとりクドと切れそうなやりとりをしている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:337",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "モニタにはクドからのメッセージが表示されている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:338",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "[center]『おかあさん、聞こえていますか』[/center]",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:339",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "[center]『見えていますか』[/center]",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:340",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "[center]『伝わっていますか』[/center]",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:341",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "[center]『だいじょうぶですか』[/center]",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:342",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "[center]『さむくないですか』[/center]",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:343",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "[center]『苦しくないですか』[/center]",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:344",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "でも、クドのメッセージを見るたびに、心が悲鳴を上げる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:345",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "だって、それは昔の僕が両親に投げかけたのと同じせりふだったから。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:346",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "返ってくることのない言葉を、それでも無駄だとわかっていても投げ続けた僕の言葉と同じだったから。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:347",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…っ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:348",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "心が、からだが、そのメッセージを見たくなくて拒否する。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:349",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "モニタを見ているだけで、だらだらと冷や汗が流れて苦しかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:350",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぽろぽろと零れる塩辛いものはなんだろう？",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:351",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "薄いかさぶたの張った傷跡に、塩をすり込まれるような感覚。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:352",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "（僕は…）",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:353",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "何をしているんだろう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:354",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドを救うためだったはずなのに…僕のほうが潰れそうだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:355",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "深く、沈み込みそうな…ねむけが…する。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:356",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「っ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:357",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぎりぎりと歯を噛む。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:358",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "唇を切ったのか、舌の上にのるのは血の味。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:359",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…だめだ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:360",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "視界が…黒く…しずむ…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:361",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "『一年に一回だけ嘘つきさんになっていい、とします』",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:362",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "『一回嘘つきさんになったら…あとはほんとのことを話さなくちゃいけないのです』",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:363",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…ごめん、クド。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:364",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "嘘つきさんになるのはとても辛いよ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:365",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "自分で選んだことなのに…すごく苦しいよ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:366",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それにとてもとても悲しい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:367",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "こんな想いをするんだったら、嘘なんかつかなきゃ良かった…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:368",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぴ、ぴ、ぴ…",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:369",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "電子音で目が覚めた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:370",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「う…あ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:371",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "世界からまるで色が抜けているようだ…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:372",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "コールタールの海に沈められたかのようにからだが重たい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:373",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "目の前のモニターを文字が流れる…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:374",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "眩しい文字が…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:375",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕の目を焼くような白い文字がモニターを流れる…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:376",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「う…う…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:377",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぶるぶるとこぶしが震えた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:378",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "どうしてだろう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:379",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕は、僕は――。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:380",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うああぁぁぁぁーーーーーーーーーーっ！！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:381",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "自分でも気がつかずに、絶叫していた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:382",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「…っ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:383",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "唇を噛みしめながら、震えた指で、祈りながら送信ボタンを押す。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:384",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "押すたびに、数分のタイムラグ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:385",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "無反応。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:386",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "　無反応。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:387",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "　　無反応。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:388",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "虚しく空電だけが飛び交う。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:389",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そのときだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:390",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…ねぇ、クド。どうして届くって信じられるのさ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:391",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "リキの声が背後から聞こえた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:392",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「信じてないよね。ほんとうは、届くなんて信じてないよね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:393",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "聞こえたリキの声は、ずいぶん久しぶりに感じた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:394",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ほんの少し前までずっと聞いていたのに。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:395",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「…もう嘘つきさんにはなれません…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:396",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…クド」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:397",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「リキに訊ねられたとき…嘘をつきました」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:398",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「ほんとは…諦めかけてました…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:399",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「だめなんだって…そう思ってました」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:400",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「だから私」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:401",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「もうほんとうのことしか、言えないんです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:402",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「もう一度同じことを訊かれたら…私はこう答えます」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:403",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「届くって、必ず届くって、私は信じています」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:404",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それは、ほんとうのことだろうか。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:405",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "だって、今押したメッセージはどこへ向かっている？",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:406",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "｜送受信装置《テレメトリ》は沈黙したままだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:407",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "返事は、まだ来ない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:408",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「…私は…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:409",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "情けない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:410",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ほんとうに情けない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:411",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ボタンをただ押すだけなのに、それが怖くて、こわくて、でも、押すことしかできない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:412",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "（あきらめたくない）",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:413",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "（私にしかできないことがあるはずだって、そう信じてる）",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:414",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "もう嘘はつけないから、だからほんとうに信じているんだ、私は。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:415",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "雨が降り続く…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:416",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "空き地で目に入ったのはクドのちいさな後ろ姿。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:417",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "濡れた地面に座り込んで、それでもあの機械と向き合っている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:418",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "届かない叫び声を、あげ続けることに意味なんかない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:419",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "無駄なんだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:420",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんだって言ってたじゃないか。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:421",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "『広い海の中でひとりメガホン持って呼びかけようとする行為』",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:422",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "砂漠に落ちた真珠を探し出すようなものだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:423",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "星の王子様だってどこに降りたかわかりゃしない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:424",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "しかたがない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:425",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "どんなことでも…何かを得るためには、犠牲がいつも求められる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:426",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "片道切符で宇宙に打ち上げられた犬たちのように。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:427",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "――どうして私はクドリャフカ、と名付けられたのでしょうか。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:428",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドの口にしたいつかの疑問が脳裏によぎる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:429",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "還ってこなかった子の名前をつけたひとが、帰還できないまま消えてしまいそうになっている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:430",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "偉そうなことを言って、僕は誰も救えていない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:431",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "小さな智恵を振り回して、それで何か成し得るのだろうか？",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:432",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "みんな慰めてくれるだろうか。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:433",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それでもいい、と。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:434",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕とクドのそばには答えを教えてくれるひとはいなかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:435",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そして、僕とクドは初めて、お互いの答えがすれ違った。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:436",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "だから今の僕には、クドのちいさな背中を眺めていることしかできなかったんだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:437",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドの手元のモニタ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:438",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "その画面に、ゼロが並んでいる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:439",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "軌道変更限界時間。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:440",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ティ・マイナス・ゼロゼロゼロゼロゼロ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:441",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "その数字が目に入った途端。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:442",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕の視界は全て真っ黒く塗りつぶされた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:443",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ざざっ…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:444",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ノイズが混じったラジオがニュースを告げている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:445",
+      "speaker_original": "ラジオニュース",
+      "speaker_translation": "",
+      "original": "「…北米航空宇宙防衛司令部は、ミール２モジュールの大気圏突入を確認したと発表しました」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:446",
+      "speaker_original": "ラジオニュース",
+      "speaker_translation": "",
+      "original": "「数日中に、地球大気との摩擦により減速、モジュールは燃え尽きる見込みです…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:447",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぴー…ざざっ…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:448",
+      "speaker_original": "ラジオニュース",
+      "speaker_translation": "",
+      "original": "「…なおＴＡＳＡは………カヤ飛行士の死亡と２階級特進の発表を…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:449",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ざざっ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:450",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ラジオは、それきり沈黙した。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:451",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "――僕は弱かった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:452",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "多くのひとがそうであるように…弱いままだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:453",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "大切な周りの人たちに、どんな顔をしたらいいのだろう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:454",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "偉そうなことを言って、迷惑を掛けただけではないのか。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:455",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "もっとやれることがあったんじゃないのか。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:456",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "（…それとも、僕は、やっぱり…）",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:457",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "もっと違う『何か』が無ければ強くなれなかったのだろうか…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:458",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "誰かから手を引かれないと僕は強さを得ることはできなかったのだろうか…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:459",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そうじゃないと誰かに言って欲しかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:460",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "（…いや、違う。僕は…）",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:461",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "（『そうじゃない』、と僕の言葉で世界に向けて言わなければならなかったんだ…）",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:462",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕はどこで間違えたのだろう――？",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:463",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "その疑問は、もう解かれることはない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:464",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕の意識はただ、黒くて深い暗やみの中で、問いかけることも出来ず――[cut]沈んだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:465",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕の意識はただ、黒くて深い暗やみの中で、問いかけることも出来ず――沈んだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    }
+  ]
+}

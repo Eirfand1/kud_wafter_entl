@@ -1,0 +1,3166 @@
+{
+  "format": 1,
+  "path": "PSP_GAME/USRDIR/SCR/seen7004.psb",
+  "source_sha256": "8fde032583830aaba6ea87197cd6c0064a0807b27e07abbdd657f4a2e64d8485",
+  "records": [
+    {
+      "line_id": 0,
+      "offset": 1902,
+      "byte_budget": 40,
+      "source": "「ねえ直枝くん、今ちょーっと時間ある？」",
+      "speaker_offset": 1949,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:0"
+    },
+    {
+      "line_id": 1,
+      "offset": 2005,
+      "byte_budget": 34,
+      "source": "「え？　あ、はい。大丈夫ですけど」",
+      "speaker_offset": 2046,
+      "speaker": "理樹",
+      "id": "seen7004:1"
+    },
+    {
+      "line_id": 2,
+      "offset": 2304,
+      "byte_budget": 68,
+      "source": "朝食をすませ、クドと部屋に戻ろうとしていると、部長に声をかけられた。",
+      "speaker_offset": 2379,
+      "speaker": "",
+      "id": "seen7004:2"
+    },
+    {
+      "line_id": 3,
+      "offset": 2421,
+      "byte_budget": 66,
+      "source": "「おはよう」という挨拶もなく声をかけられたので、少し驚いてしまう。",
+      "speaker_offset": 2494,
+      "speaker": "",
+      "id": "seen7004:3"
+    },
+    {
+      "line_id": 4,
+      "offset": 2783,
+      "byte_budget": 36,
+      "source": "「それじゃあちょーっとこっちに来て」",
+      "speaker_offset": 2826,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:4"
+    },
+    {
+      "line_id": 5,
+      "offset": 2882,
+      "byte_budget": 38,
+      "source": "なんだか部長も少し焦っているみたいだ。",
+      "speaker_offset": 2927,
+      "speaker": "",
+      "id": "seen7004:5"
+    },
+    {
+      "line_id": 6,
+      "offset": 3181,
+      "byte_budget": 16,
+      "source": "「なんだろうね」",
+      "speaker_offset": 3204,
+      "speaker": "理樹",
+      "id": "seen7004:6"
+    },
+    {
+      "line_id": 7,
+      "offset": 3497,
+      "byte_budget": 20,
+      "source": "「なんでしょうね？」",
+      "speaker_offset": 3524,
+      "speaker": "クド",
+      "id": "seen7004:7"
+    },
+    {
+      "line_id": 8,
+      "offset": 4168,
+      "byte_budget": 46,
+      "source": "とりあえず部長に付いて行き、中庭へと移動する。",
+      "speaker_offset": 4221,
+      "speaker": "",
+      "id": "seen7004:8"
+    },
+    {
+      "line_id": 9,
+      "offset": 4510,
+      "byte_budget": 26,
+      "source": "「今日って何か用事ある？」",
+      "speaker_offset": 4543,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:9"
+    },
+    {
+      "line_id": 10,
+      "offset": 4599,
+      "byte_budget": 58,
+      "source": "今日は確か、クドと椎菜ちゃんが遊ぶ約束をしているくらいだ。",
+      "speaker_offset": 4664,
+      "speaker": "",
+      "id": "seen7004:10"
+    },
+    {
+      "line_id": 11,
+      "offset": 4706,
+      "byte_budget": 46,
+      "source": "それも昼過ぎからだし、僕自体は約束していない。",
+      "speaker_offset": 4759,
+      "speaker": "",
+      "id": "seen7004:11"
+    },
+    {
+      "line_id": 12,
+      "offset": 4801,
+      "byte_budget": 32,
+      "source": "「はい、僕は特にありませんけど」",
+      "speaker_offset": 4840,
+      "speaker": "理樹",
+      "id": "seen7004:12"
+    },
+    {
+      "line_id": 13,
+      "offset": 5133,
+      "byte_budget": 58,
+      "source": "「じゃあさ、ちょっと手伝ってもらいたいことがあるんだけど」",
+      "speaker_offset": 5198,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:13"
+    },
+    {
+      "line_id": 14,
+      "offset": 5500,
+      "byte_budget": 22,
+      "source": "「お手伝い、ですか？」",
+      "speaker_offset": 5529,
+      "speaker": "クド",
+      "id": "seen7004:14"
+    },
+    {
+      "line_id": 15,
+      "offset": 5575,
+      "byte_budget": 90,
+      "source": "「別にいいですけど…二木さんやクドには言わないで、僕に声をかけるってことは力仕事ですか？」",
+      "speaker_offset": 5672,
+      "speaker": "理樹",
+      "id": "seen7004:15"
+    },
+    {
+      "line_id": 16,
+      "offset": 5965,
+      "byte_budget": 42,
+      "source": "「う…まあ、大した量じゃないから大丈夫よ」",
+      "speaker_offset": 6014,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:16"
+    },
+    {
+      "line_id": 17,
+      "offset": 6070,
+      "byte_budget": 22,
+      "source": "「どのくらいですか？」",
+      "speaker_offset": 6099,
+      "speaker": "理樹",
+      "id": "seen7004:17"
+    },
+    {
+      "line_id": 18,
+      "offset": 6392,
+      "byte_budget": 18,
+      "source": "「３０箱くらい？」",
+      "speaker_offset": 6417,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:18"
+    },
+    {
+      "line_id": 19,
+      "offset": 6720,
+      "byte_budget": 28,
+      "source": "「わふ！？　３０箱ですか！」",
+      "speaker_offset": 6755,
+      "speaker": "クド",
+      "id": "seen7004:19"
+    },
+    {
+      "line_id": 20,
+      "offset": 6801,
+      "byte_budget": 32,
+      "source": "「引越しレベルじゃないですか！」",
+      "speaker_offset": 6840,
+      "speaker": "理樹",
+      "id": "seen7004:20"
+    },
+    {
+      "line_id": 21,
+      "offset": 6886,
+      "byte_budget": 34,
+      "source": "僕一人でどうにかできる量じゃない。",
+      "speaker_offset": 6927,
+      "speaker": "",
+      "id": "seen7004:21"
+    },
+    {
+      "line_id": 22,
+      "offset": 7216,
+      "byte_budget": 30,
+      "source": "「手伝ってもらえないかしら？」",
+      "speaker_offset": 7253,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:22"
+    },
+    {
+      "line_id": 23,
+      "offset": 7309,
+      "byte_budget": 50,
+      "source": "「その量って、業者とか呼んだ方がよくないですか？」",
+      "speaker_offset": 7366,
+      "speaker": "理樹",
+      "id": "seen7004:23"
+    },
+    {
+      "line_id": 24,
+      "offset": 7659,
+      "byte_budget": 84,
+      "source": "「お金かかっちゃうし、他の人に頼もうにも私のミスでこうなっちゃったから頼みにくくて」",
+      "speaker_offset": 7750,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:24"
+    },
+    {
+      "line_id": 25,
+      "offset": 7806,
+      "byte_budget": 32,
+      "source": "じゃあどうして僕に頼むんだろう。",
+      "speaker_offset": 7845,
+      "speaker": "",
+      "id": "seen7004:25"
+    },
+    {
+      "line_id": 26,
+      "offset": 7887,
+      "byte_budget": 40,
+      "source": "「なにをしたらそんな量になるんですか？」",
+      "speaker_offset": 7934,
+      "speaker": "理樹",
+      "id": "seen7004:26"
+    },
+    {
+      "line_id": 27,
+      "offset": 8227,
+      "byte_budget": 72,
+      "source": "「家庭科部で使おうと思ってたコンニャクを、一桁間違えて発注しちゃってね」",
+      "speaker_offset": 8306,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:27"
+    },
+    {
+      "line_id": 28,
+      "offset": 8609,
+      "byte_budget": 84,
+      "source": "「届いてみてびっくり、辺り一面見渡す限りのコンニャク！　コンニャク！　コンニャク！」",
+      "speaker_offset": 8700,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:28"
+    },
+    {
+      "line_id": 29,
+      "offset": 9003,
+      "byte_budget": 20,
+      "source": "「それは大変です！」",
+      "speaker_offset": 9030,
+      "speaker": "クド",
+      "id": "seen7004:29"
+    },
+    {
+      "line_id": 30,
+      "offset": 9323,
+      "byte_budget": 20,
+      "source": "「ええ、大変なのよ」",
+      "speaker_offset": 9350,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:30"
+    },
+    {
+      "line_id": 31,
+      "offset": 9653,
+      "byte_budget": 94,
+      "source": "「まあ幸い、学食の方でかなりの量を引き取ってくれることになったから、お金は平気だったんだけど」",
+      "speaker_offset": 9754,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:31"
+    },
+    {
+      "line_id": 32,
+      "offset": 9810,
+      "byte_budget": 32,
+      "source": "「学食に運ばなければいけないと」",
+      "speaker_offset": 9849,
+      "speaker": "理樹",
+      "id": "seen7004:32"
+    },
+    {
+      "line_id": 33,
+      "offset": 10142,
+      "byte_budget": 12,
+      "source": "「そゆこと」",
+      "speaker_offset": 10161,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:33"
+    },
+    {
+      "line_id": 34,
+      "offset": 10217,
+      "byte_budget": 42,
+      "source": "笑顔を向ける部長に、引きつった笑いで返す。",
+      "speaker_offset": 10266,
+      "speaker": "",
+      "id": "seen7004:34"
+    },
+    {
+      "line_id": 35,
+      "offset": 10308,
+      "byte_budget": 66,
+      "source": "さすがにその量はきついと思うし、僕があてにされる理由もわからない。",
+      "speaker_offset": 10381,
+      "speaker": "",
+      "id": "seen7004:35"
+    },
+    {
+      "line_id": 36,
+      "offset": 10423,
+      "byte_budget": 16,
+      "source": "「お断りします」",
+      "speaker_offset": 10446,
+      "speaker": "理樹",
+      "id": "seen7004:36"
+    },
+    {
+      "line_id": 37,
+      "offset": 10739,
+      "byte_budget": 22,
+      "source": "「やっぱりそうよねー」",
+      "speaker_offset": 10768,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:37"
+    },
+    {
+      "line_id": 38,
+      "offset": 11071,
+      "byte_budget": 44,
+      "source": "「でもね、直枝くんは断れない理由があるのよ」",
+      "speaker_offset": 11122,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:38"
+    },
+    {
+      "line_id": 39,
+      "offset": 11178,
+      "byte_budget": 16,
+      "source": "「なんですか？」",
+      "speaker_offset": 11201,
+      "speaker": "理樹",
+      "id": "seen7004:39"
+    },
+    {
+      "line_id": 40,
+      "offset": 11494,
+      "byte_budget": 36,
+      "source": "「家庭科部で使うって言ったわよね？」",
+      "speaker_offset": 11537,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:40"
+    },
+    {
+      "line_id": 41,
+      "offset": 11593,
+      "byte_budget": 18,
+      "source": "「言ってましたね」",
+      "speaker_offset": 11618,
+      "speaker": "理樹",
+      "id": "seen7004:41"
+    },
+    {
+      "line_id": 42,
+      "offset": 11911,
+      "byte_budget": 36,
+      "source": "「じゃあ運ばれた先はどこだと思う？」",
+      "speaker_offset": 11954,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:42"
+    },
+    {
+      "line_id": 43,
+      "offset": 12010,
+      "byte_budget": 22,
+      "source": "「…家庭科部室ですか」",
+      "speaker_offset": 12039,
+      "speaker": "理樹",
+      "id": "seen7004:43"
+    },
+    {
+      "line_id": 44,
+      "offset": 12332,
+      "byte_budget": 14,
+      "source": "「せいかーい」",
+      "speaker_offset": 12353,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:44"
+    },
+    {
+      "line_id": 45,
+      "offset": 12656,
+      "byte_budget": 74,
+      "source": "「で、家庭科部室って今、ある男子生徒が寝泊りしている事になってるじゃない」",
+      "speaker_offset": 12737,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:45"
+    },
+    {
+      "line_id": 46,
+      "offset": 12825,
+      "byte_budget": 84,
+      "source": "「その寝泊りしている部屋に足の踏み場もないほど荷物がある…でも全然どかそうとしない」",
+      "speaker_offset": 12916,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:46"
+    },
+    {
+      "line_id": 47,
+      "offset": 13219,
+      "byte_budget": 94,
+      "source": "「あれ？　もしかしてその男子生徒はここで泊まってないんじゃ？　じゃああいつはどこで寝泊りを？」",
+      "speaker_offset": 13320,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:47"
+    },
+    {
+      "line_id": 48,
+      "offset": 13623,
+      "byte_budget": 44,
+      "source": "「ってなことになったら、困るのは誰かしら？」",
+      "speaker_offset": 13674,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:48"
+    },
+    {
+      "line_id": 49,
+      "offset": 13730,
+      "byte_budget": 28,
+      "source": "…そんなのわかりきっている。",
+      "speaker_offset": 13765,
+      "speaker": "",
+      "id": "seen7004:49"
+    },
+    {
+      "line_id": 50,
+      "offset": 13807,
+      "byte_budget": 12,
+      "source": "「僕です…」",
+      "speaker_offset": 13826,
+      "speaker": "理樹",
+      "id": "seen7004:50"
+    },
+    {
+      "line_id": 51,
+      "offset": 14119,
+      "byte_budget": 36,
+      "source": "「じゃあ、快く手伝ってくれる人は？」",
+      "speaker_offset": 14162,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:51"
+    },
+    {
+      "line_id": 52,
+      "offset": 14218,
+      "byte_budget": 12,
+      "source": "「…僕です」",
+      "speaker_offset": 14237,
+      "speaker": "理樹",
+      "id": "seen7004:52"
+    },
+    {
+      "line_id": 53,
+      "offset": 14283,
+      "byte_budget": 54,
+      "source": "他に人には頼めないのに、僕に頼んだのはこういうわけか。",
+      "speaker_offset": 14344,
+      "speaker": "",
+      "id": "seen7004:53"
+    },
+    {
+      "line_id": 54,
+      "offset": 14633,
+      "byte_budget": 32,
+      "source": "「うんうん、ありがとう直枝くん」",
+      "speaker_offset": 14672,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:54"
+    },
+    {
+      "line_id": 55,
+      "offset": 14760,
+      "byte_budget": 36,
+      "source": "「お礼にコンニャク一パックあげるわ」",
+      "speaker_offset": 14803,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:55"
+    },
+    {
+      "line_id": 56,
+      "offset": 14859,
+      "byte_budget": 24,
+      "source": "「いりませんよそんなの」",
+      "speaker_offset": 14890,
+      "speaker": "理樹",
+      "id": "seen7004:56"
+    },
+    {
+      "line_id": 57,
+      "offset": 15182,
+      "byte_budget": 66,
+      "source": "「コンニャクは食物繊維も豊富ですし、そんなこといっては失礼ですよ」",
+      "speaker_offset": 15255,
+      "speaker": "クド",
+      "id": "seen7004:57"
+    },
+    {
+      "line_id": 58,
+      "offset": 15301,
+      "byte_budget": 28,
+      "source": "それはそうかもしれないけど。",
+      "speaker_offset": 15336,
+      "speaker": "",
+      "id": "seen7004:58"
+    },
+    {
+      "line_id": 59,
+      "offset": 15625,
+      "byte_budget": 48,
+      "source": "「とりあえず、コンニャクの方に行きましょうか？」",
+      "speaker_offset": 15680,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:59"
+    },
+    {
+      "line_id": 60,
+      "offset": 15948,
+      "byte_budget": 40,
+      "source": "大きな溜息を吐き、僕とクドは部長に続く。",
+      "speaker_offset": 15995,
+      "speaker": "",
+      "id": "seen7004:60"
+    },
+    {
+      "line_id": 61,
+      "offset": 16920,
+      "byte_budget": 28,
+      "source": "「わふー！　すごい量です！」",
+      "speaker_offset": 16955,
+      "speaker": "クド",
+      "id": "seen7004:61"
+    },
+    {
+      "line_id": 62,
+      "offset": 17001,
+      "byte_budget": 42,
+      "source": "「これいっぱいにコンニャクが入ってるのか」",
+      "speaker_offset": 17050,
+      "speaker": "理樹",
+      "id": "seen7004:62"
+    },
+    {
+      "line_id": 63,
+      "offset": 17308,
+      "byte_budget": 88,
+      "source": "もはや、家庭科部室はコンニャクで埋め尽くされ、出るのも入るのも苦労するようになっている。",
+      "speaker_offset": 17403,
+      "speaker": "",
+      "id": "seen7004:63"
+    },
+    {
+      "line_id": 64,
+      "offset": 17445,
+      "byte_budget": 18,
+      "source": "「運びきれるかな」",
+      "speaker_offset": 17470,
+      "speaker": "理樹",
+      "id": "seen7004:64"
+    },
+    {
+      "line_id": 65,
+      "offset": 17763,
+      "byte_budget": 106,
+      "source": "「大丈夫よ。直枝くんはいつも井ノ原くんと一緒にいるんだから、知らず知らすのうちに筋肉が鍛えられてるはずよ」",
+      "speaker_offset": 17876,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:65"
+    },
+    {
+      "line_id": 66,
+      "offset": 17932,
+      "byte_budget": 24,
+      "source": "「どういう理屈ですか？」",
+      "speaker_offset": 17963,
+      "speaker": "理樹",
+      "id": "seen7004:66"
+    },
+    {
+      "line_id": 67,
+      "offset": 18256,
+      "byte_budget": 84,
+      "source": "「よくあるじゃない。主人公の修行に付き合ってた脇キャラが、急に戦うことになった時に」",
+      "speaker_offset": 18347,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:67"
+    },
+    {
+      "line_id": 68,
+      "offset": 18650,
+      "byte_budget": 88,
+      "source": "「見える！　あいつに比べて全然遅い！　そうか、あいつと一緒にいるうちに目が慣れたんだ！」",
+      "speaker_offset": 18745,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:68"
+    },
+    {
+      "line_id": 69,
+      "offset": 19048,
+      "byte_budget": 40,
+      "source": "「みたいな感じで強くなってるってことが」",
+      "speaker_offset": 19095,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:69"
+    },
+    {
+      "line_id": 70,
+      "offset": 19151,
+      "byte_budget": 36,
+      "source": "「筋肉に関しては別だと思いますけど」",
+      "speaker_offset": 19194,
+      "speaker": "理樹",
+      "id": "seen7004:70"
+    },
+    {
+      "line_id": 71,
+      "offset": 19240,
+      "byte_budget": 50,
+      "source": "「それに、僕は真人の影響を受けてないと思いますよ」",
+      "speaker_offset": 19297,
+      "speaker": "理樹",
+      "id": "seen7004:71"
+    },
+    {
+      "line_id": 72,
+      "offset": 19343,
+      "byte_budget": 26,
+      "source": "あれだけ一日中筋肉なんだ。",
+      "speaker_offset": 19376,
+      "speaker": "",
+      "id": "seen7004:72"
+    },
+    {
+      "line_id": 73,
+      "offset": 19418,
+      "byte_budget": 66,
+      "source": "影響を受けてるんだったら、僕だってそこそこの筋肉を持っているはず。",
+      "speaker_offset": 19491,
+      "speaker": "",
+      "id": "seen7004:73"
+    },
+    {
+      "line_id": 74,
+      "offset": 19533,
+      "byte_budget": 22,
+      "source": "でもそんな様子は無い。",
+      "speaker_offset": 19562,
+      "speaker": "",
+      "id": "seen7004:74"
+    },
+    {
+      "line_id": 75,
+      "offset": 19851,
+      "byte_budget": 58,
+      "source": "「大丈夫！　きっと直枝くんにも隠された筋肉があるはずよ！」",
+      "speaker_offset": 19916,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:75"
+    },
+    {
+      "line_id": 76,
+      "offset": 19972,
+      "byte_budget": 24,
+      "source": "「ないですよ、そんなの」",
+      "speaker_offset": 20003,
+      "speaker": "理樹",
+      "id": "seen7004:76"
+    },
+    {
+      "line_id": 77,
+      "offset": 20298,
+      "byte_budget": 64,
+      "source": "「リキに隠されたキンニク、いんなーまっするが今開花するのです！」",
+      "speaker_offset": 20369,
+      "speaker": "クド",
+      "id": "seen7004:77"
+    },
+    {
+      "line_id": 78,
+      "offset": 20415,
+      "byte_budget": 14,
+      "source": "「しないよ！」",
+      "speaker_offset": 20436,
+      "speaker": "理樹",
+      "id": "seen7004:78"
+    },
+    {
+      "line_id": 79,
+      "offset": 20729,
+      "byte_budget": 16,
+      "source": "「しましょうよ」",
+      "speaker_offset": 20752,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:79"
+    },
+    {
+      "line_id": 80,
+      "offset": 20808,
+      "byte_budget": 46,
+      "source": "「やろうと思ってできるもんじゃありませんって」",
+      "speaker_offset": 20861,
+      "speaker": "理樹",
+      "id": "seen7004:80"
+    },
+    {
+      "line_id": 81,
+      "offset": 20907,
+      "byte_budget": 62,
+      "source": "「それに、インナーマッスルは筋肉を隠してあるって事じゃないし」",
+      "speaker_offset": 20976,
+      "speaker": "理樹",
+      "id": "seen7004:81"
+    },
+    {
+      "line_id": 82,
+      "offset": 21269,
+      "byte_budget": 26,
+      "source": "「わふ？　そうなのですか」",
+      "speaker_offset": 21302,
+      "speaker": "クド",
+      "id": "seen7004:82"
+    },
+    {
+      "line_id": 83,
+      "offset": 21348,
+      "byte_budget": 76,
+      "source": "「インナーマッスルは体の内側にある筋肉で、深層筋なんて呼ばれ方もしてるんだ」",
+      "speaker_offset": 21431,
+      "speaker": "理樹",
+      "id": "seen7004:83"
+    },
+    {
+      "line_id": 84,
+      "offset": 21477,
+      "byte_budget": 68,
+      "source": "「ちなみに、真人のように目に見える場所につく筋肉はアウターマッスル」",
+      "speaker_offset": 21552,
+      "speaker": "理樹",
+      "id": "seen7004:84"
+    },
+    {
+      "line_id": 85,
+      "offset": 21598,
+      "byte_budget": 100,
+      "source": "「インナーマッスルはアウターマッスルに比べて鍛えにくいから大変だけど、間接の動きを助けたりするんだ」",
+      "speaker_offset": 21705,
+      "speaker": "理樹",
+      "id": "seen7004:85"
+    },
+    {
+      "line_id": 86,
+      "offset": 21751,
+      "byte_budget": 64,
+      "source": "「基礎代謝が上がるから最近はダイエットなんかでも注目されてて…」",
+      "speaker_offset": 21822,
+      "speaker": "理樹",
+      "id": "seen7004:86"
+    },
+    {
+      "line_id": 87,
+      "offset": 22115,
+      "byte_budget": 20,
+      "source": "「あー…直枝くん？」",
+      "speaker_offset": 22142,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:87"
+    },
+    {
+      "line_id": 88,
+      "offset": 22198,
+      "byte_budget": 22,
+      "source": "「はい、なんですか？」",
+      "speaker_offset": 22227,
+      "speaker": "理樹",
+      "id": "seen7004:88"
+    },
+    {
+      "line_id": 89,
+      "offset": 22305,
+      "byte_budget": 48,
+      "source": "「充～分、井ノ原君の影響を受けてると思うわよ…」",
+      "speaker_offset": 22360,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:89"
+    },
+    {
+      "line_id": 90,
+      "offset": 22664,
+      "byte_budget": 70,
+      "source": "「リキが、これほどまでにキンニクにぞーけーが深いとは思いませんでした」",
+      "speaker_offset": 22741,
+      "speaker": "クド",
+      "id": "seen7004:90"
+    },
+    {
+      "line_id": 91,
+      "offset": 22999,
+      "byte_budget": 6,
+      "source": "「…」",
+      "speaker_offset": 23012,
+      "speaker": "理樹",
+      "id": "seen7004:91"
+    },
+    {
+      "line_id": 92,
+      "offset": 23058,
+      "byte_budget": 10,
+      "source": "…本当だ。",
+      "speaker_offset": 23075,
+      "speaker": "",
+      "id": "seen7004:92"
+    },
+    {
+      "line_id": 93,
+      "offset": 23117,
+      "byte_budget": 62,
+      "source": "いつの間にこんなに筋肉について語れるようになってたんだ、僕は。",
+      "speaker_offset": 23186,
+      "speaker": "",
+      "id": "seen7004:93"
+    },
+    {
+      "line_id": 94,
+      "offset": 23228,
+      "byte_budget": 56,
+      "source": "知らぬ間に僕に筋肉知識を与えた、真人の筋肉おそるべしだ。",
+      "speaker_offset": 23291,
+      "speaker": "",
+      "id": "seen7004:94"
+    },
+    {
+      "line_id": 95,
+      "offset": 23365,
+      "byte_budget": 30,
+      "source": "「あ、いたいた。探しましたよ」",
+      "speaker_offset": 23402,
+      "speaker": "男子寮長",
+      "id": "seen7004:95"
+    },
+    {
+      "line_id": 96,
+      "offset": 23699,
+      "byte_budget": 12,
+      "source": "「ん、私？」",
+      "speaker_offset": 23718,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:96"
+    },
+    {
+      "line_id": 97,
+      "offset": 23986,
+      "byte_budget": 30,
+      "source": "男子寮長がこっちにやってくる。",
+      "speaker_offset": 24023,
+      "speaker": "",
+      "id": "seen7004:97"
+    },
+    {
+      "line_id": 98,
+      "offset": 24097,
+      "byte_budget": 32,
+      "source": "「はい。あとは直枝に用があって」",
+      "speaker_offset": 24136,
+      "speaker": "男子寮長",
+      "id": "seen7004:98"
+    },
+    {
+      "line_id": 99,
+      "offset": 24186,
+      "byte_budget": 10,
+      "source": "「僕も？」",
+      "speaker_offset": 24203,
+      "speaker": "理樹",
+      "id": "seen7004:99"
+    },
+    {
+      "line_id": 100,
+      "offset": 24249,
+      "byte_budget": 22,
+      "source": "部長と顔を見合わせる。",
+      "speaker_offset": 24278,
+      "speaker": "",
+      "id": "seen7004:100"
+    },
+    {
+      "line_id": 101,
+      "offset": 24320,
+      "byte_budget": 40,
+      "source": "僕と部長の二人に用事って、すごく珍しい。",
+      "speaker_offset": 24367,
+      "speaker": "",
+      "id": "seen7004:101"
+    },
+    {
+      "line_id": 102,
+      "offset": 24441,
+      "byte_budget": 58,
+      "source": "「実は、キモ試しをしようって話が出てるんです。それで――」",
+      "speaker_offset": 24506,
+      "speaker": "男子寮長",
+      "id": "seen7004:102"
+    },
+    {
+      "line_id": 103,
+      "offset": 24803,
+      "byte_budget": 32,
+      "source": "「いいんじゃない、面白そうだし」",
+      "speaker_offset": 24842,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:103"
+    },
+    {
+      "line_id": 104,
+      "offset": 25145,
+      "byte_budget": 16,
+      "source": "「即決です！？」",
+      "speaker_offset": 25168,
+      "speaker": "クド",
+      "id": "seen7004:104"
+    },
+    {
+      "line_id": 105,
+      "offset": 25426,
+      "byte_budget": 28,
+      "source": "「許可出すの早すぎません？」",
+      "speaker_offset": 25461,
+      "speaker": "理樹",
+      "id": "seen7004:105"
+    },
+    {
+      "line_id": 106,
+      "offset": 25507,
+      "byte_budget": 30,
+      "source": "話が最後まで終わってないのに。",
+      "speaker_offset": 25544,
+      "speaker": "",
+      "id": "seen7004:106"
+    },
+    {
+      "line_id": 107,
+      "offset": 25618,
+      "byte_budget": 90,
+      "source": "「それで、女子にも参加してもらいたいなって思って、寮のイベントにしようと思ってるんですよ」",
+      "speaker_offset": 25715,
+      "speaker": "男子寮長",
+      "id": "seen7004:107"
+    },
+    {
+      "line_id": 108,
+      "offset": 26012,
+      "byte_budget": 40,
+      "source": "「まあ、男子だけでやっても寂しいわよね」",
+      "speaker_offset": 26059,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:108"
+    },
+    {
+      "line_id": 109,
+      "offset": 26362,
+      "byte_budget": 54,
+      "source": "「男子が男子を脅かして男子がキャーキャー騒ぎまわる…」",
+      "speaker_offset": 26423,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:109"
+    },
+    {
+      "line_id": 110,
+      "offset": 26511,
+      "byte_budget": 10,
+      "source": "「………」",
+      "speaker_offset": 26528,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:110"
+    },
+    {
+      "line_id": 111,
+      "offset": 26831,
+      "byte_budget": 26,
+      "source": "「それはそれで面白そうね」",
+      "speaker_offset": 26864,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:111"
+    },
+    {
+      "line_id": 112,
+      "offset": 27132,
+      "byte_budget": 32,
+      "source": "「悪夢以外の何物でもないですよ」",
+      "speaker_offset": 27171,
+      "speaker": "理樹",
+      "id": "seen7004:112"
+    },
+    {
+      "line_id": 113,
+      "offset": 27249,
+      "byte_budget": 108,
+      "source": "「だけど、女子を誘おうにも女子寮長がああじゃないですか。許可してくれるように、誰か説得してくれないものかと」",
+      "speaker_offset": 27364,
+      "speaker": "男子寮長",
+      "id": "seen7004:113"
+    },
+    {
+      "line_id": 114,
+      "offset": 27661,
+      "byte_budget": 40,
+      "source": "「それで私にお鉢が回ってきたってわけね」",
+      "speaker_offset": 27708,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:114"
+    },
+    {
+      "line_id": 115,
+      "offset": 27796,
+      "byte_budget": 42,
+      "source": "「ええ、それに直枝も仲が良さそうですから」",
+      "speaker_offset": 27845,
+      "speaker": "男子寮長",
+      "id": "seen7004:115"
+    },
+    {
+      "line_id": 116,
+      "offset": 28107,
+      "byte_budget": 68,
+      "source": "「うーん…悪くはないけど。僕や部長が言ったら逆効果になりそうな気も」",
+      "speaker_offset": 28182,
+      "speaker": "理樹",
+      "id": "seen7004:116"
+    },
+    {
+      "line_id": 117,
+      "offset": 28260,
+      "byte_budget": 34,
+      "source": "「そんなこと言わないで、頼むよ！」",
+      "speaker_offset": 28301,
+      "speaker": "男子寮長",
+      "id": "seen7004:117"
+    },
+    {
+      "line_id": 118,
+      "offset": 28351,
+      "byte_budget": 40,
+      "source": "うーん、二木さんをどう説得するかだなぁ。",
+      "speaker_offset": 28398,
+      "speaker": "",
+      "id": "seen7004:118"
+    },
+    {
+      "line_id": 119,
+      "offset": 28655,
+      "byte_budget": 42,
+      "source": "部長もあごに手を当てて、何かを考えている。",
+      "speaker_offset": 28704,
+      "speaker": "",
+      "id": "seen7004:119"
+    },
+    {
+      "line_id": 120,
+      "offset": 28961,
+      "byte_budget": 44,
+      "source": "と、ひらめいたようににっこりと笑顔になった。",
+      "speaker_offset": 29012,
+      "speaker": "",
+      "id": "seen7004:120"
+    },
+    {
+      "line_id": 121,
+      "offset": 29301,
+      "byte_budget": 66,
+      "source": "「にゅっふっふ。その代わりと言ってはなんなんだけど、条件があるの」",
+      "speaker_offset": 29374,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:121"
+    },
+    {
+      "line_id": 122,
+      "offset": 29462,
+      "byte_budget": 16,
+      "source": "「なんですか？」",
+      "speaker_offset": 29485,
+      "speaker": "男子寮長",
+      "id": "seen7004:122"
+    },
+    {
+      "line_id": 123,
+      "offset": 29750,
+      "byte_budget": 30,
+      "source": "部長が笑顔を男子寮長に向けた。",
+      "speaker_offset": 29787,
+      "speaker": "",
+      "id": "seen7004:123"
+    },
+    {
+      "line_id": 124,
+      "offset": 29861,
+      "byte_budget": 34,
+      "source": "「かなちゃんの交渉は任せておいて」",
+      "speaker_offset": 29902,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:124"
+    },
+    {
+      "line_id": 125,
+      "offset": 29990,
+      "byte_budget": 16,
+      "source": "「本当ですか！」",
+      "speaker_offset": 30013,
+      "speaker": "男子寮長",
+      "id": "seen7004:125"
+    },
+    {
+      "line_id": 126,
+      "offset": 30310,
+      "byte_budget": 56,
+      "source": "「その代わり、このコンニャクを学食まで運んでもらえる？」",
+      "speaker_offset": 30373,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:126"
+    },
+    {
+      "line_id": 127,
+      "offset": 30429,
+      "byte_budget": 8,
+      "source": "「え？」",
+      "speaker_offset": 30444,
+      "speaker": "理樹",
+      "id": "seen7004:127"
+    },
+    {
+      "line_id": 128,
+      "offset": 30522,
+      "byte_budget": 50,
+      "source": "「実はとんでもない量あって、手が足りなかったのよ」",
+      "speaker_offset": 30579,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:128"
+    },
+    {
+      "line_id": 129,
+      "offset": 30635,
+      "byte_budget": 50,
+      "source": "「賢いと言っていいのか、ずるいと言っていいのか…」",
+      "speaker_offset": 30692,
+      "speaker": "理樹",
+      "id": "seen7004:129"
+    },
+    {
+      "line_id": 130,
+      "offset": 30985,
+      "byte_budget": 54,
+      "source": "「直枝くん。仏の嘘は方便、武将の嘘は武略というのよ？」",
+      "speaker_offset": 31046,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:130"
+    },
+    {
+      "line_id": 131,
+      "offset": 31102,
+      "byte_budget": 40,
+      "source": "「部長はどっちでもないじゃないですか？」",
+      "speaker_offset": 31149,
+      "speaker": "理樹",
+      "id": "seen7004:131"
+    },
+    {
+      "line_id": 132,
+      "offset": 31195,
+      "byte_budget": 42,
+      "source": "でもとりあえず、目先の問題は片付きそうだ。",
+      "speaker_offset": 31244,
+      "speaker": "",
+      "id": "seen7004:132"
+    },
+    {
+      "line_id": 133,
+      "offset": 31318,
+      "byte_budget": 88,
+      "source": "「任せてください！　女子が参加することの引き換えだったら、寮の男子全員が手伝いますよ！」",
+      "speaker_offset": 31413,
+      "speaker": "男子寮長",
+      "id": "seen7004:133"
+    },
+    {
+      "line_id": 134,
+      "offset": 31710,
+      "byte_budget": 32,
+      "source": "「それじゃあ、こっちは任せるわ」",
+      "speaker_offset": 31749,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:134"
+    },
+    {
+      "line_id": 135,
+      "offset": 31837,
+      "byte_budget": 46,
+      "source": "「ええ、それじゃあ女子参加の方はお任せします」",
+      "speaker_offset": 31890,
+      "speaker": "男子寮長",
+      "id": "seen7004:135"
+    },
+    {
+      "line_id": 136,
+      "offset": 31940,
+      "byte_budget": 46,
+      "source": "そういうと、意気揚々に男子寮長は去って行った。",
+      "speaker_offset": 31993,
+      "speaker": "",
+      "id": "seen7004:136"
+    },
+    {
+      "line_id": 137,
+      "offset": 32282,
+      "byte_budget": 38,
+      "source": "「うんうん、これで問題は片付いたわね」",
+      "speaker_offset": 32327,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:137"
+    },
+    {
+      "line_id": 138,
+      "offset": 32383,
+      "byte_budget": 24,
+      "source": "「…片付きましたかね？」",
+      "speaker_offset": 32414,
+      "speaker": "理樹",
+      "id": "seen7004:138"
+    },
+    {
+      "line_id": 139,
+      "offset": 32707,
+      "byte_budget": 18,
+      "source": "「ん、どうして？」",
+      "speaker_offset": 32732,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:139"
+    },
+    {
+      "line_id": 140,
+      "offset": 33035,
+      "byte_budget": 48,
+      "source": "「佳奈多さんに許可を出してもらえるかが心配です」",
+      "speaker_offset": 33090,
+      "speaker": "クド",
+      "id": "seen7004:140"
+    },
+    {
+      "line_id": 141,
+      "offset": 33383,
+      "byte_budget": 72,
+      "source": "「にゅっふっふ。大丈夫よ、かなちゃんの扱いはわかってるから、任せなさい」",
+      "speaker_offset": 33462,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:141"
+    },
+    {
+      "line_id": 142,
+      "offset": 33765,
+      "byte_budget": 24,
+      "source": "「私には秘策があるのよ」",
+      "speaker_offset": 33796,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:142"
+    },
+    {
+      "line_id": 143,
+      "offset": 33852,
+      "byte_budget": 30,
+      "source": "自信満々に軽くウィンクをする。",
+      "speaker_offset": 33889,
+      "speaker": "",
+      "id": "seen7004:143"
+    },
+    {
+      "line_id": 144,
+      "offset": 33931,
+      "byte_budget": 42,
+      "source": "でも相手は二木さんだ、そう簡単にいくかな？",
+      "speaker_offset": 33980,
+      "speaker": "",
+      "id": "seen7004:144"
+    },
+    {
+      "line_id": 145,
+      "offset": 34875,
+      "byte_budget": 8,
+      "source": "「却下」",
+      "speaker_offset": 34890,
+      "speaker": "佳奈多",
+      "id": "seen7004:145"
+    },
+    {
+      "line_id": 146,
+      "offset": 35179,
+      "byte_budget": 12,
+      "source": "ダメだった。",
+      "speaker_offset": 35198,
+      "speaker": "",
+      "id": "seen7004:146"
+    },
+    {
+      "line_id": 147,
+      "offset": 35487,
+      "byte_budget": 24,
+      "source": "「ダメだったわ直枝くん」",
+      "speaker_offset": 35518,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:147"
+    },
+    {
+      "line_id": 148,
+      "offset": 35574,
+      "byte_budget": 28,
+      "source": "「見てましたからわかります」",
+      "speaker_offset": 35609,
+      "speaker": "理樹",
+      "id": "seen7004:148"
+    },
+    {
+      "line_id": 149,
+      "offset": 35902,
+      "byte_budget": 12,
+      "source": "「あはは…」",
+      "speaker_offset": 35921,
+      "speaker": "クド",
+      "id": "seen7004:149"
+    },
+    {
+      "line_id": 150,
+      "offset": 36179,
+      "byte_budget": 84,
+      "source": "お昼過ぎ、たまたま娯楽室に集まったのをきっかけに話をしてみたが、やっぱりダメだった。",
+      "speaker_offset": 36270,
+      "speaker": "",
+      "id": "seen7004:150"
+    },
+    {
+      "line_id": 151,
+      "offset": 36561,
+      "byte_budget": 20,
+      "source": "「へぇ、キモ試しね」",
+      "speaker_offset": 36588,
+      "speaker": "氷室",
+      "id": "seen7004:151"
+    },
+    {
+      "line_id": 152,
+      "offset": 36666,
+      "byte_budget": 30,
+      "source": "「まあ、普通は却下しますよね」",
+      "speaker_offset": 36703,
+      "speaker": "有月",
+      "id": "seen7004:152"
+    },
+    {
+      "line_id": 153,
+      "offset": 36749,
+      "byte_budget": 88,
+      "source": "さっきのメンバーに加えて、約束していた椎菜ちゃん、それに有月さんと氷室さんもここにいる。",
+      "speaker_offset": 36844,
+      "speaker": "",
+      "id": "seen7004:153"
+    },
+    {
+      "line_id": 154,
+      "offset": 37132,
+      "byte_budget": 24,
+      "source": "「話はそれだけですか？」",
+      "speaker_offset": 37163,
+      "speaker": "佳奈多",
+      "id": "seen7004:154"
+    },
+    {
+      "line_id": 155,
+      "offset": 37458,
+      "byte_budget": 22,
+      "source": "「ああ、待って待って」",
+      "speaker_offset": 37487,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:155"
+    },
+    {
+      "line_id": 156,
+      "offset": 37790,
+      "byte_budget": 56,
+      "source": "「ねえ、椎菜ちゃん。椎菜ちゃんもキモ試ししたいわよね？」",
+      "speaker_offset": 37853,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:156"
+    },
+    {
+      "line_id": 157,
+      "offset": 38155,
+      "byte_budget": 30,
+      "source": "「？　きもだめしってなぁに？」",
+      "speaker_offset": 38192,
+      "speaker": "椎菜",
+      "id": "seen7004:157"
+    },
+    {
+      "line_id": 158,
+      "offset": 38485,
+      "byte_budget": 34,
+      "source": "「ほら、椎菜ちゃんもやりたいって」",
+      "speaker_offset": 38526,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:158"
+    },
+    {
+      "line_id": 159,
+      "offset": 38828,
+      "byte_budget": 40,
+      "source": "「意見完全に無視してるじゃないですか！」",
+      "speaker_offset": 38875,
+      "speaker": "佳奈多",
+      "id": "seen7004:159"
+    },
+    {
+      "line_id": 160,
+      "offset": 39169,
+      "byte_budget": 74,
+      "source": "「それに、夜間子供を校内に入れて、怪我でもしたらどう責任を取るんですか？」",
+      "speaker_offset": 39250,
+      "speaker": "佳奈多",
+      "id": "seen7004:160"
+    },
+    {
+      "line_id": 161,
+      "offset": 39545,
+      "byte_budget": 10,
+      "source": "「…あー」",
+      "speaker_offset": 39562,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:161"
+    },
+    {
+      "line_id": 162,
+      "offset": 39865,
+      "byte_budget": 48,
+      "source": "「どうしよう直枝くん。秘策が完全に裏目に出たわ」",
+      "speaker_offset": 39920,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:162"
+    },
+    {
+      "line_id": 163,
+      "offset": 39976,
+      "byte_budget": 30,
+      "source": "「え？　これだったんですか！」",
+      "speaker_offset": 40013,
+      "speaker": "理樹",
+      "id": "seen7004:163"
+    },
+    {
+      "line_id": 164,
+      "offset": 40059,
+      "byte_budget": 60,
+      "source": "秘策というのはこれだったらしい。もうちょっと期待してたのに。",
+      "speaker_offset": 40126,
+      "speaker": "",
+      "id": "seen7004:164"
+    },
+    {
+      "line_id": 165,
+      "offset": 40414,
+      "byte_budget": 32,
+      "source": "「ねぇ、きもだめしってなあに？」",
+      "speaker_offset": 40453,
+      "speaker": "椎菜",
+      "id": "seen7004:165"
+    },
+    {
+      "line_id": 166,
+      "offset": 40747,
+      "byte_budget": 80,
+      "source": "「東北に伝わる伝統的な炊き込みご飯。いろんな動物の肝が入っているのがキモダ飯よ」",
+      "speaker_offset": 40834,
+      "speaker": "氷室",
+      "id": "seen7004:166"
+    },
+    {
+      "line_id": 167,
+      "offset": 41126,
+      "byte_budget": 38,
+      "source": "「妹にリアルな嘘を教えないでください」",
+      "speaker_offset": 41171,
+      "speaker": "有月",
+      "id": "seen7004:167"
+    },
+    {
+      "line_id": 168,
+      "offset": 41463,
+      "byte_budget": 26,
+      "source": "「あの、よろしいですか？」",
+      "speaker_offset": 41496,
+      "speaker": "有月",
+      "id": "seen7004:168"
+    },
+    {
+      "line_id": 169,
+      "offset": 41788,
+      "byte_budget": 42,
+      "source": "「なに、有月さん。あなたも参加したいの？」",
+      "speaker_offset": 41837,
+      "speaker": "佳奈多",
+      "id": "seen7004:169"
+    },
+    {
+      "line_id": 170,
+      "offset": 42131,
+      "byte_budget": 76,
+      "source": "「参加したいわけではないのですが、なぜキモ試ししてはいけないのでしょうか？」",
+      "speaker_offset": 42214,
+      "speaker": "有月",
+      "id": "seen7004:170"
+    },
+    {
+      "line_id": 171,
+      "offset": 42260,
+      "byte_budget": 38,
+      "source": "そういえば、その部分を聞いてなかった。",
+      "speaker_offset": 42305,
+      "speaker": "",
+      "id": "seen7004:171"
+    },
+    {
+      "line_id": 172,
+      "offset": 42593,
+      "byte_budget": 78,
+      "source": "「男女が夜間に二人っきりなんてイベント、寮長として推奨できるわけないでしょ？」",
+      "speaker_offset": 42678,
+      "speaker": "佳奈多",
+      "id": "seen7004:172"
+    },
+    {
+      "line_id": 173,
+      "offset": 42972,
+      "byte_budget": 58,
+      "source": "「それになんていうか、男子の魂胆が見え見えの企画じゃない」",
+      "speaker_offset": 43037,
+      "speaker": "佳奈多",
+      "id": "seen7004:173"
+    },
+    {
+      "line_id": 174,
+      "offset": 43085,
+      "byte_budget": 58,
+      "source": "なるほど。確かに『あわよくば』って気持ちが見えなくもない。",
+      "speaker_offset": 43150,
+      "speaker": "",
+      "id": "seen7004:174"
+    },
+    {
+      "line_id": 175,
+      "offset": 43192,
+      "byte_budget": 8,
+      "source": "でも…。",
+      "speaker_offset": 43207,
+      "speaker": "",
+      "id": "seen7004:175"
+    },
+    {
+      "line_id": 176,
+      "offset": 43249,
+      "byte_budget": 28,
+      "source": "「あの、ちょっといいかな？」",
+      "speaker_offset": 43284,
+      "speaker": "理樹",
+      "id": "seen7004:176"
+    },
+    {
+      "line_id": 177,
+      "offset": 43576,
+      "byte_budget": 10,
+      "source": "「なに？」",
+      "speaker_offset": 43593,
+      "speaker": "佳奈多",
+      "id": "seen7004:177"
+    },
+    {
+      "line_id": 178,
+      "offset": 43641,
+      "byte_budget": 30,
+      "source": "ギロリとこちらに視線を向ける。",
+      "speaker_offset": 43678,
+      "speaker": "",
+      "id": "seen7004:178"
+    },
+    {
+      "line_id": 179,
+      "offset": 43720,
+      "byte_budget": 70,
+      "source": "「えっと、夏休みに入って女子寮に進入禁止ってルールが強まったじゃない」",
+      "speaker_offset": 43797,
+      "speaker": "理樹",
+      "id": "seen7004:179"
+    },
+    {
+      "line_id": 180,
+      "offset": 44089,
+      "byte_budget": 24,
+      "source": "「そうね、当然でしょ？」",
+      "speaker_offset": 44120,
+      "speaker": "佳奈多",
+      "id": "seen7004:180"
+    },
+    {
+      "line_id": 181,
+      "offset": 44168,
+      "byte_budget": 92,
+      "source": "「うん、それはそうだけど。授業がない分、夏休みはむしろ女子とは会いにくくなってると思うんだ」",
+      "speaker_offset": 44267,
+      "speaker": "理樹",
+      "id": "seen7004:181"
+    },
+    {
+      "line_id": 182,
+      "offset": 44345,
+      "byte_budget": 12,
+      "source": "「それで？」",
+      "speaker_offset": 44364,
+      "speaker": "佳奈多",
+      "id": "seen7004:182"
+    },
+    {
+      "line_id": 183,
+      "offset": 44412,
+      "byte_budget": 14,
+      "source": "「えーっと…」",
+      "speaker_offset": 44433,
+      "speaker": "理樹",
+      "id": "seen7004:183"
+    },
+    {
+      "line_id": 184,
+      "offset": 44726,
+      "byte_budget": 34,
+      "source": "「なるほど、なんとなく理解したわ」",
+      "speaker_offset": 44767,
+      "speaker": "氷室",
+      "id": "seen7004:184"
+    },
+    {
+      "line_id": 185,
+      "offset": 45061,
+      "byte_budget": 94,
+      "source": "「異性に会えないフラストレーションを溜めると、不可侵条約を破る輩が出てくるかもってことよね？」",
+      "speaker_offset": 45162,
+      "speaker": "氷室",
+      "id": "seen7004:185"
+    },
+    {
+      "line_id": 186,
+      "offset": 45208,
+      "byte_budget": 12,
+      "source": "「そうです」",
+      "speaker_offset": 45227,
+      "speaker": "理樹",
+      "id": "seen7004:186"
+    },
+    {
+      "line_id": 187,
+      "offset": 45521,
+      "byte_budget": 64,
+      "source": "「そうなる前に、ガス抜きさせるのも寮長の務め…そう言いたいのね」",
+      "speaker_offset": 45592,
+      "speaker": "氷室",
+      "id": "seen7004:187"
+    },
+    {
+      "line_id": 188,
+      "offset": 45638,
+      "byte_budget": 46,
+      "source": "寮長の務めって言うと、言葉が強い気もするけど。",
+      "speaker_offset": 45691,
+      "speaker": "",
+      "id": "seen7004:188"
+    },
+    {
+      "line_id": 189,
+      "offset": 45733,
+      "byte_budget": 22,
+      "source": "でも概ねそんな感じだ。",
+      "speaker_offset": 45762,
+      "speaker": "",
+      "id": "seen7004:189"
+    },
+    {
+      "line_id": 190,
+      "offset": 46050,
+      "byte_budget": 56,
+      "source": "「そこは、お互いに我慢するのがルールだと思いますけど？」",
+      "speaker_offset": 46113,
+      "speaker": "佳奈多",
+      "id": "seen7004:190"
+    },
+    {
+      "line_id": 191,
+      "offset": 46408,
+      "byte_budget": 72,
+      "source": "「別にお坊さんじゃないんだから、わざわざ苦しい思いしなくていいじゃない」",
+      "speaker_offset": 46487,
+      "speaker": "氷室",
+      "id": "seen7004:191"
+    },
+    {
+      "line_id": 192,
+      "offset": 46780,
+      "byte_budget": 72,
+      "source": "「逆に、管理している中でガス抜きさせた方が、私は健全で安全だと思うわよ」",
+      "speaker_offset": 46859,
+      "speaker": "氷室",
+      "id": "seen7004:192"
+    },
+    {
+      "line_id": 193,
+      "offset": 47151,
+      "byte_budget": 6,
+      "source": "「…」",
+      "speaker_offset": 47164,
+      "speaker": "佳奈多",
+      "id": "seen7004:193"
+    },
+    {
+      "line_id": 194,
+      "offset": 47212,
+      "byte_budget": 30,
+      "source": "二木さんが難しい顔をしている。",
+      "speaker_offset": 47249,
+      "speaker": "",
+      "id": "seen7004:194"
+    },
+    {
+      "line_id": 195,
+      "offset": 47291,
+      "byte_budget": 76,
+      "source": "それでも、さっきまでの『即却下』というところからは、ずいぶんと進展している。",
+      "speaker_offset": 47374,
+      "speaker": "",
+      "id": "seen7004:195"
+    },
+    {
+      "line_id": 196,
+      "offset": 47662,
+      "byte_budget": 10,
+      "source": "「はぁ…」",
+      "speaker_offset": 47679,
+      "speaker": "佳奈多",
+      "id": "seen7004:196"
+    },
+    {
+      "line_id": 197,
+      "offset": 47759,
+      "byte_budget": 64,
+      "source": "「わかったわ。夏休みなのに遊びに行けない子も沢山いるみたいだし」",
+      "speaker_offset": 47830,
+      "speaker": "佳奈多",
+      "id": "seen7004:197"
+    },
+    {
+      "line_id": 198,
+      "offset": 48124,
+      "byte_budget": 46,
+      "source": "「レクリエーションという意味で許可しましょう」",
+      "speaker_offset": 48177,
+      "speaker": "佳奈多",
+      "id": "seen7004:198"
+    },
+    {
+      "line_id": 199,
+      "offset": 48472,
+      "byte_budget": 12,
+      "source": "「わふ！？」",
+      "speaker_offset": 48491,
+      "speaker": "クド",
+      "id": "seen7004:199"
+    },
+    {
+      "line_id": 200,
+      "offset": 48784,
+      "byte_budget": 24,
+      "source": "「えぇ！？　ほんとに！」",
+      "speaker_offset": 48815,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:200"
+    },
+    {
+      "line_id": 201,
+      "offset": 49117,
+      "byte_budget": 48,
+      "source": "「まあ、直枝と氷室さんの言い分は納得できますし」",
+      "speaker_offset": 49172,
+      "speaker": "佳奈多",
+      "id": "seen7004:201"
+    },
+    {
+      "line_id": 202,
+      "offset": 49467,
+      "byte_budget": 44,
+      "source": "「それじゃあ、男子の方にも伝えてくるわね！」",
+      "speaker_offset": 49518,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:202"
+    },
+    {
+      "line_id": 203,
+      "offset": 49820,
+      "byte_budget": 14,
+      "source": "「はいはい…」",
+      "speaker_offset": 49841,
+      "speaker": "佳奈多",
+      "id": "seen7004:203"
+    },
+    {
+      "line_id": 204,
+      "offset": 50101,
+      "byte_budget": 46,
+      "source": "部長がイスから立ち上がり、娯楽室を出て行った。",
+      "speaker_offset": 50154,
+      "speaker": "",
+      "id": "seen7004:204"
+    },
+    {
+      "line_id": 205,
+      "offset": 50443,
+      "byte_budget": 24,
+      "source": "「あ、あの…佳奈多さん」",
+      "speaker_offset": 50474,
+      "speaker": "クド",
+      "id": "seen7004:205"
+    },
+    {
+      "line_id": 206,
+      "offset": 50766,
+      "byte_budget": 24,
+      "source": "「なに、クドリャフカ？」",
+      "speaker_offset": 50797,
+      "speaker": "佳奈多",
+      "id": "seen7004:206"
+    },
+    {
+      "line_id": 207,
+      "offset": 51094,
+      "byte_budget": 40,
+      "source": "「キモ試しは、全員参加なのでしょうか？」",
+      "speaker_offset": 51141,
+      "speaker": "クド",
+      "id": "seen7004:207"
+    },
+    {
+      "line_id": 208,
+      "offset": 51433,
+      "byte_budget": 92,
+      "source": "「そうね、せっかくのレクリエーションなんだから、できる限り参加してほしいとは思っているけど」",
+      "speaker_offset": 51532,
+      "speaker": "佳奈多",
+      "id": "seen7004:208"
+    },
+    {
+      "line_id": 209,
+      "offset": 51828,
+      "byte_budget": 46,
+      "source": "「で、では、お断りすることもできるのですか！」",
+      "speaker_offset": 51881,
+      "speaker": "クド",
+      "id": "seen7004:209"
+    },
+    {
+      "line_id": 210,
+      "offset": 52173,
+      "byte_budget": 26,
+      "source": "「まあ、強制はできないわ」",
+      "speaker_offset": 52206,
+      "speaker": "佳奈多",
+      "id": "seen7004:210"
+    },
+    {
+      "line_id": 211,
+      "offset": 52503,
+      "byte_budget": 18,
+      "source": "「よかったです…」",
+      "speaker_offset": 52528,
+      "speaker": "クド",
+      "id": "seen7004:211"
+    },
+    {
+      "line_id": 212,
+      "offset": 52574,
+      "byte_budget": 46,
+      "source": "クドがほっと溜息を吐いた。…これはもしかして。",
+      "speaker_offset": 52627,
+      "speaker": "",
+      "id": "seen7004:212"
+    },
+    {
+      "line_id": 213,
+      "offset": 52669,
+      "byte_budget": 32,
+      "source": "「クド、怖いから参加しない気？」",
+      "speaker_offset": 52708,
+      "speaker": "理樹",
+      "id": "seen7004:213"
+    },
+    {
+      "line_id": 214,
+      "offset": 53001,
+      "byte_budget": 54,
+      "source": "「わ、わふ！？　そ、そそそそそんなことはないのです！」",
+      "speaker_offset": 53062,
+      "speaker": "クド",
+      "id": "seen7004:214"
+    },
+    {
+      "line_id": 215,
+      "offset": 53108,
+      "byte_budget": 36,
+      "source": "震えながら言っても何の説得力もない。",
+      "speaker_offset": 53151,
+      "speaker": "",
+      "id": "seen7004:215"
+    },
+    {
+      "line_id": 216,
+      "offset": 53193,
+      "byte_budget": 68,
+      "source": "そもそもリトルバスターズでキモ試しした時も、かなり怖がってたしなぁ。",
+      "speaker_offset": 53268,
+      "speaker": "",
+      "id": "seen7004:216"
+    },
+    {
+      "line_id": 217,
+      "offset": 53559,
+      "byte_budget": 46,
+      "source": "「で、ですが…今回はぱすさせていただこうかと」",
+      "speaker_offset": 53612,
+      "speaker": "クド",
+      "id": "seen7004:217"
+    },
+    {
+      "line_id": 218,
+      "offset": 53873,
+      "byte_budget": 52,
+      "source": "そんなクドを見て、氷室さんがニヤリと笑みを浮かべた。",
+      "speaker_offset": 53932,
+      "speaker": "",
+      "id": "seen7004:218"
+    },
+    {
+      "line_id": 219,
+      "offset": 54006,
+      "byte_budget": 30,
+      "source": "「リャーチカは参加しないの？」",
+      "speaker_offset": 54043,
+      "speaker": "氷室",
+      "id": "seen7004:219"
+    },
+    {
+      "line_id": 220,
+      "offset": 54336,
+      "byte_budget": 30,
+      "source": "「はい、すみませんが今回は…」",
+      "speaker_offset": 54373,
+      "speaker": "クド",
+      "id": "seen7004:220"
+    },
+    {
+      "line_id": 221,
+      "offset": 54666,
+      "byte_budget": 50,
+      "source": "「それじゃあ、私は直枝くんと一緒に行こうかしら？」",
+      "speaker_offset": 54723,
+      "speaker": "氷室",
+      "id": "seen7004:221"
+    },
+    {
+      "line_id": 222,
+      "offset": 54769,
+      "byte_budget": 8,
+      "source": "「え？」",
+      "speaker_offset": 54784,
+      "speaker": "理樹",
+      "id": "seen7004:222"
+    },
+    {
+      "line_id": 223,
+      "offset": 55077,
+      "byte_budget": 12,
+      "source": "「わふ！？」",
+      "speaker_offset": 55096,
+      "speaker": "クド",
+      "id": "seen7004:223"
+    },
+    {
+      "line_id": 224,
+      "offset": 55389,
+      "byte_budget": 88,
+      "source": "「この学校で知っているのは直枝くんだけだし、リャーチカが参加しないなら別にいいでしょ？」",
+      "speaker_offset": 55484,
+      "speaker": "氷室",
+      "id": "seen7004:224"
+    },
+    {
+      "line_id": 225,
+      "offset": 55778,
+      "byte_budget": 22,
+      "source": "「そ、それは…そのぉ」",
+      "speaker_offset": 55807,
+      "speaker": "クド",
+      "id": "seen7004:225"
+    },
+    {
+      "line_id": 226,
+      "offset": 56068,
+      "byte_budget": 42,
+      "source": "氷室さんが意地の悪い笑みでクドを見ている。",
+      "speaker_offset": 56117,
+      "speaker": "",
+      "id": "seen7004:226"
+    },
+    {
+      "line_id": 227,
+      "offset": 56159,
+      "byte_budget": 46,
+      "source": "たぶん、何としてでもクドを参加させる気なんだ。",
+      "speaker_offset": 56212,
+      "speaker": "",
+      "id": "seen7004:227"
+    },
+    {
+      "line_id": 228,
+      "offset": 56470,
+      "byte_budget": 70,
+      "source": "それに気が付いたのか、有月さんと二木さんも口の端に軽い笑みを浮かべる。",
+      "speaker_offset": 56547,
+      "speaker": "",
+      "id": "seen7004:228"
+    },
+    {
+      "line_id": 229,
+      "offset": 56835,
+      "byte_budget": 54,
+      "source": "「私も、男友達は少ないので直枝くんにお願いしようかと」",
+      "speaker_offset": 56896,
+      "speaker": "有月",
+      "id": "seen7004:229"
+    },
+    {
+      "line_id": 230,
+      "offset": 57189,
+      "byte_budget": 22,
+      "source": "「わふ！？　そんな…」",
+      "speaker_offset": 57218,
+      "speaker": "クド",
+      "id": "seen7004:230"
+    },
+    {
+      "line_id": 231,
+      "offset": 57510,
+      "byte_budget": 24,
+      "source": "「私も有月さんと同じね」",
+      "speaker_offset": 57541,
+      "speaker": "佳奈多",
+      "id": "seen7004:231"
+    },
+    {
+      "line_id": 232,
+      "offset": 57837,
+      "byte_budget": 24,
+      "source": "「わふぅぅーーーーー！」",
+      "speaker_offset": 57868,
+      "speaker": "クド",
+      "id": "seen7004:232"
+    },
+    {
+      "line_id": 233,
+      "offset": 58126,
+      "byte_budget": 66,
+      "source": "怒っているのか困っているのか、顔を真っ赤にして考え込んでしまった。",
+      "speaker_offset": 58199,
+      "speaker": "",
+      "id": "seen7004:233"
+    },
+    {
+      "line_id": 234,
+      "offset": 58489,
+      "byte_budget": 16,
+      "source": "「り、リキは…」",
+      "speaker_offset": 58512,
+      "speaker": "クド",
+      "id": "seen7004:234"
+    },
+    {
+      "line_id": 235,
+      "offset": 58558,
+      "byte_budget": 8,
+      "source": "「ん？」",
+      "speaker_offset": 58573,
+      "speaker": "理樹",
+      "id": "seen7004:235"
+    },
+    {
+      "line_id": 236,
+      "offset": 58651,
+      "byte_budget": 30,
+      "source": "「リキは、参加するのですか？」",
+      "speaker_offset": 58688,
+      "speaker": "クド",
+      "id": "seen7004:236"
+    },
+    {
+      "line_id": 237,
+      "offset": 58734,
+      "byte_budget": 30,
+      "source": "うーん、どう答えたもんだろう。",
+      "speaker_offset": 58771,
+      "speaker": "",
+      "id": "seen7004:237"
+    },
+    {
+      "line_id": 238,
+      "offset": 58813,
+      "byte_budget": 68,
+      "source": "「一応、橋渡し的なこともやったし、僕も参加しないといけないと思うよ」",
+      "speaker_offset": 58888,
+      "speaker": "理樹",
+      "id": "seen7004:238"
+    },
+    {
+      "line_id": 239,
+      "offset": 58934,
+      "byte_budget": 64,
+      "source": "「それで、クドがいなかったらやっぱり他の人と行くことになるかな」",
+      "speaker_offset": 59005,
+      "speaker": "理樹",
+      "id": "seen7004:239"
+    },
+    {
+      "line_id": 240,
+      "offset": 59298,
+      "byte_budget": 12,
+      "source": "「がーん…」",
+      "speaker_offset": 59317,
+      "speaker": "クド",
+      "id": "seen7004:240"
+    },
+    {
+      "line_id": 241,
+      "offset": 59575,
+      "byte_budget": 40,
+      "source": "今度は頭を抱え、しゃがみこんでしまった。",
+      "speaker_offset": 59622,
+      "speaker": "",
+      "id": "seen7004:241"
+    },
+    {
+      "line_id": 242,
+      "offset": 59913,
+      "byte_budget": 38,
+      "source": "「わ、わかりました。私も参加します！」",
+      "speaker_offset": 59958,
+      "speaker": "クド",
+      "id": "seen7004:242"
+    },
+    {
+      "line_id": 243,
+      "offset": 60251,
+      "byte_budget": 64,
+      "source": "「あらまあ、せっかく直枝くんと二人で行こうと思ったのに、残念ね」",
+      "speaker_offset": 60322,
+      "speaker": "氷室",
+      "id": "seen7004:243"
+    },
+    {
+      "line_id": 244,
+      "offset": 60368,
+      "byte_budget": 26,
+      "source": "そう言ってくすくすと笑う。",
+      "speaker_offset": 60401,
+      "speaker": "",
+      "id": "seen7004:244"
+    },
+    {
+      "line_id": 245,
+      "offset": 60691,
+      "byte_budget": 36,
+      "source": "「わ、わふ！　リキは私と入ります！」",
+      "speaker_offset": 60734,
+      "speaker": "クド",
+      "id": "seen7004:245"
+    },
+    {
+      "line_id": 246,
+      "offset": 60780,
+      "byte_budget": 32,
+      "source": "「あはは、僕も楽しみにしてるよ」",
+      "speaker_offset": 60819,
+      "speaker": "理樹",
+      "id": "seen7004:246"
+    },
+    {
+      "line_id": 247,
+      "offset": 61077,
+      "byte_budget": 20,
+      "source": "あっと、そういえば。",
+      "speaker_offset": 61104,
+      "speaker": "",
+      "id": "seen7004:247"
+    },
+    {
+      "line_id": 248,
+      "offset": 61146,
+      "byte_budget": 32,
+      "source": "「三人って、本当はどうするの？」",
+      "speaker_offset": 61185,
+      "speaker": "理樹",
+      "id": "seen7004:248"
+    },
+    {
+      "line_id": 249,
+      "offset": 61478,
+      "byte_budget": 56,
+      "source": "「私は参加するつもりよ。リャーチカの悲鳴を聞きたいもの」",
+      "speaker_offset": 61541,
+      "speaker": "氷室",
+      "id": "seen7004:249"
+    },
+    {
+      "line_id": 250,
+      "offset": 61833,
+      "byte_budget": 62,
+      "source": "「責任者の一人でもあるし、参加しないわけにはいかないでしょ？」",
+      "speaker_offset": 61902,
+      "speaker": "佳奈多",
+      "id": "seen7004:250"
+    },
+    {
+      "line_id": 251,
+      "offset": 62196,
+      "byte_budget": 36,
+      "source": "「たまには、私も参加してみようかな」",
+      "speaker_offset": 62239,
+      "speaker": "有月",
+      "id": "seen7004:251"
+    },
+    {
+      "line_id": 252,
+      "offset": 62497,
+      "byte_budget": 16,
+      "source": "三人とも参加か。",
+      "speaker_offset": 62520,
+      "speaker": "",
+      "id": "seen7004:252"
+    },
+    {
+      "line_id": 253,
+      "offset": 62562,
+      "byte_budget": 68,
+      "source": "あとは部長だけど…まあ、こんな面白そうなことに参加しないはずがない。",
+      "speaker_offset": 62637,
+      "speaker": "",
+      "id": "seen7004:253"
+    },
+    {
+      "line_id": 254,
+      "offset": 62925,
+      "byte_budget": 26,
+      "source": "「わたしもさんかするよう」",
+      "speaker_offset": 62958,
+      "speaker": "椎菜",
+      "id": "seen7004:254"
+    },
+    {
+      "line_id": 255,
+      "offset": 63004,
+      "byte_budget": 28,
+      "source": "そういえば椎菜ちゃんもいた。",
+      "speaker_offset": 63039,
+      "speaker": "",
+      "id": "seen7004:255"
+    },
+    {
+      "line_id": 256,
+      "offset": 63327,
+      "byte_budget": 44,
+      "source": "「しぃはダメ。夜は危ないし、それに泣くから」",
+      "speaker_offset": 63378,
+      "speaker": "有月",
+      "id": "seen7004:256"
+    },
+    {
+      "line_id": 257,
+      "offset": 63671,
+      "byte_budget": 22,
+      "source": "「ぶー、なかないよぉ」",
+      "speaker_offset": 63700,
+      "speaker": "椎菜",
+      "id": "seen7004:257"
+    },
+    {
+      "line_id": 258,
+      "offset": 63992,
+      "byte_budget": 58,
+      "source": "「絶対泣くわよ。あなたはまだ小さいんだから、我慢しなさい」",
+      "speaker_offset": 64057,
+      "speaker": "有月",
+      "id": "seen7004:258"
+    },
+    {
+      "line_id": 259,
+      "offset": 64349,
+      "byte_budget": 32,
+      "source": "「クドさんだってちいさいよぉ！」",
+      "speaker_offset": 64388,
+      "speaker": "椎菜",
+      "id": "seen7004:259"
+    },
+    {
+      "line_id": 260,
+      "offset": 64682,
+      "byte_budget": 12,
+      "source": "「わふ！？」",
+      "speaker_offset": 64701,
+      "speaker": "クド",
+      "id": "seen7004:260"
+    },
+    {
+      "line_id": 261,
+      "offset": 64993,
+      "byte_budget": 70,
+      "source": "「小さくても、しぃよりは大きいでしょ。それなのにもう泣きそうなのよ？」",
+      "speaker_offset": 65070,
+      "speaker": "有月",
+      "id": "seen7004:261"
+    },
+    {
+      "line_id": 262,
+      "offset": 65365,
+      "byte_budget": 36,
+      "source": "「そ、その評価に少し泣きそうです…」",
+      "speaker_offset": 65408,
+      "speaker": "クド",
+      "id": "seen7004:262"
+    },
+    {
+      "line_id": 263,
+      "offset": 65454,
+      "byte_budget": 12,
+      "source": "「あはは…」",
+      "speaker_offset": 65473,
+      "speaker": "理樹",
+      "id": "seen7004:263"
+    },
+    {
+      "line_id": 264,
+      "offset": 65766,
+      "byte_budget": 18,
+      "source": "「いーくーのー！」",
+      "speaker_offset": 65791,
+      "speaker": "椎菜",
+      "id": "seen7004:264"
+    },
+    {
+      "line_id": 265,
+      "offset": 66083,
+      "byte_budget": 28,
+      "source": "「絶対連れて行かないから！」",
+      "speaker_offset": 66118,
+      "speaker": "有月",
+      "id": "seen7004:265"
+    },
+    {
+      "line_id": 266,
+      "offset": 66376,
+      "byte_budget": 40,
+      "source": "椎菜ちゃんを説得するのに骨が折れそうだ。",
+      "speaker_offset": 66423,
+      "speaker": "",
+      "id": "seen7004:266"
+    },
+    {
+      "line_id": 267,
+      "offset": 66465,
+      "byte_budget": 70,
+      "source": "でもまあ、女子生徒の参加もクドの参加も決まって、あとは夜を待つだけか。",
+      "speaker_offset": 66542,
+      "speaker": "",
+      "id": "seen7004:267"
+    },
+    {
+      "line_id": 268,
+      "offset": 67246,
+      "byte_budget": 20,
+      "source": "「結構人が来てるね」",
+      "speaker_offset": 67273,
+      "speaker": "理樹",
+      "id": "seen7004:268"
+    },
+    {
+      "line_id": 269,
+      "offset": 67319,
+      "byte_budget": 46,
+      "source": "夜になり、中庭は参加者でいっぱいになっていた。",
+      "speaker_offset": 67372,
+      "speaker": "",
+      "id": "seen7004:269"
+    },
+    {
+      "line_id": 270,
+      "offset": 67414,
+      "byte_budget": 24,
+      "source": "なんだか不思議な光景だ。",
+      "speaker_offset": 67445,
+      "speaker": "",
+      "id": "seen7004:270"
+    },
+    {
+      "line_id": 271,
+      "offset": 67733,
+      "byte_budget": 34,
+      "source": "「みんな、そんなに暇なのかしら？」",
+      "speaker_offset": 67774,
+      "speaker": "佳奈多",
+      "id": "seen7004:271"
+    },
+    {
+      "line_id": 272,
+      "offset": 68069,
+      "byte_budget": 64,
+      "source": "「そうね。男子に関しては、ほとんど全員が参加してるんじゃない？」",
+      "speaker_offset": 68140,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:272"
+    },
+    {
+      "line_id": 273,
+      "offset": 68443,
+      "byte_budget": 58,
+      "source": "「っていうか、これだけいるとキモ試しって感じがしないわね」",
+      "speaker_offset": 68508,
+      "speaker": "氷室",
+      "id": "seen7004:273"
+    },
+    {
+      "line_id": 274,
+      "offset": 68801,
+      "byte_budget": 30,
+      "source": "「あー。なんか初詣みたいよね」",
+      "speaker_offset": 68838,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:274"
+    },
+    {
+      "line_id": 275,
+      "offset": 68894,
+      "byte_budget": 32,
+      "source": "言われてみればそうかもしれない。",
+      "speaker_offset": 68933,
+      "speaker": "",
+      "id": "seen7004:275"
+    },
+    {
+      "line_id": 276,
+      "offset": 69187,
+      "byte_budget": 60,
+      "source": "それにしてもクド、さっきから全く会話に参加してこないけど…。",
+      "speaker_offset": 69254,
+      "speaker": "",
+      "id": "seen7004:276"
+    },
+    {
+      "line_id": 277,
+      "offset": 69542,
+      "byte_budget": 122,
+      "source": "「だだだだだだいじょーぶ、だいじょーぶです。だいじょーぶですよ私。ぜんぜん、なんにも、なにひとつのーぷろぶれむなのです！」",
+      "speaker_offset": 69671,
+      "speaker": "クド",
+      "id": "seen7004:277"
+    },
+    {
+      "line_id": 278,
+      "offset": 69717,
+      "byte_budget": 36,
+      "source": "どうやら自己暗示をかけてるみたいだ。",
+      "speaker_offset": 69760,
+      "speaker": "",
+      "id": "seen7004:278"
+    },
+    {
+      "line_id": 279,
+      "offset": 69802,
+      "byte_budget": 36,
+      "source": "とりあえず、今は好きにさせておこう。",
+      "speaker_offset": 69845,
+      "speaker": "",
+      "id": "seen7004:279"
+    },
+    {
+      "line_id": 280,
+      "offset": 70131,
+      "byte_budget": 36,
+      "source": "「お、直枝、こんなところにいたのか」",
+      "speaker_offset": 70174,
+      "speaker": "男子寮長",
+      "id": "seen7004:280"
+    },
+    {
+      "line_id": 281,
+      "offset": 70224,
+      "byte_budget": 12,
+      "source": "「あ、寮長」",
+      "speaker_offset": 70243,
+      "speaker": "理樹",
+      "id": "seen7004:281"
+    },
+    {
+      "line_id": 282,
+      "offset": 70321,
+      "byte_budget": 62,
+      "source": "「今日はありがとな。お前のおかげで参加者がこんなに集まったよ」",
+      "speaker_offset": 70390,
+      "speaker": "男子寮長",
+      "id": "seen7004:282"
+    },
+    {
+      "line_id": 283,
+      "offset": 70440,
+      "byte_budget": 52,
+      "source": "「こっちこそ、コンニャクを運んでもらって助かったよ」",
+      "speaker_offset": 70499,
+      "speaker": "理樹",
+      "id": "seen7004:283"
+    },
+    {
+      "line_id": 284,
+      "offset": 70577,
+      "byte_budget": 48,
+      "source": "「なあに、力があり余ってる奴らばっかりだからな」",
+      "speaker_offset": 70632,
+      "speaker": "男子寮長",
+      "id": "seen7004:284"
+    },
+    {
+      "line_id": 285,
+      "offset": 70714,
+      "byte_budget": 70,
+      "source": "「おっと、俺は脅かし役に回るからそろそろ行くな。楽しんでいってくれよ」",
+      "speaker_offset": 70791,
+      "speaker": "男子寮長",
+      "id": "seen7004:285"
+    },
+    {
+      "line_id": 286,
+      "offset": 70841,
+      "byte_budget": 20,
+      "source": "「うん、がんばって」",
+      "speaker_offset": 70868,
+      "speaker": "理樹",
+      "id": "seen7004:286"
+    },
+    {
+      "line_id": 287,
+      "offset": 70914,
+      "byte_budget": 64,
+      "source": "寮長は荷物をいくつか手に取ると、急ぎ足で校舎の中に消えていった。",
+      "speaker_offset": 70985,
+      "speaker": "",
+      "id": "seen7004:287"
+    },
+    {
+      "line_id": 288,
+      "offset": 71273,
+      "byte_budget": 40,
+      "source": "「そういえば、有月さんが来ていないわね」",
+      "speaker_offset": 71320,
+      "speaker": "佳奈多",
+      "id": "seen7004:288"
+    },
+    {
+      "line_id": 289,
+      "offset": 71615,
+      "byte_budget": 30,
+      "source": "「怖くなって逃げちゃったとか」",
+      "speaker_offset": 71652,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:289"
+    },
+    {
+      "line_id": 290,
+      "offset": 71956,
+      "byte_budget": 48,
+      "source": "「わわわわわたしは、にげもかくれもしませんよ！」",
+      "speaker_offset": 72011,
+      "speaker": "クド",
+      "id": "seen7004:290"
+    },
+    {
+      "line_id": 291,
+      "offset": 72057,
+      "byte_budget": 40,
+      "source": "「いや、誰もクドのことを言ってないから」",
+      "speaker_offset": 72104,
+      "speaker": "理樹",
+      "id": "seen7004:291"
+    },
+    {
+      "line_id": 292,
+      "offset": 72362,
+      "byte_budget": 68,
+      "source": "リトルバスターズで一度経験してるんだし、そこまで怖がることないのに。",
+      "speaker_offset": 72437,
+      "speaker": "",
+      "id": "seen7004:292"
+    },
+    {
+      "line_id": 293,
+      "offset": 72725,
+      "byte_budget": 28,
+      "source": "「…お待たせしてすみません」",
+      "speaker_offset": 72760,
+      "speaker": "有月",
+      "id": "seen7004:293"
+    },
+    {
+      "line_id": 294,
+      "offset": 72806,
+      "byte_budget": 36,
+      "source": "「有月さん、ずいぶんと遅かったね？」",
+      "speaker_offset": 72849,
+      "speaker": "理樹",
+      "id": "seen7004:294"
+    },
+    {
+      "line_id": 295,
+      "offset": 73107,
+      "byte_budget": 54,
+      "source": "そう言ったところで、なにが原因で遅れたのかがわかった。",
+      "speaker_offset": 73168,
+      "speaker": "",
+      "id": "seen7004:295"
+    },
+    {
+      "line_id": 296,
+      "offset": 73456,
+      "byte_budget": 16,
+      "source": "「こんばんわー」",
+      "speaker_offset": 73479,
+      "speaker": "椎菜",
+      "id": "seen7004:296"
+    },
+    {
+      "line_id": 297,
+      "offset": 73561,
+      "byte_budget": 6,
+      "source": "ォフ！",
+      "speaker_offset": 73574,
+      "speaker": "",
+      "id": "seen7004:297"
+    },
+    {
+      "line_id": 298,
+      "offset": 73616,
+      "byte_budget": 66,
+      "source": "有月さんの後ろから、椎菜ちゃんとおおすみさんが元気よく飛び出した。",
+      "speaker_offset": 73689,
+      "speaker": "",
+      "id": "seen7004:298"
+    },
+    {
+      "line_id": 299,
+      "offset": 73995,
+      "byte_budget": 36,
+      "source": "「あれ？　椎菜ちゃん来ちゃったの？」",
+      "speaker_offset": 74038,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:299"
+    },
+    {
+      "line_id": 300,
+      "offset": 74340,
+      "byte_budget": 8,
+      "source": "「うん」",
+      "speaker_offset": 74355,
+      "speaker": "椎菜",
+      "id": "seen7004:300"
+    },
+    {
+      "line_id": 301,
+      "offset": 74647,
+      "byte_budget": 18,
+      "source": "「はぁ…有月さん」",
+      "speaker_offset": 74672,
+      "speaker": "佳奈多",
+      "id": "seen7004:301"
+    },
+    {
+      "line_id": 302,
+      "offset": 74966,
+      "byte_budget": 40,
+      "source": "「すみません、すぐに連れて帰りますから」",
+      "speaker_offset": 75013,
+      "speaker": "有月",
+      "id": "seen7004:302"
+    },
+    {
+      "line_id": 303,
+      "offset": 75305,
+      "byte_budget": 8,
+      "source": "「えー」",
+      "speaker_offset": 75320,
+      "speaker": "椎菜",
+      "id": "seen7004:303"
+    },
+    {
+      "line_id": 304,
+      "offset": 75612,
+      "byte_budget": 46,
+      "source": "「えーじゃないの。まったく、勝手についてきて」",
+      "speaker_offset": 75665,
+      "speaker": "有月",
+      "id": "seen7004:304"
+    },
+    {
+      "line_id": 305,
+      "offset": 75923,
+      "byte_budget": 34,
+      "source": "椎菜ちゃんがぶーぶーと文句を言う。",
+      "speaker_offset": 75964,
+      "speaker": "",
+      "id": "seen7004:305"
+    },
+    {
+      "line_id": 306,
+      "offset": 76006,
+      "byte_budget": 56,
+      "source": "でもまあ、二木さんの言う通り怪我でもさせたら大変だしね。",
+      "speaker_offset": 76069,
+      "speaker": "",
+      "id": "seen7004:306"
+    },
+    {
+      "line_id": 307,
+      "offset": 76111,
+      "byte_budget": 40,
+      "source": "「椎菜ちゃん、今日は本当にだめなんだよ」",
+      "speaker_offset": 76158,
+      "speaker": "理樹",
+      "id": "seen7004:307"
+    },
+    {
+      "line_id": 308,
+      "offset": 76451,
+      "byte_budget": 40,
+      "source": "「えー。わたしもきもだめしたべたいよぉ」",
+      "speaker_offset": 76498,
+      "speaker": "椎菜",
+      "id": "seen7004:308"
+    },
+    {
+      "line_id": 309,
+      "offset": 76544,
+      "byte_budget": 28,
+      "source": "「キモ試しを食べたいって…」",
+      "speaker_offset": 76579,
+      "speaker": "理樹",
+      "id": "seen7004:309"
+    },
+    {
+      "line_id": 310,
+      "offset": 76872,
+      "byte_budget": 30,
+      "source": "「どうしたの、こっちを見て？」",
+      "speaker_offset": 76909,
+      "speaker": "氷室",
+      "id": "seen7004:310"
+    },
+    {
+      "line_id": 311,
+      "offset": 76955,
+      "byte_budget": 56,
+      "source": "氷室さんの言ったキモダ飯を、椎菜ちゃんが信じちゃってる。",
+      "speaker_offset": 77018,
+      "speaker": "",
+      "id": "seen7004:311"
+    },
+    {
+      "line_id": 312,
+      "offset": 77060,
+      "byte_budget": 48,
+      "source": "でも、あの人に言ったところで無駄な気がするなあ。",
+      "speaker_offset": 77115,
+      "speaker": "",
+      "id": "seen7004:312"
+    },
+    {
+      "line_id": 313,
+      "offset": 77403,
+      "byte_budget": 104,
+      "source": "「はぁ、今から帰ったんじゃ有月さんが参加できないし、かといって椎菜ちゃんを一人で帰すわけにはいかないし」",
+      "speaker_offset": 77514,
+      "speaker": "佳奈多",
+      "id": "seen7004:313"
+    },
+    {
+      "line_id": 314,
+      "offset": 77808,
+      "byte_budget": 108,
+      "source": "「キモ試しには参加させることはできないけど、これが終わるまではここにいてもらって、残った人が面倒見ましょう」",
+      "speaker_offset": 77923,
+      "speaker": "佳奈多",
+      "id": "seen7004:314"
+    },
+    {
+      "line_id": 315,
+      "offset": 78217,
+      "byte_budget": 18,
+      "source": "「いいんですか？」",
+      "speaker_offset": 78242,
+      "speaker": "有月",
+      "id": "seen7004:315"
+    },
+    {
+      "line_id": 316,
+      "offset": 78535,
+      "byte_budget": 44,
+      "source": "「あら、かなちゃんらしからぬ柔らかい対応ね」",
+      "speaker_offset": 78586,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:316"
+    },
+    {
+      "line_id": 317,
+      "offset": 78888,
+      "byte_budget": 36,
+      "source": "「かなちゃんって呼ばないでください」",
+      "speaker_offset": 78931,
+      "speaker": "佳奈多",
+      "id": "seen7004:317"
+    },
+    {
+      "line_id": 318,
+      "offset": 79225,
+      "byte_budget": 80,
+      "source": "「まあ、活発な妹を持つ姉として、いろいろ共感できるところがあったということです」",
+      "speaker_offset": 79312,
+      "speaker": "佳奈多",
+      "id": "seen7004:318"
+    },
+    {
+      "line_id": 319,
+      "offset": 79360,
+      "byte_budget": 56,
+      "source": "活発な妹か。確かに、あの人の面倒を見るのは大変だろうな。",
+      "speaker_offset": 79423,
+      "speaker": "",
+      "id": "seen7004:319"
+    },
+    {
+      "line_id": 320,
+      "offset": 79465,
+      "byte_budget": 28,
+      "source": "思わず笑みがこぼれてしまう。",
+      "speaker_offset": 79500,
+      "speaker": "",
+      "id": "seen7004:320"
+    },
+    {
+      "line_id": 321,
+      "offset": 79788,
+      "byte_budget": 42,
+      "source": "「そのかわり校舎には絶対入れないようにね」",
+      "speaker_offset": 79837,
+      "speaker": "佳奈多",
+      "id": "seen7004:321"
+    },
+    {
+      "line_id": 322,
+      "offset": 80131,
+      "byte_budget": 16,
+      "source": "「わかりました」",
+      "speaker_offset": 80154,
+      "speaker": "有月",
+      "id": "seen7004:322"
+    },
+    {
+      "line_id": 323,
+      "offset": 80446,
+      "byte_budget": 58,
+      "source": "「それじゃあしぃ、ここでおおすみさんと一緒に待ってるのよ」",
+      "speaker_offset": 80511,
+      "speaker": "有月",
+      "id": "seen7004:323"
+    },
+    {
+      "line_id": 324,
+      "offset": 80804,
+      "byte_budget": 22,
+      "source": "「えー、きもだめしぃ」",
+      "speaker_offset": 80833,
+      "speaker": "椎菜",
+      "id": "seen7004:324"
+    },
+    {
+      "line_id": 325,
+      "offset": 81125,
+      "byte_budget": 42,
+      "source": "「はぁ…あのね、キモ試しっていうのは――」",
+      "speaker_offset": 81174,
+      "speaker": "有月",
+      "id": "seen7004:325"
+    },
+    {
+      "line_id": 326,
+      "offset": 81432,
+      "byte_budget": 46,
+      "source": "有月さんが椎菜ちゃんにキモ試しの説明を始める。",
+      "speaker_offset": 81485,
+      "speaker": "",
+      "id": "seen7004:326"
+    },
+    {
+      "line_id": 327,
+      "offset": 81527,
+      "byte_budget": 32,
+      "source": "果たしてうまく伝わるのだろうか？",
+      "speaker_offset": 81566,
+      "speaker": "",
+      "id": "seen7004:327"
+    },
+    {
+      "line_id": 328,
+      "offset": 81855,
+      "byte_budget": 48,
+      "source": "「それじゃあ直枝くん、そろそろ行きましょうか？」",
+      "speaker_offset": 81910,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:328"
+    },
+    {
+      "line_id": 329,
+      "offset": 81966,
+      "byte_budget": 14,
+      "source": "「そうですね」",
+      "speaker_offset": 81987,
+      "speaker": "理樹",
+      "id": "seen7004:329"
+    },
+    {
+      "line_id": 330,
+      "offset": 82033,
+      "byte_budget": 46,
+      "source": "「そういえば、どういう組み合わせで行きます？」",
+      "speaker_offset": 82086,
+      "speaker": "理樹",
+      "id": "seen7004:330"
+    },
+    {
+      "line_id": 331,
+      "offset": 82378,
+      "byte_budget": 62,
+      "source": "「基本はペアで行くみたいよ。女子と女子で行く人もいるみたいね」",
+      "speaker_offset": 82447,
+      "speaker": "佳奈多",
+      "id": "seen7004:331"
+    },
+    {
+      "line_id": 332,
+      "offset": 82742,
+      "byte_budget": 50,
+      "source": "「とりあえず、直枝くんと能美さんペアは確定でしょ」",
+      "speaker_offset": 82799,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:332"
+    },
+    {
+      "line_id": 333,
+      "offset": 83102,
+      "byte_budget": 56,
+      "source": "「あーでも、にゅっふっふ。他に行きたい人がいたりする？」",
+      "speaker_offset": 83165,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:333"
+    },
+    {
+      "line_id": 334,
+      "offset": 83221,
+      "byte_budget": 26,
+      "source": "「いえ、僕はもちろんク…」",
+      "speaker_offset": 83254,
+      "speaker": "理樹",
+      "id": "seen7004:334"
+    },
+    {
+      "line_id": 335,
+      "offset": 83512,
+      "byte_budget": 70,
+      "source": "と、そこまで言ったところで袖を誰かに引っ張られていることに気が付いた。",
+      "speaker_offset": 83589,
+      "speaker": "",
+      "id": "seen7004:335"
+    },
+    {
+      "line_id": 336,
+      "offset": 83877,
+      "byte_budget": 18,
+      "source": "「あ、あの…リキ」",
+      "speaker_offset": 83902,
+      "speaker": "クド",
+      "id": "seen7004:336"
+    },
+    {
+      "line_id": 337,
+      "offset": 83948,
+      "byte_budget": 16,
+      "source": "「どうしたの？」",
+      "speaker_offset": 83971,
+      "speaker": "理樹",
+      "id": "seen7004:337"
+    },
+    {
+      "line_id": 338,
+      "offset": 84017,
+      "byte_budget": 34,
+      "source": "袖を引っ張っていたのはクドだった。",
+      "speaker_offset": 84058,
+      "speaker": "",
+      "id": "seen7004:338"
+    },
+    {
+      "line_id": 339,
+      "offset": 84347,
+      "byte_budget": 86,
+      "source": "「その、リキと一緒に行きたいとは思いますし、誘ってくれるのは本当にありがたいのですが」",
+      "speaker_offset": 84440,
+      "speaker": "クド",
+      "id": "seen7004:339"
+    },
+    {
+      "line_id": 340,
+      "offset": 84734,
+      "byte_budget": 44,
+      "source": "「私はごーすとも、暗いところも苦手でして…」",
+      "speaker_offset": 84785,
+      "speaker": "クド",
+      "id": "seen7004:340"
+    },
+    {
+      "line_id": 341,
+      "offset": 84831,
+      "byte_budget": 20,
+      "source": "もごもごと口ごもる。",
+      "speaker_offset": 84858,
+      "speaker": "",
+      "id": "seen7004:341"
+    },
+    {
+      "line_id": 342,
+      "offset": 84900,
+      "byte_budget": 40,
+      "source": "「えーっと、選ばないでほしいってこと？」",
+      "speaker_offset": 84947,
+      "speaker": "理樹",
+      "id": "seen7004:342"
+    },
+    {
+      "line_id": 343,
+      "offset": 85241,
+      "byte_budget": 40,
+      "source": "「あの、選んでほしいとは思いますけど…」",
+      "speaker_offset": 85288,
+      "speaker": "クド",
+      "id": "seen7004:343"
+    },
+    {
+      "line_id": 344,
+      "offset": 85582,
+      "byte_budget": 24,
+      "source": "「選ばれたくないのです」",
+      "speaker_offset": 85613,
+      "speaker": "クド",
+      "id": "seen7004:344"
+    },
+    {
+      "line_id": 345,
+      "offset": 85659,
+      "byte_budget": 12,
+      "source": "「うーん…」",
+      "speaker_offset": 85678,
+      "speaker": "理樹",
+      "id": "seen7004:345"
+    },
+    {
+      "line_id": 346,
+      "offset": 85724,
+      "byte_budget": 40,
+      "source": "ここまで嫌がってるとかわいそうだしなあ。",
+      "speaker_offset": 85771,
+      "speaker": "",
+      "id": "seen7004:346"
+    },
+    {
+      "line_id": 347,
+      "offset": 86060,
+      "byte_budget": 76,
+      "source": "「リキが私を選んで、キモ試しに参加しないということはできないものでしょうか」",
+      "speaker_offset": 86143,
+      "speaker": "クド",
+      "id": "seen7004:347"
+    },
+    {
+      "line_id": 348,
+      "offset": 86189,
+      "byte_budget": 32,
+      "source": "「うん、普通にできないと思うよ」",
+      "speaker_offset": 86228,
+      "speaker": "理樹",
+      "id": "seen7004:348"
+    },
+    {
+      "line_id": 349,
+      "offset": 86486,
+      "byte_budget": 22,
+      "source": "条件が無茶苦茶すぎる。",
+      "speaker_offset": 86515,
+      "speaker": "",
+      "id": "seen7004:349"
+    },
+    {
+      "line_id": 350,
+      "offset": 86804,
+      "byte_budget": 30,
+      "source": "「それで、誰と一緒に行くの？」",
+      "speaker_offset": 86841,
+      "speaker": "あーちゃん先輩",
+      "id": "seen7004:350"
+    }
+  ]
+}

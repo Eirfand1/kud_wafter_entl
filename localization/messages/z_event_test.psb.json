@@ -1,0 +1,357 @@
+{
+  "format": 1,
+  "script": "z_event_test.psb",
+  "messages": [
+    {
+      "id": "z_event_test:0",
+      "speaker_original": "全員",
+      "speaker_translation": "",
+      "original": "「ぜろ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:1",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「やったか！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:2",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「とんだよぉーーーっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:3",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「すごい…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:4",
+      "speaker_original": "氷室",
+      "speaker_translation": "",
+      "original": "「｜Хорошо《はらしょー》！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:5",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "煙は、一切蛇行しなかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:6",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ただ、ただまっすぐ登っている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:7",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "あっという間に、小さい点となった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:8",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「……っ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:9",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "クドが拳をぎゅっと握っている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:10",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぱっ、とパラシュートが開いて赤い色が見えた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:11",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そっと隣から伸ばされたクドの手を握る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:12",
+      "speaker_original": "椎菜",
+      "speaker_translation": "",
+      "original": "「あ、ながれぼし！　ええとおねがいしなくちゃしなくちゃっ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:13",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "氷室さんの言葉に背中を押され、クドはキーボードをゆっくりと叩いていく。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:14",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "モニターに文字が表示されていく。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:15",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ただそのまま読むだけではよくわからない言葉だった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:16",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "でも、だからこそのメッセージなのだろう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:17",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "この言葉遊びが、クドとクドのお母さんを繋ぐ言葉。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:18",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そもそも届くかどうかも不明だし、クドとの言葉遊びを思い出してくれるかどうかも確証がない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:19",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それでも、角度を調整しない限り、あのモジュールは大気圏で燃え尽きてしまうのだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:20",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「………」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:21",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "言葉を打ち終わったクドは、送信の為のEnterキーを押す直前に手を止めた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:22",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そして空を見上げる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:23",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「大丈夫だよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:24",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「リキ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:25",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぴ、ぴ、ぴ…",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:26",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "電子音で目が覚めた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:27",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「う…あ…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:28",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "世界からまるで色が抜けているようだ…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:29",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "コールタールの海に沈められたかのようにからだが重たい。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:30",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "目の前のモニターを文字が流れる…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:31",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "眩しい文字が…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:32",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "僕の目を焼くような白い文字がモニターを流れる…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:33",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「う…う…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:34",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ぶるぶるとこぶしが震えた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:35",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "夢は何も見なかった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:36",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ただ胸元にほのかな温もりがずっとあった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:37",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それが夢を見させなかったのかもしれない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:38",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "明け方の空に、一筋の銀を見たような気がした。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    }
+  ]
+}

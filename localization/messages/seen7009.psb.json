@@ -1,0 +1,1473 @@
+{
+  "format": 1,
+  "script": "seen7009.psb",
+  "messages": [
+    {
+      "id": "seen7009:0",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「部長、一緒に行きませんか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:1",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:2",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「え？　わわ、私！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:3",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "あまりに意外な人選だったのか、みんなが呆気にとられている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:4",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「能美さんが怖がっていたから、別の人にするとは思いましたが…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:5",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「まさかあーちゃん先輩を選ぶなんて」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:6",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「直枝くん。もしかしたら、すでに憑りつかれているんじゃ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:7",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「え？　そのくらい錯乱しないと私って選ばれないの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:8",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そ、そんなことはないですよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:9",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "まあ、かなり意外な人選だとは僕も思うけど。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:10",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「まあいいわ、いきましょうか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:11",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そ、そうですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:12",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "真っ暗な校舎内に足を踏み入れる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:13",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "生徒のいない校舎は信じられないくらい静かで、シーンという音が聞こえてきそうだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:14",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…矛盾してるけど。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:15",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "さて、まずは教室だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:16",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "指示に従って一つ目の教室に入る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:17",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「こう暗いと、なんだか不気味ですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:18",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「そうねー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:20",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「なんかこう、とんでもないものが出てきそうな――ふわぁぁぁぁぁぁぁ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:21",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「な、なんです！？　何かありましたか！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:22",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「な、なんかヌトッとした冷たいものが私の首筋にぃぃぃぃ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:23",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "部長の首筋を見てみると。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:24",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:25",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…コンニャクだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:26",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そしてたぶん、部長が発注ミスしたやつだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:27",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「これたぶん、部長が発注ミスしたせいですよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:28",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「発注ミスした呪いなのね！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:29",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いえ、そうじゃなくて」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:30",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "次の教室に向かう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:31",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「次は音楽室ですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:32",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ううううう、ものすごい雰囲気あるわね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:33",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「確かに、音楽室と言えばそういう話がいっぱいありますからね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:34",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「何も出ませんように！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:35",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "音楽室に入ると。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:36",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うわ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:37",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ひいいいいいぃぃぃぃぃぃぃぃぃぃぃぃ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:38",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "ピアノが音を立てたかと思うと、その影から血まみれのベートーヴェンが這い出してきた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:39",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "生徒だろうけどかなり気合が入っている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:40",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「こっちに近寄ってくる」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:41",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「あわ、あわわわわわわわわわわわわわわわ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:42",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「発注ミスの件はごめんなさいぃぃぃぃぃぃ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:43",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "いや、コンニャクの発注ミスでベートーヴェンは出てこないでしょう。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:44",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「なんまんだーなんまんだー！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:45",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「って、外国の方にお経って聞くのかしら？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:46",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いや、どうなんでしょう？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:47",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ここはやっぱり運命に乗せて、な・ん・まんだー！　みたいに言った方がいいのかしら」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:48",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "逆にバカにしてると思われないかな？",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:49",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "変な疑問を抱きながら音楽室を出た。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:50",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "次は図書室だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:51",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うわっ！　今度は何だ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:52",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "辺りからミシミシと音が聞こえ、照明が何度も点滅する。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:53",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "これはたぶん、ラップ現象だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:54",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「なになに？　なになになになに！？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:55",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ラップ現象ってやつだと思いますけど…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:56",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ひぃぃぃぃぃぃぃぃぃぃぃぃぃぃ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:57",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「大丈夫ですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:58",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「いやぁぁぁぁぁぁぁぁぁぁぁぁ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:59",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「部長」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:60",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「おたすけぇぇぇぇぇぇぇぇぇーーーー！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:61",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "お助けって、いつの時代だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:62",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それにしても部長、怖がり過ぎじゃないだろうか。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:63",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「きゃーーーーーーーーーーーーーー！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:64",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:65",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「って、あれ？　これ以上のことって起こらないの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:66",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え！？　起こってほしいんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:67",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「もうちょっとスリルがあってもいいと思うんだけどねー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:68",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "あれ？　さっきまでものすごく怖がってたのに…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:69",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「それじゃあ、次に行きましょうか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:70",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「はい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:71",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "よくわからない人だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:72",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あとは戻るだけですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:73",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「もう終わりかー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:74",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「もしかしたら、帰りのルートに何かあるかもしれませんけど、たぶん終わりです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:75",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「うーん。ちょっと不完全燃焼かなぁ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:76",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "不完全燃焼のわりに、かなり叫んでたけど…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:77",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ものすごく怖がってませんでした？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:78",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「…？　ものすごく怖がってたわよ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:79",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「それでも、まだやりたいんですか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:80",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「もちろん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:81",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…よくわからない人だ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:82",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「直枝くん。感情をストレートに出すっていうのは、大切なことよ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:83",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「え？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:84",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「悲しいときには泣いて、面白いときには笑って、怖いときには叫ぶ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:85",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「キモ試しで何が面白いって、怖がることと叫ぶこと。それをしなきゃもったいないでしょ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:86",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:87",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ここまでリアクションすれば、向こうだって脅かし甲斐があるんだし、お互い気持ちいいわよ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:88",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "なんていうか、面白い考え方をする人だなぁ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:89",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "二木さんや有月さんみたいに、自分の感情を表に出さないことを信条にする人もいる。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:90",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そんな中で部長は、自分の感情を表に出すことを信条にしているんだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:91",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「なんで急にそんなことを？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:92",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ん？　そうね…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:93",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「直枝くんやかなちゃんって、自分の気持ちをあんまり表に出さないでしょ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:94",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「だからちょっと、かまいたくなっちゃうのよねー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:95",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:96",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "なんか、こういう部分は恭介と似ている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:97",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「だから、同室の氷室さんにムラムラしちゃうのもいいと思うの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:98",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いや…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:99",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「同棲する三人での三角関係！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:100",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ちょっと」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:101",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「しかも夏限定の期限付き。さて、直枝くんは最後にどちらを選ぶのだろうか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:102",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「８月１２日公開、サマ－ラブロケット。カミングスーン！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:103",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「タイトルがダサい！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:104",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「邦画の恋愛もののタイトルってこんな感じよね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:105",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ちなみに、ラストの部分で打ち上げられるロケットを見てる女の子がいて、そのロケットに乗った男の子が首から下げられたロケットの中を見ているの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:106",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「どっちを選んだのかは、秘密のまま終了。ロケットとロケットがかかっているの」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:107",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「全体的に古臭いです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:108",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「…えー」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:109",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "っていうかそういう問題じゃない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:110",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "せっかくちょっと尊敬したのに。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:111",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「でもまあ、何かあったら表に出すといいわよ。ううん、出さないとダメ」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:112",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「…」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:113",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "たぶん、これに関しては本心なんだろうな。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:114",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「わかりました。それじゃあ次からは僕も、大声で叫びます」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:115",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「うんうん、そうしなさい」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:116",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そんなことを話しながら廊下を進もうと思うと。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:118",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ん？　…うわぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁぁ！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:119",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "とりあえず大げさに驚いてみた。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:120",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「え？　ど、どうしたの？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:121",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あそこ…椎菜ちゃんですかね？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:122",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「椎菜ちゃん？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:123",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「今、子供が走って行ったように見えたんですけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:124",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "目を凝らすと、遠くの廊下の角を子供が走っていく。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:125",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「なるほど、最後の仕掛けね？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:126",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「かもしれませんね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:127",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「それじゃあ、思いっきり怖がってあげましょうか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:128",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そうですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:129",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "椎菜ちゃんを追って廊下を走る。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:130",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そして、彼女が曲がった角に辿り着くと。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:131",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「いやぁぁぁぁぁぁぁぁぁーーーーーーーーー！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:132",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「うわぁぁぁぁぁぁぁぁぁぁーーーーーーーーー！」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:133",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ってあれ？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:134",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「いませんね？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:135",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「どこに行ったのかしら？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:136",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "辺りに目を凝らすけど、見つかりそうもない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:137",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「まあいいわ。戻りましょうか」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:138",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「そうですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:139",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "こうして僕たちは校舎を後にした。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:140",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふー、お二人ともおかえりなさいなのです」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:141",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「ただいま」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:142",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「どうでした？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:143",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「そこそこ楽しんできたわよ。ね、直枝くん」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:144",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あはは、そうですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:145",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「なんだかお二人とも、すっきりした顔をしていますね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:146",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「ええ、おもいっっっっきり叫んできたからね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:147",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:148",
+      "speaker_original": "理樹",
+      "speaker_translation": "",
+      "original": "「あ、そういえば椎菜ちゃんは戻ってきてる？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:149",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「はい？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:150",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「えっと、何のことでしょう？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:151",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "有月さんが心底不思議そうな顔を浮かべている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:152",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「あの…しぃならここでずっと寝てましたけど？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:153",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「え？　私たち、校内で子供が走ってるのを見たんだけど」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:154",
+      "speaker_original": "有月",
+      "speaker_translation": "",
+      "original": "「ずっとここにいましたけど？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:155",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "それじゃあ、僕達が見た子供って。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:156",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふ！？　ストレルカもおおすみさんもどうしましたか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:157",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "二匹が僕達の近くに吠えかかっている。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:158",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "…。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:159",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "考えないようにした方がいいかもしれない。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:160",
+      "speaker_original": "あーちゃん先輩",
+      "speaker_translation": "",
+      "original": "「か、解散にしましょうか？」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:161",
+      "speaker_original": "佳奈多",
+      "speaker_translation": "",
+      "original": "「そ、そうですね」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:162",
+      "speaker_original": "クド",
+      "speaker_translation": "",
+      "original": "「わふ～…なにか聞いてはいけないことを聞いてしまった気がします」",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:163",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "今日僕は、部長からいくつかのことを学んだ。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    },
+    {
+      "id": "seen7009:164",
+      "speaker_original": "",
+      "speaker_translation": "",
+      "original": "そのうちの一つは、人間、本当に怖いときには、叫ぶこともできない…ということだった。",
+      "translation": "",
+      "status": "untranslated",
+      "notes": ""
+    }
+  ]
+}
