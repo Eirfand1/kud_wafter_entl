@@ -19,6 +19,7 @@
 # Legacy exports and generated probe data
 /translations/
 /font-trial/*.psb.json
+/font-trial/previews/
 /scale-probe/*.psb.json
 
 # Generated validation reports, not translation JSON or technical manifests

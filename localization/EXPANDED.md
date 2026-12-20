@@ -22,7 +22,7 @@ python3 patch.py expanded-build
 python3 patch.py expanded-bundle
 ```
 
-The default ISO output is `Kud Wafter - Opening 125 EN Fix 1.iso`. The bundle command creates a ZIP containing rebuilt scripts and a manifest, not a complete ISO.
+The default ISO output is `Kud Wafter - Opening 125 EN Font 4.iso`. The bundle command creates a ZIP containing rebuilt scripts and a manifest, not a complete ISO.
 
 Outputs are never overwritten. Use `--output 'New build.iso'` to choose another filename, or `--iso 'path/to/game.iso'` to locate your source ISO.
 
@@ -42,7 +42,8 @@ Drafts supplied with `--draft` override matching base translations for that buil
 
 ## Rendering and Limits
 
-- English input uses printable ASCII, converted to full-width Latin characters from the original Japanese font.
+- English dialogue input uses printable ASCII, converted to full-width Latin characters from the original Japanese font with ASCII spaces (probe 4 profile).
+- The selected profile was reviewed on a physical PSP in the typography probe. The full opening build still needs a playback check.
 - The font has not been fully adapted for English. Proportional Latin font support is not implemented.
 - Each translated page uses `[scale=85,85]` and `[/scale]`.
 - The default layout is 32 columns and up to three lines per source segment. Preview estimates layout; it is not a PSP renderer.

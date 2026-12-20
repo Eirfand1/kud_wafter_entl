@@ -40,8 +40,8 @@ def main(argv=None):
         if action == 'preview':
             forwarded.extend(['--message', args.message_id])
         if action in ('build', 'bundle'):
-            default_name = ('Kud Wafter - Opening 125 EN Fix 1.iso' if action == 'build'
-                            else 'Kud Wafter - Opening 125 EN Fix 1 Scripts.zip')
+            default_name = ('Kud Wafter - Opening 125 EN Font 4.iso' if action == 'build'
+                            else 'Kud Wafter - Opening 125 EN Font 4 Scripts.zip')
             forwarded.extend(['--output', args.output or str(ROOT / default_name)])
         if args.report:
             forwarded.extend(['--report', args.report])

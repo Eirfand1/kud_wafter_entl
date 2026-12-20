@@ -24,6 +24,11 @@ SUPPORTED = {'[cut]', '[enter]'}
 MAX_STRING_BYTES = 251
 
 
+def encode_display_text(text):
+    """Probe 4 profile: full-width Latin/JIS punctuation with ASCII spaces."""
+    return encode_trial_text(text, 'fullwidth').replace(b'\x81\x40', b' ')
+
+
 def compile_text(original, translated, columns=32, lines_per_page=3, paginate=False):
     if paginate:
         raise ValueError('Automatic pagination disabled after PSP return-to-title report; use an explicit display_translation instead')
@@ -48,7 +53,7 @@ def compile_text(original, translated, columns=32, lines_per_page=3, paginate=Fa
         pages.append(lines)
     encoded_pages = []
     for lines in pages:
-        body = b'[enter]'.join(encode_trial_text(line, 'fullwidth') if line else b'' for line in lines)
+        body = b'[enter]'.join(encode_display_text(line) if line else b'' for line in lines)
         encoded_pages.append(b'[scale=85,85]' + body + b'[/scale]')
     encoded = b'[cut]'.join(encoded_pages)
     if encoded.count(b'[cut]') != original.count('[cut]'):

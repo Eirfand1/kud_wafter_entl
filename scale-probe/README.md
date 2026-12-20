@@ -1,6 +1,6 @@
 # Font Scale Probe
 
-An isolated test of the game's native `[scale=85,85]` tag with full-width Latin text.
+This probe checks the game's `[scale=85,85]` tag with full-width Latin text.
 
 Only opening message `seen2718:6` is changed:
 
@@ -8,7 +8,7 @@ Only opening message `seen2718:6` is changed:
 The silence grows awkward.
 ```
 
-All other dialogue remains Japanese. This probe is not the translated opening build.
+Everything else stays in Japanese. For the English opening, use the [main build](../README.md) instead.
 
 ## Build
 
@@ -19,10 +19,8 @@ python3 tools/create_scale_probe.py
 python3 tools/kud_text.py build '3119 - Kud Wafter - Converted Edition (Japan) (v1.03).iso' scale-probe/seen2718.psb.json --output 'Font Probe.iso'
 ```
 
-The generator and builder require new output filenames. Generated probe JSON and ISO files are excluded from Git.
+Both commands refuse to overwrite existing files. Generated probe JSON and ISOs are ignored by Git.
 
 ## Test
 
-Start a New Game and check the English message for font size, spacing, punctuation, and visible formatting tags. Confirm that the next Japanese message returns to its normal appearance.
-
-For the translated opening, use the commands in the [project README](../README.md).
+Start a New Game. Check the English line for size, spacing, and punctuation. Formatting tags should not appear on screen, and the next Japanese message should look normal.

@@ -1,10 +1,10 @@
 # Translation Guide
 
-This directory contains the source text, English translations, character names, and metadata used by the patch builder.
+Translation files and source metadata for the patch builder.
 
 ## Files
 
-- `drafts/seen2718-0000-0124.json`: the 125 translated opening entries.
+- `drafts/`: English batches covering the first 218 entries. See the [batch list](drafts/README.md).
 - `names-english.json`: Japanese speaker labels mapped to English names.
 - `messages/*.psb.json`: scene text and base translations.
 - `technical/*.psb.json`: source hashes and record metadata. Do not edit.
@@ -12,7 +12,7 @@ This directory contains the source text, English translations, character names, 
 
 ## Editing Text
 
-Edit the opening batch in `drafts/seen2718-0000-0124.json`:
+Edit the matching batch in `drafts/`. Each entry looks like this:
 
 ```json
 {
@@ -26,13 +26,13 @@ Edit the opening batch in `drafts/seen2718-0000-0124.json`:
 ```
 
 - `translation`: the complete English draft.
-- `display_translation`: an optional shorter caption used in-game instead of `translation`.
-- `status`: `untranslated`, `draft`, or `reviewed`. This tracks progress, not whether text is included in a build.
-- `notes`: editorial comments, not included in the game.
+- `display_translation`: a shorter in-game caption, if the full draft does not fit.
+- `status`: `untranslated`, `draft`, or `reviewed`. The builder does not filter entries by status.
+- `notes`: translator comments. These do not appear in the game.
 
-Keep IDs, Japanese source text, speaker labels, hashes, and source tags unchanged. Do not delete untranslated entries. Save files as UTF-8 JSON without comments or trailing commas.
+Leave IDs, Japanese source text, speaker labels, hashes, and control tags unchanged. Keep untranslated entries too. Save as UTF-8 JSON, without comments or trailing commas.
 
-Write translations using ordinary printable ASCII characters. The builder converts them to full-width Latin characters and maps quotation marks to standard JIS punctuation. Use straight quotes and `...` in the JSON input.
+Write English in printable ASCII, using straight quotes and `...`. The builder converts letters to full-width Latin, keeps ASCII spaces, and uses standard JIS punctuation at 85% text scale. It does not shorten text or add pages automatically.
 
 ## Character Names
 
@@ -41,11 +41,12 @@ Edit `names-english.json`, preserving the Japanese keys:
 ```json
 {
   "クド": "Kud",
-  "理樹": "Riki"
+  "理樹": "Riki",
+  "テレビニュース": "TV News"
 }
 ```
 
-These mappings apply to speaker labels on translated messages. Names appearing inside dialogue must also be translated in the text itself.
+These names are used for speaker labels on translated messages. Translate names inside dialogue separately.
 
 ## Validate and Build
 
@@ -57,6 +58,6 @@ python3 patch.py expanded-preview seen2718:12
 python3 patch.py expanded-build
 ```
 
-The opening draft is included by default. For other batches, pass each file with a separate `--draft` option, including every batch you want to apply.
+These commands use the first 125 entries only. For the current 218-entry build, use the commands in the [project README](../README.md). Each `--draft` replaces the default batch list, so include all the batches you need.
 
-Back up your saves and start a New Game when testing a build. See [builder details](EXPANDED.md) and the [draft guide](drafts/README.md).
+Back up your saves and start a New Game for each build. Layout and byte limits are covered in the [builder notes](EXPANDED.md).

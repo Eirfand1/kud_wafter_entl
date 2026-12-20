@@ -1,0 +1,344 @@
+{
+  "format": 1,
+  "script": "seen2718.psb",
+  "source_sha256": "6f731d0c9d2a1461651c50f5c60ede7a81424bb0d83372971d471e40e5e48eab",
+  "messages": [
+    {
+      "id": "seen2718:125",
+      "speaker_original": "クド",
+      "original": "「井ノ原さんが柔軟体操の時に言っていました。オレは筋肉だ、と」",
+      "translation": "While we were stretching, Inohara said, 'I am muscle.'",
+      "status": "draft",
+      "notes": "Full-meaning draft. Preserve Masato's literal muscle joke."
+    },
+    {
+      "id": "seen2718:126",
+      "speaker_original": "理樹",
+      "original": "「意味はよくわからないけど、確かに真人は筋肉だね」",
+      "translation": "I'm not sure what that means, but Masato certainly is all muscle.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:127",
+      "speaker_original": "クド",
+      "original": "「二人のこと、応援してるぜ…骨を支え、つなげる筋肉のように。そしてオレは身を引こう…」",
+      "translation": "'I'm rooting for you two... like muscles supporting and connecting bones. And now I'll step aside...'",
+      "display_translation": "'I'm backing you two... like muscles supporting bones. Now I'll step aside...'",
+      "status": "draft",
+      "notes": "Explicit display caption. Full muscle metaphor retained in translation; the next lines complete the quotation's joke."
+    },
+    {
+      "id": "seen2718:128",
+      "speaker_original": "理樹",
+      "original": "「え？」",
+      "translation": "Huh?",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:129",
+      "speaker_original": "",
+      "original": "身を引こうって…まさか真人はクドの事を…！？",
+      "translation": "He'll step aside...? Don't tell me Masato has feelings for Kud...!?",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:130",
+      "speaker_original": "クド",
+      "original": "「…リキから」",
+      "translation": "'...from Riki.'",
+      "status": "draft",
+      "notes": "Full-meaning draft. Completes Masato's quotation in entry 127; keep the delayed Riki reveal."
+    },
+    {
+      "id": "seen2718:131",
+      "speaker_original": "理樹",
+      "original": "「うわぁっ、そこで言われるとなんか気持ちわるっ」",
+      "translation": "Whoa! Adding that at the end makes it sound kind of creepy!",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:132",
+      "speaker_original": "",
+      "original": "身を引かない場合はどうなるの！？",
+      "translation": "What would happen if he DIDN'T step aside!?",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:133",
+      "speaker_original": "クド",
+      "original": "「いつもどおりだった井ノ原さんですが…去るとき背中に涙が見えました」",
+      "translation": "Inohara seemed his usual self... but his back seemed to be crying as he walked away.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Preserve Kud's figurative description of his departing back."
+    },
+    {
+      "id": "seen2718:134",
+      "speaker_original": "クド",
+      "original": "「友情ってすばらしいです…」",
+      "translation": "Friendship is such a wonderful thing...",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:135",
+      "speaker_original": "",
+      "original": "クドはぐっと拳を握りこんで感動しているようだった。",
+      "translation": "Kud clenches her fist tightly, clearly moved.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:136",
+      "speaker_original": "理樹",
+      "original": "「いや、まぁ、その…」",
+      "translation": "Well, I mean, um...",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:137",
+      "speaker_original": "クド",
+      "original": "「リキ。私たち、井ノ原さんに応援されています」",
+      "translation": "Riki, Inohara is rooting for us.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:138",
+      "speaker_original": "クド",
+      "original": "「がんばれよって頭をぽんぽん、してくださいましたよ？」",
+      "translation": "He even patted me on the head and said, 'Good luck!'",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:139",
+      "speaker_original": "理樹",
+      "original": "「そっか。真人らしいや」",
+      "translation": "I see. That's just like Masato.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:140",
+      "speaker_original": "",
+      "original": "真人はやっぱり真人だった。",
+      "translation": "Masato is still Masato, after all.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:141",
+      "speaker_original": "クド",
+      "original": "「そういうわけで走った後だから、実はおなかがぐーぐーさんです」",
+      "translation": "So, after all that running, my tummy is actually going grumble-grumble.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Keep Kud's playful wording."
+    },
+    {
+      "id": "seen2718:142",
+      "speaker_original": "理樹",
+      "original": "「じゃあなおさら待たせてごめんね、クド」",
+      "translation": "Then I'm even more sorry I kept you waiting, Kud.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:143",
+      "speaker_original": "クド",
+      "original": "「いえいえ。この子たちと遊んでいましたからだいじょぶです」",
+      "translation": "Oh, no, it's fine. I was playing with these little ones.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:144",
+      "speaker_original": "クド",
+      "original": "「食堂へ行きましょう、リキ」",
+      "translation": "Let's go to the cafeteria, Riki.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:145",
+      "speaker_original": "理樹",
+      "original": "「うん」",
+      "translation": "Sure.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:146",
+      "speaker_original": "",
+      "original": "立ち上がったクドと一緒に、学食へ向かった。",
+      "translation": "Kud gets up, and we head to the school cafeteria together.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:147",
+      "speaker_original": "クド",
+      "original": "「今日はどうしましょうかー…」",
+      "translation": "What should we have today...?",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:148",
+      "speaker_original": "",
+      "original": "といっても選択肢はＡ定食かＢ定食しかない。",
+      "translation": "Not that there's much choice. It's either set meal A or B.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:149",
+      "speaker_original": "理樹",
+      "original": "「今日のＢ定食はなにかな」",
+      "translation": "What's set meal B today?",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:150",
+      "speaker_original": "クド",
+      "original": "「ミックスサンドとミックスサラダですね」",
+      "translation": "Assorted sandwiches and a mixed salad.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:151",
+      "speaker_original": "",
+      "original": "洋風朝食セットと言ったところか。",
+      "translation": "A Western-style breakfast set, I guess.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:152",
+      "speaker_original": "理樹",
+      "original": "「Ｂにしよう。クドはどうする？」",
+      "translation": "I'll have B. What about you, Kud?",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:153",
+      "speaker_original": "クド",
+      "original": "「リキと同じでよいです」",
+      "translation": "I'll have the same as you, Riki.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:154",
+      "speaker_original": "理樹",
+      "original": "「そっか」",
+      "translation": "Okay.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:155",
+      "speaker_original": "",
+      "original": "ぴ。ぴ。食券を買う。",
+      "translation": "Beep. Beep. I buy our meal tickets.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:156",
+      "speaker_original": "理樹",
+      "original": "「トレイは僕が運ぶから、お茶用意してくれないかな、クド」",
+      "translation": "I'll carry the trays. Could you get the tea, Kud?",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:157",
+      "speaker_original": "クド",
+      "original": "「らじゃーです。あ、リキ」",
+      "translation": "Roger that! Oh, Riki?",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:158",
+      "speaker_original": "理樹",
+      "original": "「うん？」",
+      "translation": "Hmm?",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:159",
+      "speaker_original": "クド",
+      "original": "「座る席ですけど、窓際のテレビが見られる席にしてよいですか？」",
+      "translation": "About our seats, may we sit by the window where we can see the TV?",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:160",
+      "speaker_original": "理樹",
+      "original": "「うん、いいよ」",
+      "translation": "Sure, that's fine.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:161",
+      "speaker_original": "クド",
+      "original": "「じゃそこにお茶持っていきますー」",
+      "translation": "Then I'll bring the tea over there!",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:162",
+      "speaker_original": "",
+      "original": "クドが給湯機へ向かう。",
+      "translation": "Kud heads to the hot-water dispenser.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:163",
+      "speaker_original": "",
+      "original": "カウンターでＢ定食セットをふたつ、受け取って窓際の席へ。",
+      "translation": "I pick up two set B meals at the counter and head to a table by the window.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:164",
+      "speaker_original": "",
+      "original": "クドは窓際の席でテレビのリモコンを持って座っていた。",
+      "translation": "Kud is sitting by the window with the TV remote in her hand.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:165",
+      "speaker_original": "",
+      "original": "緑茶の香りがふわりと漂っている。",
+      "translation": "The scent of green tea drifts through the air.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:166",
+      "speaker_original": "",
+      "original": "どうしてかと思ったら湯飲み茶碗が４つも用意されていた。",
+      "translation": "I wonder why it's so strong, then notice she's set out four whole cups of tea.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    }
+  ]
+}

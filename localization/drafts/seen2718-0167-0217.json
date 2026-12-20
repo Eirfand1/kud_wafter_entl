@@ -1,0 +1,423 @@
+{
+  "format": 1,
+  "script": "seen2718.psb",
+  "source_sha256": "6f731d0c9d2a1461651c50f5c60ede7a81424bb0d83372971d471e40e5e48eab",
+  "messages": [
+    {
+      "id": "seen2718:167",
+      "speaker_original": "テレビニュース",
+      "original": "『…融危機対策により株価等経済指標はようやく下げ止まったと言えます』",
+      "translation": "...Measures to address the financial crisis have finally halted the decline in stock prices and other economic indicators.",
+      "display_translation": "...Crisis measures have finally halted falls in stocks and other economic indicators.",
+      "status": "draft",
+      "notes": "Explicit news caption. Source begins mid-sentence; retain the leading ellipsis."
+    },
+    {
+      "id": "seen2718:168",
+      "speaker_original": "テレビニュース",
+      "original": "『｜環太平洋経済機構《ＲＰＥＯ》は財務担当相会議において次世代プロジェクトを発表…』",
+      "translation": "The Rim of the Pacific Economics Organization, or RPEO, announced a next-generation project at a meeting of finance ministers...",
+      "display_translation": "RPEO announced a next-generation project at a meeting of finance ministers...",
+      "status": "draft",
+      "notes": "Explicit news caption. Full organization name follows the source English in entry 178. Source ruby is rendered as plain English."
+    },
+    {
+      "id": "seen2718:169",
+      "speaker_original": "クド",
+      "original": "「……」",
+      "translation": "...",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:170",
+      "speaker_original": "理樹",
+      "original": "「クド、お待たせ」",
+      "translation": "Sorry to keep you waiting, Kud.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:171",
+      "speaker_original": "",
+      "original": "クドは窓際の席から見えるテレビに向けている視線を戻した。",
+      "translation": "Kud turns her gaze back from the TV she can see from our window-side seats.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:172",
+      "speaker_original": "クド",
+      "original": "「おかえりなさいです、リキ」",
+      "translation": "Welcome back, Riki.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:173",
+      "speaker_original": "",
+      "original": "トレイをおいて椅子に腰掛ける。",
+      "translation": "I set down the trays and take a seat.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:174",
+      "speaker_original": "理樹",
+      "original": "「海外ニュース？」",
+      "translation": "International news?",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:175",
+      "speaker_original": "",
+      "original": "修学旅行後ぐらいだっただろうか。",
+      "translation": "Was it sometime after the school trip?",
+      "status": "draft",
+      "notes": "Full-meaning draft. The next entry completes the recollection."
+    },
+    {
+      "id": "seen2718:176",
+      "speaker_original": "",
+      "original": "アナログテレビが液晶テレビに替えられたのは。",
+      "translation": "When they replaced the old analog TV with an LCD one, I mean.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:177",
+      "speaker_original": "",
+      "original": "画面テロップに出ている『ＲＰＥＯ』の解説をみながら訊ねた。",
+      "translation": "I ask while reading the on-screen explanation of 'RPEO.'",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:178",
+      "speaker_original": "",
+      "original": "『Rim of the Pacific Economics Organization』",
+      "translation": "'Rim of the Pacific Economics Organization'",
+      "status": "draft",
+      "notes": "Preserve the fictional organization's source English, including Economics."
+    },
+    {
+      "id": "seen2718:179",
+      "speaker_original": "",
+      "original": "日本ってこれに加盟してたっけ？",
+      "translation": "Is Japan a member of that?",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:180",
+      "speaker_original": "",
+      "original": "社会の時事問題に関係するかもしれないからあとで調べておこう。",
+      "translation": "It might come up in social studies as a current affairs question, so I'll look it up later.",
+      "display_translation": "I'll look it up later. It might come up in current affairs for social studies.",
+      "status": "draft",
+      "notes": "Explicit display caption. Complete classroom context retained in translation."
+    },
+    {
+      "id": "seen2718:181",
+      "speaker_original": "クド",
+      "original": "「はいです」",
+      "translation": "Yes, it is.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Answers the spoken question about international news in entry 174."
+    },
+    {
+      "id": "seen2718:182",
+      "speaker_original": "理樹",
+      "original": "「やっぱり故郷のことは気になる？」",
+      "translation": "You still worry about things back home?",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:183",
+      "speaker_original": "クド",
+      "original": "「そうですね、海外ニュースをやってると見てしまいます」",
+      "translation": "Yes. Whenever the international news is on, I find myself watching.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:184",
+      "speaker_original": "クド",
+      "original": "「あまり報道されないんですけどね。小さな国ですから」",
+      "translation": "It hardly ever makes the news, though. It's such a small country.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:185",
+      "speaker_original": "",
+      "original": "その筋では有名なはずなんですけど、とクドの呟きが漏れる。",
+      "translation": "'It should be well known in certain circles, though,' Kud murmurs.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Do not specify the unnamed field."
+    },
+    {
+      "id": "seen2718:186",
+      "speaker_original": "クド",
+      "original": "「温暖化関連のニュースのとき、ちらっと流れるだけでしょうか」",
+      "translation": "Maybe it only gets a brief mention in reports about global warming.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:187",
+      "speaker_original": "クド",
+      "original": "「島のひとつが沈んだとき、もっとニュースになると思ったんですけど、新聞に載ってませんでした」",
+      "translation": "When one of our islands sank, I thought it would get more news coverage, but it wasn't even in the newspaper.",
+      "display_translation": "When one of our islands sank, I expected more news. It wasn't even in the paper.",
+      "status": "draft",
+      "notes": "Explicit display caption. Complete expectation of news coverage retained in translation."
+    },
+    {
+      "id": "seen2718:188",
+      "speaker_original": "クド",
+      "original": "「とても悲しかったです」",
+      "translation": "It made me very sad.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:189",
+      "speaker_original": "",
+      "original": "僕からミックスサンドの皿を受け取るクド。",
+      "translation": "Kud takes the plate of assorted sandwiches from me.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:190",
+      "speaker_original": "理樹",
+      "original": "「島が沈んだって…海面上昇のこと？」",
+      "translation": "An island sank...? You mean because of rising sea levels?",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:191",
+      "speaker_original": "",
+      "original": "異常気象のせいだというが、海面が少しずつあがっているらしい。",
+      "translation": "Apparently, sea levels are gradually rising. They say abnormal weather is to blame.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Preserve the narrator's account rather than revising its science."
+    },
+    {
+      "id": "seen2718:192",
+      "speaker_original": "",
+      "original": "海水面の高さを基準とした高さを海抜と言うが、その海抜が低いところは、海面が上がれば沈んでしまう。",
+      "translation": "Elevation above sea level is measured relative to the ocean's surface. Places with low elevations will be submerged if the sea rises.",
+      "display_translation": "Elevation is height above sea level. Low-lying places go under when the sea rises.",
+      "status": "draft",
+      "notes": "Explicit display caption. Complete definition and consequence retained in translation."
+    },
+    {
+      "id": "seen2718:193",
+      "speaker_original": "クド",
+      "original": "「沈んだ島の名前、『｜ヴィチロークβ島《おーすとらふ・う゛ぃちろーく・べーた》』って言うんですけどね」",
+      "translation": "The island that sank was called Vichirok Beta Island.",
+      "status": "draft",
+      "notes": "Provisional island romanization; review against later terminology. Source ruby's ostrov means island; beta is written in ASCII."
+    },
+    {
+      "id": "seen2718:194",
+      "speaker_original": "クド",
+      "original": "「リキは知ってますか？」",
+      "translation": "Have you heard of it, Riki?",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:195",
+      "speaker_original": "",
+      "original": "僕は首を振った。",
+      "translation": "I shake my head.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:196",
+      "speaker_original": "クド",
+      "original": "「ダイビングとかで有名だったんですよ。珊瑚礁がとてもきれいなところで…」",
+      "translation": "It was famous for diving and things like that. The coral reefs were so beautiful...",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:197",
+      "speaker_original": "クド",
+      "original": "「小さめのブルーホールが名所だったんです」",
+      "translation": "Its main attraction was a rather small blue hole.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:198",
+      "speaker_original": "理樹",
+      "original": "「ブルーホール？」",
+      "translation": "A blue hole?",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:199",
+      "speaker_original": "",
+      "original": "クドは携帯を手に取るとボタンを押して写真のひとつを見せてくれた。",
+      "translation": "Kud picks up her phone, presses a button, and shows me one of her photos.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:200",
+      "speaker_original": "",
+      "original": "珊瑚礁の島の中に、小さな穴がぽっかりと空いている。",
+      "translation": "There is a small, open hole in the middle of the coral island.",
+      "status": "draft",
+      "notes": "Full-meaning draft. Describes the photo, not a new event."
+    },
+    {
+      "id": "seen2718:201",
+      "speaker_original": "",
+      "original": "周囲の海はエメラルドグリーンなのに、そこだけ深い青が丸く映っていた。",
+      "translation": "The sea around it is emerald green, but that one circle is a deep blue.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:202",
+      "speaker_original": "理樹",
+      "original": "「きれいだね…」",
+      "translation": "It's beautiful...",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:203",
+      "speaker_original": "クド",
+      "original": "「この写真は水没前に撮られた写真です」",
+      "translation": "This photo was taken before the island went underwater.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:204",
+      "speaker_original": "クド",
+      "original": "「島が沈んでしまったあと、色が濁ってしまったのですよ」",
+      "translation": "After the island sank, the color turned murky.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:205",
+      "speaker_original": "クド",
+      "original": "「テヴアはこの島が沈んで、また狭くなってしまいました…」",
+      "translation": "With that island gone, Tebwa has become even smaller...",
+      "status": "draft",
+      "notes": "Use Tebwa for the fictional country; keep consistent in later batches."
+    },
+    {
+      "id": "seen2718:206",
+      "speaker_original": "クド",
+      "original": "「観光資源のひとつが無くなってしまって、国営航空会社の株価が下がったらしいです」",
+      "translation": "With one of our tourist attractions gone, apparently the state-owned airline's share price fell.",
+      "display_translation": "Losing that tourist attraction apparently sent the state airline's share price down.",
+      "status": "draft",
+      "notes": "Explicit display caption. Complete causal account retained in translation."
+    },
+    {
+      "id": "seen2718:207",
+      "speaker_original": "クド",
+      "original": "「でもお隣の国よりはましかもなんですけど」",
+      "translation": "But perhaps we're still better off than our neighboring country.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:208",
+      "speaker_original": "クド",
+      "original": "「お隣の島国は、島がほとんど沈んでしまってオーストラリアへの移住を余儀なくされたのですよ」",
+      "translation": "Almost all the islands in the neighboring island nation sank, forcing its people to move to Australia.",
+      "display_translation": "Our neighbor's islands mostly sank. Its people had to move to Australia.",
+      "status": "draft",
+      "notes": "Explicit display caption. Full description of the neighboring island nation retained in translation."
+    },
+    {
+      "id": "seen2718:209",
+      "speaker_original": "",
+      "original": "呟くクド。",
+      "translation": "Kud murmurs the words.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:210",
+      "speaker_original": "",
+      "original": "なんと言ったらいいかわからなかった僕は、しばらく置いた間のあと、ようやく口にした。",
+      "translation": "I don't know what to say. After a long pause, I finally manage to speak.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:211",
+      "speaker_original": "理樹",
+      "original": "「…僕らの知らないところでは色々なことが起こってるんだろうけどね」",
+      "translation": "...I guess all sorts of things are happening in places we know nothing about.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:212",
+      "speaker_original": "理樹",
+      "original": "「その全てを知ることはできないよね」",
+      "translation": "But we can't know about all of them, can we?",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:213",
+      "speaker_original": "クド",
+      "original": "「そんなことができるのは奇跡を起こせる神さまだけですよ」",
+      "translation": "Only a god who can work miracles could do that.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:214",
+      "speaker_original": "クド",
+      "original": "「私たちは神さまではありませんから、奇跡なんて起こせないのです」",
+      "translation": "We're not gods, so we can't work miracles.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:215",
+      "speaker_original": "",
+      "original": "つけあわせのクレソンをよけてからクドはサンドイッチをつまむ。",
+      "translation": "Kud moves the watercress garnish aside, then picks up a sandwich.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    },
+    {
+      "id": "seen2718:216",
+      "speaker_original": "クド",
+      "original": "「鳥のはばたきが気象の変化をもたらす、とか偉い学者さんは言ったみたいですけど」",
+      "translation": "Though apparently some great scholar said that a bird flapping its wings can cause changes in the weather.",
+      "display_translation": "A great scholar apparently said a bird's wingbeats can change the weather, though.",
+      "status": "draft",
+      "notes": "Explicit display caption. Preserve the source's bird rather than substituting a butterfly."
+    },
+    {
+      "id": "seen2718:217",
+      "speaker_original": "クド",
+      "original": "「誰かが知らないニュース、というのはきっとあとで影響を及ぼすのでしょうね」",
+      "translation": "I suppose even news someone never hears about will affect them later on.",
+      "status": "draft",
+      "notes": "Full-meaning draft."
+    }
+  ]
+}
