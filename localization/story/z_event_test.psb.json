@@ -1,0 +1,319 @@
+{
+  "format": 1,
+  "script": "z_event_test.psb",
+  "source_sha256": "078eadc61eefd3e6ddbbb05624b90877f633aeb7fd361b604ff68c14ea18fa30",
+  "messages": [
+    {
+      "id": "z_event_test:0",
+      "speaker_original": "全員",
+      "original": "「ぜろ！」",
+      "translation": "*lick*!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:1",
+      "speaker_original": "理樹",
+      "original": "「やったか！？」",
+      "translation": "Did you do it!?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:2",
+      "speaker_original": "椎菜",
+      "original": "「とんだよぉーーーっ」",
+      "translation": "It's sooo goood!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:3",
+      "speaker_original": "有月",
+      "original": "「すごい…」",
+      "translation": "Wow...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:4",
+      "speaker_original": "氷室",
+      "original": "「｜Хорошо《はらしょー》！」",
+      "translation": "Excellent!",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:5",
+      "speaker_original": "",
+      "original": "煙は、一切蛇行しなかった。",
+      "translation": "The smoke didn't meander at all.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:6",
+      "speaker_original": "",
+      "original": "ただ、ただまっすぐ登っている。",
+      "translation": "I'm just climbing straight up.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:7",
+      "speaker_original": "",
+      "original": "あっという間に、小さい点となった。",
+      "translation": "I wasted no time in getting a small point.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:8",
+      "speaker_original": "クド",
+      "original": "「……っ」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:9",
+      "speaker_original": "",
+      "original": "クドが拳をぎゅっと握っている。",
+      "translation": "I could see Kud clenching her fists.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:10",
+      "speaker_original": "",
+      "original": "ぱっ、とパラシュートが開いて赤い色が見えた。",
+      "translation": "Pah!\" The parachute opened, revealing a red color.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:11",
+      "speaker_original": "",
+      "original": "そっと隣から伸ばされたクドの手を握る。",
+      "translation": "I gently took Kud's outstretched hand.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:12",
+      "speaker_original": "椎菜",
+      "original": "「あ、ながれぼし！　ええとおねがいしなくちゃしなくちゃっ」",
+      "translation": "Ah, look at me! Umm, I have to beg you!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:13",
+      "speaker_original": "",
+      "original": "氷室さんの言葉に背中を押され、クドはキーボードをゆっくりと叩いていく。",
+      "translation": "A push from Himuro, Kud slowly typed away at the keyboard.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:14",
+      "speaker_original": "",
+      "original": "モニターに文字が表示されていく。",
+      "translation": "I can see the words on the monitor.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:15",
+      "speaker_original": "",
+      "original": "ただそのまま読むだけではよくわからない言葉だった。",
+      "translation": "I couldn't really tell if I just read it like that.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:16",
+      "speaker_original": "",
+      "original": "でも、だからこそのメッセージなのだろう。",
+      "translation": "I guess that's why it's such a message.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:17",
+      "speaker_original": "",
+      "original": "この言葉遊びが、クドとクドのお母さんを繋ぐ言葉。",
+      "translation": "The words that connected Kud and her mother.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:18",
+      "speaker_original": "",
+      "original": "そもそも届くかどうかも不明だし、クドとの言葉遊びを思い出してくれるかどうかも確証がない。",
+      "translation": "I don't even know if it'll reach her in the first place, and I don'",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:19",
+      "speaker_original": "",
+      "original": "それでも、角度を調整しない限り、あのモジュールは大気圏で燃え尽きてしまうのだ。",
+      "translation": "I still have to adjust the angle, or else the module will burn up in the atmosphere.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:20",
+      "speaker_original": "クド",
+      "original": "「………」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:21",
+      "speaker_original": "",
+      "original": "言葉を打ち終わったクドは、送信の為のEnterキーを押す直前に手を止めた。",
+      "translation": "I finished typing, and she stopped just before I pressed the Enter key to send it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:22",
+      "speaker_original": "",
+      "original": "そして空を見上げる。",
+      "translation": "I look up at the sky.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:23",
+      "speaker_original": "理樹",
+      "original": "「大丈夫だよ」",
+      "translation": "It's okay.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:24",
+      "speaker_original": "クド",
+      "original": "「リキ…」",
+      "translation": "Riki...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "z_event_test:25",
+      "speaker_original": "",
+      "original": "ぴ、ぴ、ぴ…",
+      "translation": "pi, pi, p...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:26",
+      "speaker_original": "",
+      "original": "電子音で目が覚めた。",
+      "translation": "I wake up to an electronic sound.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:27",
+      "speaker_original": "理樹",
+      "original": "「う…あ…」",
+      "translation": "Uh... ah...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:28",
+      "speaker_original": "",
+      "original": "世界からまるで色が抜けているようだ…。",
+      "translation": "It's as if the color is draining from the world...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:29",
+      "speaker_original": "",
+      "original": "コールタールの海に沈められたかのようにからだが重たい。",
+      "translation": "I felt heavy, as if I had been submerged in a sea of coal tar.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:30",
+      "speaker_original": "",
+      "original": "目の前のモニターを文字が流れる…。",
+      "translation": "I watched the screen in front of me as the words flowed...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:31",
+      "speaker_original": "",
+      "original": "眩しい文字が…。",
+      "translation": "radiant writing...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:32",
+      "speaker_original": "",
+      "original": "僕の目を焼くような白い文字がモニターを流れる…。",
+      "translation": "I could see the white letters burning in my eyes on the monitor...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:33",
+      "speaker_original": "理樹",
+      "original": "「う…う…」",
+      "translation": "Uu... uu...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:34",
+      "speaker_original": "",
+      "original": "ぶるぶるとこぶしが震えた。",
+      "translation": "trembled in my fists.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:35",
+      "speaker_original": "",
+      "original": "夢は何も見なかった。",
+      "translation": "I didn't see anything in my dream.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:36",
+      "speaker_original": "",
+      "original": "ただ胸元にほのかな温もりがずっとあった。",
+      "translation": "It's just that I've always felt a faint warmth in my chest.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:37",
+      "speaker_original": "",
+      "original": "それが夢を見させなかったのかもしれない。",
+      "translation": "It might have been what kept her from dreaming.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "z_event_test:38",
+      "speaker_original": "",
+      "original": "明け方の空に、一筋の銀を見たような気がした。",
+      "translation": "I felt like I'd seen a single ray of silver in the dawn sky.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    }
+  ]
+}

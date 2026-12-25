@@ -1,0 +1,5003 @@
+{
+  "format": 1,
+  "script": "seen3802.psb",
+  "source_sha256": "47928364737f53b166aefd1645a5835ad5b6d37e654e8a8e061df40fc727ba0c",
+  "messages": [
+    {
+      "id": "seen3802:0",
+      "speaker_original": "",
+      "original": "がこん！と、大鍋をガスコンロにセットする。",
+      "translation": "I set the large pot on the gas stove.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:1",
+      "speaker_original": "",
+      "original": "大ぶりなまな板の上には、よく手入れされた包丁。",
+      "translation": "A well-maintained kitchen knife sat atop a large cutting board.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:2",
+      "speaker_original": "",
+      "original": "ステンレスのバットには、泥のついた、新鮮な野菜が並んでいた。",
+      "translation": "A line of fresh vegetables, covered in mud, were lined up on the stainless steel bat.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:3",
+      "speaker_original": "クド",
+      "original": "「わふーっ！」",
+      "translation": "Wafuu!",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:4",
+      "speaker_original": "",
+      "original": "きらきらと、クドは目を輝かせていた。",
+      "translation": "I could see the sparkle in her eyes.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:5",
+      "speaker_original": "クド",
+      "original": "「れっつ！　かれーぱーてぃーですっ！」",
+      "translation": "Let's go! Karepa-tee!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:6",
+      "speaker_original": "椎菜",
+      "original": "「おにいちゃんのごはん、たのしみだよぉー」",
+      "translation": "Onii-chan, I'm looking forward to your food!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:7",
+      "speaker_original": "有月",
+      "original": "「あ、この子、辛いのだめですから」",
+      "translation": "Ah, this girl is in pain.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:8",
+      "speaker_original": "佳奈多",
+      "original": "「しかし、直枝が料理できたとはね」",
+      "translation": "But I didn't know you could cook.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:9",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「カレーとはまた、男の子だねぇ」",
+      "translation": "Curry? You're such a boy.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:10",
+      "speaker_original": "氷室",
+      "original": "「包丁を握れるって、ポイント高いわよ？」",
+      "translation": "Holding a knife is a lot of points, you know?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:11",
+      "speaker_original": "理樹",
+      "original": "「ははは…」",
+      "translation": "Hahaha...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:12",
+      "speaker_original": "",
+      "original": "学食の厨房に立ちつくしている、僕。",
+      "translation": "I'm standing in the cafeteria kitchen.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:13",
+      "speaker_original": "",
+      "original": "期待と不安の眼差しを、ビシビシと感じる。",
+      "translation": "I can feel the anticipation and unease in her eyes.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:14",
+      "speaker_original": "",
+      "original": "どうしてこんな事になったかと言うと…。",
+      "translation": "How did this happen\" is...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:15",
+      "speaker_original": "理樹",
+      "original": "「ごちそうさまでした」",
+      "translation": "Thank you for the meal.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:16",
+      "speaker_original": "クド",
+      "original": "「お粗末様でした」",
+      "translation": "Thank you very much for your kindness.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:17",
+      "speaker_original": "",
+      "original": "ぱん。ふたり手を合わせて、頭を下げる。",
+      "translation": "I put my hands together and bow my head.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:18",
+      "speaker_original": "クド",
+      "original": "「さて、今日のお昼ですが」",
+      "translation": "Now then, as for today's lunch...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:19",
+      "speaker_original": "理樹",
+      "original": "「うん」",
+      "translation": "Yeah.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:20",
+      "speaker_original": "クド",
+      "original": "「お任せしてよいですか、リキ？」",
+      "translation": "Can I leave it to you, Riki?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:21",
+      "speaker_original": "理樹",
+      "original": "「あ、そうだったね」",
+      "translation": "Ah, that's right.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:22",
+      "speaker_original": "",
+      "original": "カレーを作る、という話をしたことを思い出した。",
+      "translation": "I remember talking about making curry.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:23",
+      "speaker_original": "理樹",
+      "original": "「材料はあるんだよね」",
+      "translation": "We have the ingredients, right?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:24",
+      "speaker_original": "クド",
+      "original": "「はいです」",
+      "translation": "Yes.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:25",
+      "speaker_original": "クド",
+      "original": "「とりあえず、お野菜はたっぷりあります」",
+      "translation": "Anyway, I have plenty of vegetables.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:26",
+      "speaker_original": "",
+      "original": "昨日の賞品は、部室の入口のところに山積みになっている。",
+      "translation": "The prizes from yesterday are piled up at the entrance to the clubroom.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:27",
+      "speaker_original": "理樹",
+      "original": "「ルゥとかは？」",
+      "translation": "What about Lu?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:28",
+      "speaker_original": "クド",
+      "original": "「家庭科部の在庫があったかと思います」",
+      "translation": "I believe the stock of the home economics club is in stock.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:29",
+      "speaker_original": "理樹",
+      "original": "「そっか。台所、見せて貰っていい？」",
+      "translation": "I see. Can I see the kitchen?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:30",
+      "speaker_original": "クド",
+      "original": "「はいです」",
+      "translation": "Yes.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:31",
+      "speaker_original": "理樹",
+      "original": "「お鍋がちょっと、小さいね」",
+      "translation": "The pot's a little small.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:32",
+      "speaker_original": "クド",
+      "original": "「いつもお味噌汁ぐらいしか作りませんからね」",
+      "translation": "I always make only miso soup, after all.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:33",
+      "speaker_original": "クド",
+      "original": "「カレーをつくるには、心許ないですね」",
+      "translation": "I don't think I'll be able to make curry.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:34",
+      "speaker_original": "理樹",
+      "original": "「…そうだ」",
+      "translation": "...That's right.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:35",
+      "speaker_original": "理樹",
+      "original": "「学食の厨房の道具って、使えないかな？」",
+      "translation": "Can we use the kitchen tools in the cafeteria?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:36",
+      "speaker_original": "",
+      "original": "ちゃんと洗っておけば、食堂のおばちゃんも文句はないだろうし。",
+      "translation": "I'm sure the cafeteria lady won't complain if I wash it properly.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:37",
+      "speaker_original": "クド",
+      "original": "「使えるでしょうか。部長さんに訊いてみますね」",
+      "translation": "I wonder if I can use it. I'll ask the club president.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:38",
+      "speaker_original": "クド",
+      "original": "「えっと部長さんへっと…」",
+      "translation": "Umm, President...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:39",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「大鍋がいるのよね？」",
+      "translation": "You need a big pot, right?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:40",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「汁物を作る器具類はこことここ」",
+      "translation": "Here and here are the tools for making soup.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:41",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「棚の中には調味料もあるけど使う？」",
+      "translation": "There's seasonings on the shelf. Do you want to use them?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:42",
+      "speaker_original": "理樹",
+      "original": "「あ、じゃあすこしだけ」",
+      "translation": "Ah, just a little, then.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:43",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「ところで、いったいなにを作る気なの？」",
+      "translation": "By the way, what are you planning to make?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:44",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「よかったら、手伝うわよ」",
+      "translation": "If you'd like, I can help.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:45",
+      "speaker_original": "理樹",
+      "original": "「え、でも…」",
+      "translation": "Eh, but...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:46",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「いーの、いーの、気にしなくても」",
+      "translation": "It's fine, it's fine. You don't have to worry about it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:47",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「そーだ、かなぴょんも助っ人に呼ぼうっと」",
+      "translation": "Yeah, I'll call Kanapyon to help too.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:48",
+      "speaker_original": "理樹",
+      "original": "「ぶ、部長？　そんな大袈裟なことじゃないですよ？」",
+      "translation": "P-Prez? It's not that big of a deal, you know?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:49",
+      "speaker_original": "クド",
+      "original": "「わふー！　ぱーてぃー！」",
+      "translation": "Wafuuu! Paaateeee!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:50",
+      "speaker_original": "クド",
+      "original": "「みんなでやったほうが、きっと楽しいですよ？」",
+      "translation": "I'm sure it'd be more fun if we all did it together.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:51",
+      "speaker_original": "理樹",
+      "original": "「クドが、そういうなら…」",
+      "translation": "If you say so...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:52",
+      "speaker_original": "クド",
+      "original": "「では私も、氷室さんと椎菜さん、有月さんを誘ってみますー」",
+      "translation": "Then I'll invite Himuro, Shiina-san, and Arizuki-san too.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:53",
+      "speaker_original": "",
+      "original": "いつのまにやら、学食は華やかになっていた。",
+      "translation": "I don't know when it happened, but the cafeteria had become gorgeous.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:54",
+      "speaker_original": "",
+      "original": "じっと見られて、緊張するなぁ…。",
+      "translation": "I'm so nervous when she stares at me like that...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:55",
+      "speaker_original": "理樹",
+      "original": "（え、ええと…まずは、どうしよう…）",
+      "translation": "(U-Umm... What should I do first...?)",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:56",
+      "speaker_original": "有月",
+      "original": "「直枝くん、おろおろしてます」",
+      "translation": "Naoe-kun, you're flustered.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:57",
+      "speaker_original": "佳奈多",
+      "original": "「やれやれ、見てられないわね」",
+      "translation": "Oh man, I can't watch.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:58",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「まずは、愛妻のサポートがないとねぇ」",
+      "translation": "I'll have to support my beloved wife first.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:59",
+      "speaker_original": "クド",
+      "original": "「あ、あああ愛妻ではないですっ」",
+      "translation": "Ah, ahhh, I'm not your beloved wife!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:60",
+      "speaker_original": "氷室",
+      "original": "「そう否定しながらも、クドリャフカは胸の高鳴りを押さえることができなかった――」",
+      "translation": "Even though she denied it, Kudryavka couldn't suppress her heart pounding",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:61",
+      "speaker_original": "クド",
+      "original": "「勝手にストーリーを作られてますっ？」",
+      "translation": "You're making the story on your own?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:62",
+      "speaker_original": "",
+      "original": "ととと、とクドが厨房の中へ。",
+      "translation": "I see Kud walking into the kitchen.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:63",
+      "speaker_original": "",
+      "original": "なにはともあれ、助かった…。",
+      "translation": "I'm saved, at any rate...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:64",
+      "speaker_original": "クド",
+      "original": "「えーと、どうしたですか、リキ」",
+      "translation": "Umm, what's wrong, Riki?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:65",
+      "speaker_original": "理樹",
+      "original": "「ご、ごめんね、慣れてなくって」",
+      "translation": "S-Sorry, I'm not used to it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:66",
+      "speaker_original": "理樹",
+      "original": "「まずは、調味料を確認しておこうと思うんだけど…」",
+      "translation": "First, I think I'll check the seasonings...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:67",
+      "speaker_original": "クド",
+      "original": "「ええと、ここにあるのは、ごく一般的な調味料ばかりですね」",
+      "translation": "Umm, all of the seasonings here are very common.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:68",
+      "speaker_original": "理樹",
+      "original": "「ルゥがあるし、それでも大丈夫かな…？」",
+      "translation": "I have Lu, so I wonder if that'll be okay...?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:69",
+      "speaker_original": "クド",
+      "original": "「一応、こちらに部室から持ってきた調味料がありますよ」",
+      "translation": "I brought some seasonings from the clubroom.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:70",
+      "speaker_original": "理樹",
+      "original": "「…すごい数だ」",
+      "translation": "...There's so many of them.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:71",
+      "speaker_original": "",
+      "original": "クドが指し示す先には、色とりどりの瓶が並んでいる。",
+      "translation": "She pointed to a row of colorful bottles.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:72",
+      "speaker_original": "",
+      "original": "しょうゆっぽいのだけでも何種類あるんだ…。",
+      "translation": "I wonder how many kinds of soy sauce there are...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:73",
+      "speaker_original": "",
+      "original": "僕の戸惑いを察したのか、クドは解説してくれた。",
+      "translation": "I guess she sensed my confusion and explained.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:74",
+      "speaker_original": "クド",
+      "original": "「こちらから、薄口、濃い口、甘口。魚醤のナンプラー…」",
+      "translation": "It's thin, thick, and sweet. Fish sauce nampra...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:75",
+      "speaker_original": "クド",
+      "original": "「こっちはテヴアで使われている、マニスとアシンです」",
+      "translation": "This is the manis and asin used in Tevua.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:76",
+      "speaker_original": "理樹",
+      "original": "「カレーに醤油を入れてもいいの？」",
+      "translation": "Can I add soy sauce to the curry?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:77",
+      "speaker_original": "クド",
+      "original": "「和風カレーならおいしいですよ。わふー」",
+      "translation": "Japanese-style curry is delicious. Wafuu.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:78",
+      "speaker_original": "理樹",
+      "original": "「なるほど、それもそっか」",
+      "translation": "I see. That makes sense.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:79",
+      "speaker_original": "",
+      "original": "塩に胡椒に、ハーブっぽいもの。",
+      "translation": "It's salt, pepper, and herb-like.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:80",
+      "speaker_original": "",
+      "original": "この調子だと、カレースパイスもあることだろう。",
+      "translation": "I'm sure there's some curry spice to it at this rate.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:81",
+      "speaker_original": "クド",
+      "original": "「ナツメグ、ターメリック。カルダモンにセージ、サフラン」",
+      "translation": "Natsumegu, turmeric. Cardamom, sage, saffron.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:82",
+      "speaker_original": "",
+      "original": "ひとつひとつ瓶を示してくれるが、そもそも字が読めないんですけど…。",
+      "translation": "I can't read the letters in the first place...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:83",
+      "speaker_original": "",
+      "original": "どうもキリル文字で書かれているっぽい。",
+      "translation": "I guess it's written in Cyrillic.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:84",
+      "speaker_original": "理樹",
+      "original": "「とりあえず、スパイスはいったん置いておこうか」",
+      "translation": "Anyway, let's put the spices aside for now.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:85",
+      "speaker_original": "理樹",
+      "original": "「野菜もまぁ、カレーといえば定番だし…」",
+      "translation": "Vegetables are also, well, curry is a staple...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:86",
+      "speaker_original": "",
+      "original": "じゃがいも、にんじん、たまねぎといったところだろう。",
+      "translation": "I guess it's like potatoes, carrots, or onions.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:87",
+      "speaker_original": "理樹",
+      "original": "「メインの具を決めてしまおうか」",
+      "translation": "Let's decide on the main ingredient.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:88",
+      "speaker_original": "クド",
+      "original": "「はいですー」",
+      "translation": "Yes.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:89",
+      "speaker_original": "",
+      "original": "冷蔵庫と冷凍庫を開けてみる。",
+      "translation": "I opened the fridge and the freezer.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:90",
+      "speaker_original": "",
+      "original": "これも、部室にあるものを適当に運んできたのだ。",
+      "translation": "I've brought something from the clubroom with me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:91",
+      "speaker_original": "クド",
+      "original": "「主要なお肉は、だいたいありますよ」",
+      "translation": "I have most of the main meat.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:92",
+      "speaker_original": "クド",
+      "original": "「これは豚肉、こちらは牛肉。鶏肉はささみしかありませんが…」",
+      "translation": "This is pork, and this is beef. The only chicken is scissors...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:93",
+      "speaker_original": "理樹",
+      "original": "「これはなんの肉？」",
+      "translation": "What kind of meat is this?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:94",
+      "speaker_original": "クド",
+      "original": "「こちらは、クセが強いので、避けておいたほうがいいかもですね」",
+      "translation": "I have a strong habit, so it might be best to avoid it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:95",
+      "speaker_original": "クド",
+      "original": "「テヴアではよく食べるんですが…」",
+      "translation": "I eat it a lot in Tevua...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:96",
+      "speaker_original": "",
+      "original": "羊とかだろうか。",
+      "translation": "I wonder if it's a sheep or something.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:97",
+      "speaker_original": "理樹",
+      "original": "「ここは、多数決を採ってみようかな」",
+      "translation": "Maybe we should vote by majority.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:98",
+      "speaker_original": "理樹",
+      "original": "「えーと、みなさん」",
+      "translation": "Umm, everyone.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:99",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「はいはい」",
+      "translation": "All right, all right.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:100",
+      "speaker_original": "理樹",
+      "original": "「豚肉、牛肉、鶏肉だったら、どれがいいですか？」",
+      "translation": "If it's pork, beef, or chicken, which would you like?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:101",
+      "speaker_original": "佳奈多",
+      "original": "「なによ、そんなの決まってるじゃない」",
+      "translation": "What? Isn't that obvious?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:102",
+      "speaker_original": "氷室",
+      "original": "「カレーと言ったら、ね」",
+      "translation": "If you're talking about curry, yeah.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:103",
+      "speaker_original": "有月",
+      "original": "「他には、考えられないです」",
+      "translation": "I can't think of anything else.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:104",
+      "speaker_original": "",
+      "original": "なんだ、すんなり決まりそうだな。",
+      "translation": "It looks like it's going to be decided quickly.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:105",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「豚肉ね」",
+      "translation": "Pork, huh?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:106",
+      "speaker_original": "氷室",
+      "original": "「牛肉だわ」",
+      "translation": "It's beef.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:107",
+      "speaker_original": "佳奈多",
+      "original": "「豚肉でしょ」",
+      "translation": "It's pork, isn't it?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:108",
+      "speaker_original": "有月",
+      "original": "「鶏肉です」",
+      "translation": "It's chicken.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:109",
+      "speaker_original": "",
+      "original": "バラバラだった！",
+      "translation": "It was all over the place!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:110",
+      "speaker_original": "理樹",
+      "original": "「し、椎菜ちゃんは？」",
+      "translation": "Wh-What about Shiina-chan?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:111",
+      "speaker_original": "椎菜",
+      "original": "「うーん…」",
+      "translation": "Hmm...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:112",
+      "speaker_original": "椎菜",
+      "original": "「とりにくしか、たべたことないの」",
+      "translation": "I've only ever eaten it before.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:113",
+      "speaker_original": "",
+      "original": "そ、そうなのか…。",
+      "translation": "I-I see...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:114",
+      "speaker_original": "",
+      "original": "有月家の食生活を、垣間見てしまった気がする…。",
+      "translation": "I feel like I've caught a glimpse of the Arizuki family's diet...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:115",
+      "speaker_original": "クド",
+      "original": "「どうしましょう？」",
+      "translation": "What should we do?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:116",
+      "speaker_original": "理樹",
+      "original": "「うーん…」",
+      "translation": "Hmm...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:117",
+      "speaker_original": "",
+      "original": "顔を見合わせて、二人で困っていた。",
+      "translation": "We looked at each other, troubled together.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:118",
+      "speaker_original": "氷室",
+      "original": "「何を悩むことがあると言うの？」",
+      "translation": "What is it that you're worried about?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:119",
+      "speaker_original": "氷室",
+      "original": "「そもそもカレーのルーツを紐解くと、イギリス海軍に行き着くわ」",
+      "translation": "If you unravel the roots of curry in the first place, you'll end up in the Royal Navy.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:120",
+      "speaker_original": "氷室",
+      "original": "「彼らの軍隊食を、日本海軍が取り入れたのがすべての始まり」",
+      "translation": "The Imperial Navy adopted their military food, and that was the beginning of everything.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:121",
+      "speaker_original": "氷室",
+      "original": "「当然、そこに入っているのは牛肉よ！」",
+      "translation": "Of course, there's beef in there!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:122",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「にゅっふっふ、固定観念に囚われるとは、氷室さんらしくないわね」",
+      "translation": "Nyufufu, it's not like you to get caught up in your stereotypes, Himuro.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:123",
+      "speaker_original": "氷室",
+      "original": "「…なんですって？」",
+      "translation": "...What did you say?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:124",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「こんな統計があるわ」",
+      "translation": "There are statistics like this.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:125",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「ある会社が、カレーに入っているお肉についてアンケートをとったそうよ」",
+      "translation": "A company apparently conducted a survey on the meat in the curry.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:126",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「すると６割もの人が、豚肉が好きと答えたの」",
+      "translation": "Then 60 percent of the people said they liked pork.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:127",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「国民食と言えば、みんなポークカレーを想像するのだ！」",
+      "translation": "When you think of national food, everyone imagines pork curry!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:128",
+      "speaker_original": "氷室",
+      "original": "「それは、単に牛肉を食べ慣れていないだけよ」",
+      "translation": "I'm just not used to eating beef.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:129",
+      "speaker_original": "氷室",
+      "original": "「日本において、牛肉は長らく高級品だった」",
+      "translation": "In Japan, beef has been a luxury item for a long time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:130",
+      "speaker_original": "氷室",
+      "original": "「庶民の味となるには、貿易自由化まで待たなければいけなかったのよ」",
+      "translation": "I had to wait until trade liberalization to taste like a commoner.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:131",
+      "speaker_original": "氷室",
+      "original": "「だいたいね、あなたたち…」",
+      "translation": "Besides, you guys...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:132",
+      "speaker_original": "氷室",
+      "original": "「ビーフカレーとポークカレーが同じ値段だったなら、ビーフを選びたくなるでしょうっ！」",
+      "translation": "If beef curry and pork curry were the same price, you'd want to pick beef!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:133",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「は、反論できないっ…！」",
+      "translation": "I-I can't argue...!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:134",
+      "speaker_original": "佳奈多",
+      "original": "「してください」",
+      "translation": "Please do.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:135",
+      "speaker_original": "佳奈多",
+      "original": "「氷室さん、さっきから牛肉を押してますけど」",
+      "translation": "Himuro-san, you've been pushing the beef this whole time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:136",
+      "speaker_original": "佳奈多",
+      "original": "「私はその二択だったら、必ずポークカレーを選びます」",
+      "translation": "I'll definitely choose pork curry if it's those two choices.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:137",
+      "speaker_original": "氷室",
+      "original": "「強がりじゃないのかしら？」",
+      "translation": "Isn't that just a bluff?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:138",
+      "speaker_original": "佳奈多",
+      "original": "「確かに、牛肉はおいしいです」",
+      "translation": "Yeah, beef is delicious.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:139",
+      "speaker_original": "佳奈多",
+      "original": "「ですが、ルゥとの相性を考えると、豚肉の甘味が最適と言えます」",
+      "translation": "However, considering the compatibility with Lu, the sweetness of the pork is the best choice.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "However, considering the compatibility with Lu, the sweetness of the pork is the..."
+    },
+    {
+      "id": "seen3802:140",
+      "speaker_original": "佳奈多",
+      "original": "「柔らかく適度にほぐれ、カレー全体に深いコクをくわえる…」",
+      "translation": "It's soft and moderately loosened, and it has a deep flavor to it...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:141",
+      "speaker_original": "佳奈多",
+      "original": "「ポークカレーこそ王道、至高、すべてのスタンダードです！」",
+      "translation": "Pork curry is the standard, the ultimate, the standard for everything!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:142",
+      "speaker_original": "氷室",
+      "original": "「………っ！」",
+      "translation": "...!",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:143",
+      "speaker_original": "佳奈多",
+      "original": "「実際、多くのチェーン店が、ポークカレーを採用しています」",
+      "translation": "Actually, many chain restaurants use pork curry.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:144",
+      "speaker_original": "佳奈多",
+      "original": "「あーちゃん先輩が言ったように、多くの人に馴染みがあるのは、豚肉なんです」",
+      "translation": "Like you said, it's pork that's familiar to a lot of people.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:145",
+      "speaker_original": "有月",
+      "original": "「…さっきから、聞かせてもらってますけど」",
+      "translation": "...You've been telling me about it for a while now.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:146",
+      "speaker_original": "有月",
+      "original": "「いいお肉を使えばおいしいなんて、そんなの当たり前です」",
+      "translation": "It's only natural that good meat would be delicious.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:147",
+      "speaker_original": "有月",
+      "original": "「でも、カレーってそういう食べ物でしょうか？」",
+      "translation": "But is that what curry is like?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:148",
+      "speaker_original": "有月",
+      "original": "「ヘトヘトになって家に帰ったとき、自然と食卓にある…」",
+      "translation": "When I get tired and go home, I naturally find myself at the table...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:149",
+      "speaker_original": "有月",
+      "original": "「つまり、庶民の味」",
+      "translation": "In other words, the taste of common people.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:150",
+      "speaker_original": "有月",
+      "original": "「だからこそ、一にも二にもコストパフォーマンスが大事っ！」",
+      "translation": "That's why cost performance is so important to both the first and second!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:151",
+      "speaker_original": "有月",
+      "original": "「鶏肉の安さったら、そりゃあすごいんだからっ！」",
+      "translation": "If chicken is cheap, then that's amazing!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:152",
+      "speaker_original": "有月",
+      "original": "「だって、あんな安値で…お肉が、お肉が買えるんだよ！？」",
+      "translation": "I mean, at such a low price... I can buy meat, meat, you know!?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:153",
+      "speaker_original": "",
+      "original": "あ、あの有月さんが、口調も忘れて声を荒らげて熱弁している！？",
+      "translation": "I-Is that Arizuki-san talking so passionately that she forgot how to speak?!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:154",
+      "speaker_original": "佳奈多",
+      "original": "「それは、豚肉も同じ…」",
+      "translation": "It's the same with pork...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:155",
+      "speaker_original": "有月",
+      "original": "「いいえ、鶏肉が一番ですっ」",
+      "translation": "No, chicken is the best!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:156",
+      "speaker_original": "有月",
+      "original": "「考えてもみて、この世で、家族の次に大切なものはなんですか？」",
+      "translation": "Thinking about it, what is the most important thing in this world after family?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:157",
+      "speaker_original": "佳奈多",
+      "original": "「妹ね」",
+      "translation": "My sister, huh?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:158",
+      "speaker_original": "有月",
+      "original": "「家族の次って言ってるじゃないですかっ」",
+      "translation": "I told you, I'm next to my family!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:159",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「もちろん、それは愛ね」",
+      "translation": "Of course, that's love.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:160",
+      "speaker_original": "有月",
+      "original": "「つき合ったこともないくせに…」",
+      "translation": "You've never even dated her...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:161",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「ひどっ」",
+      "translation": "That's terrible!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:162",
+      "speaker_original": "氷室",
+      "original": "「ロケット」",
+      "translation": "Rocket.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:163",
+      "speaker_original": "有月",
+      "original": "「話になりませんね」",
+      "translation": "This is not worth talking about.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:164",
+      "speaker_original": "有月",
+      "original": "「それは、お金なのっ」",
+      "translation": "That's money!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:165",
+      "speaker_original": "有月",
+      "original": "「懐を痛めない、それがなによりの優しさ！」",
+      "translation": "I'm glad you're not hurting my feelings!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:166",
+      "speaker_original": "有月",
+      "original": "「鶏肉はね、人に優しいんですよっ」",
+      "translation": "Chicken is kind to people!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:167",
+      "speaker_original": "有月",
+      "original": "「だからこそ、あっさりとしていて、あたたかい味わいが出せるんです」",
+      "translation": "That's why it's so light and warm.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:168",
+      "speaker_original": "有月",
+      "original": "「しぃ、あんたもなんか言ってやりなさい」",
+      "translation": "Shhh, say something to her too.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:169",
+      "speaker_original": "椎菜",
+      "original": "「わ、わたしは、なんでもおいしいとおもうなぁ…？」",
+      "translation": "I-I think everything tastes good, don't you?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:170",
+      "speaker_original": "有月",
+      "original": "「あんた、誰に育ててもらったと思ってるの！」",
+      "translation": "Who do you think raised you?!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:171",
+      "speaker_original": "椎菜",
+      "original": "「お、おかあさんと、おねえちゃんだよぉっ」",
+      "translation": "I-It's Mom and Onee-chan!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:172",
+      "speaker_original": "有月",
+      "original": "「いいから、鶏肉に謝りなさいっ」",
+      "translation": "Just apologize to the chicken!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:173",
+      "speaker_original": "理樹",
+      "original": "「え、えーと…」",
+      "translation": "U-Umm...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:174",
+      "speaker_original": "理樹",
+      "original": "「間をとって、シーフードとかでどうかな…？」",
+      "translation": "Why don't we pause for seafood...?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:175",
+      "speaker_original": "三人",
+      "original": "「ちょっと黙ってて！」",
+      "translation": "Shut up for a second!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:176",
+      "speaker_original": "",
+      "original": "ひ、ひどいっ。",
+      "translation": "I-It's terrible.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:177",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「こうなったら、解決策はひとつ…か」",
+      "translation": "There's only one solution... huh?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:178",
+      "speaker_original": "氷室",
+      "original": "「勝負ってことね？」",
+      "translation": "It's a match, right?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:179",
+      "speaker_original": "有月",
+      "original": "「望むところです」",
+      "translation": "That's exactly what I want.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:180",
+      "speaker_original": "理樹",
+      "original": "「え、え？」",
+      "translation": "Eh, eh?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:181",
+      "speaker_original": "理樹",
+      "original": "「あの…僕が作るって話は…？」",
+      "translation": "Um... What about the story about me making it...?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:182",
+      "speaker_original": "三人",
+      "original": "「ちょっと黙ってて！」",
+      "translation": "Shut up for a second!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:183",
+      "speaker_original": "",
+      "original": "ますますひどいっ。",
+      "translation": "It's getting worse and worse.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:184",
+      "speaker_original": "佳奈多",
+      "original": "「誰のカレーが一番おいしいか、全面対決ね」",
+      "translation": "It's a full-on showdown to see whose curry tastes the best.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:185",
+      "speaker_original": "氷室",
+      "original": "「言っておくけど、私…勝負事には強いわよ？」",
+      "translation": "Just so you know, I'm... strong in battle, you know?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:186",
+      "speaker_original": "有月",
+      "original": "「料理では、引けをとるつもりありませんから」",
+      "translation": "I have no intention of backing down when it comes to cooking.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:187",
+      "speaker_original": "",
+      "original": "女の戦いが始まってしまっていた…。",
+      "translation": "The woman's battle had begun...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:188",
+      "speaker_original": "理樹",
+      "original": "「クド、どうしよう…？」",
+      "translation": "Kud, what should I do...?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:189",
+      "speaker_original": "クド",
+      "original": "「うーん、どうしましょうか」",
+      "translation": "Hmm, what should we do?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:190",
+      "speaker_original": "椎菜",
+      "original": "「がんばってねぇ」",
+      "translation": "Do your best.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:191",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「能美さん、椎菜ちゃん、二人は審査員ね」",
+      "translation": "Noumi-san, Shiina-chan, you two are judges.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:192",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「どのカレーが一番か、判定してちょうだい」",
+      "translation": "Please decide which curry is best.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:193",
+      "speaker_original": "理樹",
+      "original": "「え？　あの、僕は味見しなくていいのかな…？」",
+      "translation": "Huh? Um, do I not have to taste it...?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:194",
+      "speaker_original": "佳奈多",
+      "original": "「直枝は、なんだか参考にならなさそうだから」",
+      "translation": "You don't seem like you'll be of much use.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:195",
+      "speaker_original": "有月",
+      "original": "「全部おいしいって言いそう」",
+      "translation": "I think I'll say it's all delicious.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:196",
+      "speaker_original": "氷室",
+      "original": "「なんせ、優柔不断だからね」",
+      "translation": "I'm indecisive, after all.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:197",
+      "speaker_original": "理樹",
+      "original": "「ひどっ」",
+      "translation": "That's terrible!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:198",
+      "speaker_original": "",
+      "original": "しかし、言い返せないのが悔しい…。",
+      "translation": "I'm still frustrated that I can't say anything back...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:199",
+      "speaker_original": "クド",
+      "original": "「リキ、あのですね」",
+      "translation": "Riki, you see...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:200",
+      "speaker_original": "理樹",
+      "original": "「どうしたの？」",
+      "translation": "What is it?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:201",
+      "speaker_original": "クド",
+      "original": "「こしょこしょ…」",
+      "translation": "Damn it, damn it...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:202",
+      "speaker_original": "",
+      "original": "耳元で、こっそりと囁かれる。",
+      "translation": "I hear her whisper in my ear.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:203",
+      "speaker_original": "理樹",
+      "original": "「なるほど…」",
+      "translation": "I see...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:204",
+      "speaker_original": "クド",
+      "original": "「リキ、お願いしますね」",
+      "translation": "Riki, please do.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:205",
+      "speaker_original": "",
+      "original": "僕はクドの提案に頷くと、こっそりと厨房に移動した。",
+      "translation": "I nodded at Kud's suggestion, then secretly moved to the kitchen.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:206",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「じゃあ、一斉にスタートかな？」",
+      "translation": "So, are we all going to start at once?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:207",
+      "speaker_original": "",
+      "original": "各人、まな板に向かっている。",
+      "translation": "We're all headed for the cutting board.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:208",
+      "speaker_original": "",
+      "original": "さすが厨房、調理道具はいくらでも出てきた。",
+      "translation": "I guess that's the kitchen for you. There's plenty of cooking utensils out there.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:209",
+      "speaker_original": "氷室",
+      "original": "「いつでも、いいわ」",
+      "translation": "Anytime is fine.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:210",
+      "speaker_original": "有月",
+      "original": "「…ところで、なんで直枝くんも厨房に？」",
+      "translation": "...By the way, why are you in the kitchen too, Naoe-kun?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:211",
+      "speaker_original": "理樹",
+      "original": "「いや、せめてみんなのお手伝いでもしようと思って」",
+      "translation": "No, I thought I'd at least help everyone.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:212",
+      "speaker_original": "佳奈多",
+      "original": "「じゃあ、遠慮なく使わせてもらうわ」",
+      "translation": "Then I'll use it without holding back.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:213",
+      "speaker_original": "",
+      "original": "自信満々の面々たち。",
+      "translation": "The group was full of confidence.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:214",
+      "speaker_original": "",
+      "original": "しかし、部長や有月さんはともかくとして…。",
+      "translation": "Aside from Prez and Arizuki-san, though...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:215",
+      "speaker_original": "",
+      "original": "氷室さんや、二木さんは料理できるんだろうか？",
+      "translation": "I wonder if Himuro and Futaki-san can cook?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:216",
+      "speaker_original": "クド",
+      "original": "「では、調理開始してくださいですー！」",
+      "translation": "Now then, please begin cooking!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:217",
+      "speaker_original": "",
+      "original": "壁掛け時計を確認して、クドが声をかける。",
+      "translation": "I checked the clock on the wall, and Kud called out to me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:218",
+      "speaker_original": "",
+      "original": "一斉に、食材に手を伸ばしていた。",
+      "translation": "I reach for the ingredients all at once.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:219",
+      "speaker_original": "佳奈多",
+      "original": "「直枝、さっそくお願いしていい？」",
+      "translation": "Naoe, can I ask you to do it right away?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:220",
+      "speaker_original": "理樹",
+      "original": "「なにかな？」",
+      "translation": "What could it be?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:221",
+      "speaker_original": "佳奈多",
+      "original": "「ごみ、捨てて欲しいんだけど」",
+      "translation": "I'd like you to throw away the trash.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:222",
+      "speaker_original": "",
+      "original": "二木さんは、先ほどからトントンと、軽快な音をたてている。",
+      "translation": "I heard Futaki-san make a light sound for a while.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:223",
+      "speaker_original": "",
+      "original": "たまねぎをみじん切りにしているようだ。",
+      "translation": "It looks like she's mincing onions.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:224",
+      "speaker_original": "理樹",
+      "original": "「じゃあ、皮は捨てておくね」",
+      "translation": "I'll throw away the skin, then.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:225",
+      "speaker_original": "",
+      "original": "茶色の皮や、芯を回収していく。",
+      "translation": "I collect the brown skin and core.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:226",
+      "speaker_original": "",
+      "original": "その間も、軽快な音は響いている。",
+      "translation": "I could hear the light sound echoing throughout the room.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:227",
+      "speaker_original": "",
+      "original": "トントントントン…。",
+      "translation": "I feel like I've been hit by something.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:228",
+      "speaker_original": "",
+      "original": "トントントントントントントントントントントントントントントントン…。",
+      "translation": "I'm not sure what to do with myself.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:229",
+      "speaker_original": "理樹",
+      "original": "「ふ、二木さん、切りすぎじゃないかな？」",
+      "translation": "Fu, Futaki-san, don't you think you're cutting too much?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:230",
+      "speaker_original": "佳奈多",
+      "original": "「私に言わないでよっ」",
+      "translation": "Don't tell me!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:231",
+      "speaker_original": "佳奈多",
+      "original": "「だって、ここに『みじん切り』にしろって書いてあるのよ？」",
+      "translation": "I mean, it says here that you should mince it, right?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:232",
+      "speaker_original": "",
+      "original": "二木さんが指差すのは、ルゥのパッケージだ。",
+      "translation": "The package Futaki-san was pointing at was Lu's.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:233",
+      "speaker_original": "",
+      "original": "そこには、ごく簡単にカレーの作り方が書いてある。",
+      "translation": "I wrote down how to make curry very easily.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:234",
+      "speaker_original": "佳奈多",
+      "original": "「当然、粉みじんにしなくちゃいけないでしょっ」",
+      "translation": "Of course, we have to grind them into powder!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:235",
+      "speaker_original": "理樹",
+      "original": "「いや、そんなにまっすぐ解釈しなくても…」",
+      "translation": "No, you don't have to interpret it so directly...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:236",
+      "speaker_original": "理樹",
+      "original": "「そもそも、二木さんって…、料理できるの？」",
+      "translation": "In the first place, Futaki-san... can you cook?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:237",
+      "speaker_original": "佳奈多",
+      "original": "「家庭科では…やったことあるから」",
+      "translation": "I've done it before... in home economics.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:238",
+      "speaker_original": "佳奈多",
+      "original": "「だって…えぐっ…レシピ守らないと、おいしくできないでしょ…？」",
+      "translation": "But... Egh... If you don't follow the recipe, you won't be able to make it tasty, right...?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:239",
+      "speaker_original": "理樹",
+      "original": "「な、泣いてるよ？」",
+      "translation": "I-I'm crying, okay?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:240",
+      "speaker_original": "佳奈多",
+      "original": "「目に染みるのよ！」",
+      "translation": "It's going to seep into your eyes!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:241",
+      "speaker_original": "理樹",
+      "original": "「ところで、部長は…」",
+      "translation": "By the way, Prez...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:242",
+      "speaker_original": "佳奈多",
+      "original": "「あーちゃん先輩なら、ジュースを買いにいくとか言ってたけど」",
+      "translation": "Ah-chan-senpai said she'd go buy some juice.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:243",
+      "speaker_original": "理樹",
+      "original": "「ジュース？　なんでまた…」",
+      "translation": "Juice? Why...?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:244",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「かなちゃん、お待たせー」",
+      "translation": "Sorry to keep you waiting, Kana-chan.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:245",
+      "speaker_original": "佳奈多",
+      "original": "「ぐすっ…遅いですよぅ。あとかなちゃんって呼ばないで下さい」",
+      "translation": "Sniff... You're late. Also, please don't call me Kana-chan.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:246",
+      "speaker_original": "佳奈多",
+      "original": "「で…なに買ってきたんですか？」",
+      "translation": "So... what did you buy?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:247",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「にゅっふっふー、このパインジュースこそ秘密兵器なのだ！」",
+      "translation": "Nyu-fu-fu! This pineapple juice is our secret weapon!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:248",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「これで豚肉を漬け込むことで、よりジューシーになるのよ」",
+      "translation": "This makes the pork even more juicy by soaking it in.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:249",
+      "speaker_original": "佳奈多",
+      "original": "「なんで、レシピにない工程を付け加えようとするんですかっ」",
+      "translation": "Why are you trying to add a process that isn't part of the recipe?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:250",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「ええっ、怒られた！？」",
+      "translation": "Ehh, you got mad at me!?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:251",
+      "speaker_original": "佳奈多",
+      "original": "「怒りますよっ、余計なことしないでくださいっ」",
+      "translation": "I'm going to get angry! Please don't do anything unnecessary!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:252",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「でもでも、おいしいのよ？」",
+      "translation": "But, but, it's delicious, you know?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:253",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「あと、この酢こんぶを入れてもおいしいし」",
+      "translation": "Also, this vinegared kombu is delicious.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:254",
+      "speaker_original": "佳奈多",
+      "original": "「絶対止めてくださいねっ」",
+      "translation": "Make sure you don't!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:255",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「まぁまぁ、固いこといいなさんな」",
+      "translation": "Now, now, it's nice to be so stiff.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:256",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「あ、にんじん切っちゃうわね」",
+      "translation": "Ah, I'm going to cut the carrots.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:257",
+      "speaker_original": "",
+      "original": "見事な手際で、包丁を走らせる。",
+      "translation": "I run the knife with impressive skill.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:258",
+      "speaker_original": "",
+      "original": "あっという間に、皮を剥いてしまっていた。",
+      "translation": "I'd skinned it in no time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:259",
+      "speaker_original": "理樹",
+      "original": "「さすが、家庭科部部長ですね」",
+      "translation": "That's the head of the home economics club for you.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:260",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「熟年の経験というものだよ、直枝くん」",
+      "translation": "It's what you call mature experience, Naoe-kun.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:261",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「あとはこれを乱切りにして…と」",
+      "translation": "Now I just have to cut this into pieces...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:262",
+      "speaker_original": "佳奈多",
+      "original": "「ちょっと、あーちゃん先輩！」",
+      "translation": "Hey, Ageha!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:263",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「な、なによ」",
+      "translation": "Wh-What?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:264",
+      "speaker_original": "佳奈多",
+      "original": "「そんな風に適当に切るの、やめてくださいっ」",
+      "translation": "Please don't just hang up like that!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:265",
+      "speaker_original": "佳奈多",
+      "original": "「火の通りが変わってくるじゃないですかっ」",
+      "translation": "The fire is changing!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:266",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「気にしすぎよ」",
+      "translation": "You're worrying too much.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:267",
+      "speaker_original": "佳奈多",
+      "original": "「いいえ、許しません」",
+      "translation": "No, I won't forgive you.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:268",
+      "speaker_original": "佳奈多",
+      "original": "「ちゃんと、２センチ角にきっちり切ってくださいっ」",
+      "translation": "Make sure you cut it into two centimeters squares!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:269",
+      "speaker_original": "",
+      "original": "このコンビは、中々大変そうだ…。",
+      "translation": "It looks like this pair is going to be pretty tough...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:270",
+      "speaker_original": "理樹",
+      "original": "「あ、じゃあにんじんの皮も捨てておきますね」",
+      "translation": "Oh, then I'll throw away the carrot skin too.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:271",
+      "speaker_original": "",
+      "original": "回収して、その場をそそくさと去った。",
+      "translation": "I retrieve it and leave.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:272",
+      "speaker_original": "",
+      "original": "さて、これを生ゴミ用のゴミ袋に入れて…と。",
+      "translation": "I'll put this in a garbage bag for raw garbage...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:273",
+      "speaker_original": "有月",
+      "original": "「直枝くん」",
+      "translation": "Naoe",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:274",
+      "speaker_original": "理樹",
+      "original": "「ん？」",
+      "translation": "Hm?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:275",
+      "speaker_original": "有月",
+      "original": "「にんじんの皮、使わないんですか？」",
+      "translation": "Aren't you going to use the carrot skin?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:276",
+      "speaker_original": "理樹",
+      "original": "「使わないっていうか、捨てちゃうけど…」",
+      "translation": "I don't really use it, I just throw it away...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:277",
+      "speaker_original": "有月",
+      "original": "「そんなの、もったいない」",
+      "translation": "That would be a waste.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:278",
+      "speaker_original": "有月",
+      "original": "「もらってもいい？」",
+      "translation": "Can I have it?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:279",
+      "speaker_original": "理樹",
+      "original": "「皮なんて、どうするの？」",
+      "translation": "What are you going to do with the skin?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:280",
+      "speaker_original": "有月",
+      "original": "「いい出汁がでますから」",
+      "translation": "I'll make some good broth.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:281",
+      "speaker_original": "有月",
+      "original": "「あと、この大根なんですけど…」",
+      "translation": "Also, about this daikon...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:282",
+      "speaker_original": "理樹",
+      "original": "「カレーに、大根を使うの？」",
+      "translation": "Are you going to use daikon radishes for curry?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:283",
+      "speaker_original": "有月",
+      "original": "「いいえ、葉っぱのところ」",
+      "translation": "No, it's on the leaves.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:284",
+      "speaker_original": "有月",
+      "original": "「これも、もらっていいですか？」",
+      "translation": "Can I have this too?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:285",
+      "speaker_original": "理樹",
+      "original": "「い、いいけど…」",
+      "translation": "I-I don't mind, but...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:286",
+      "speaker_original": "有月",
+      "original": "「ありがとう」",
+      "translation": "Thanks.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:287",
+      "speaker_original": "有月",
+      "original": "「これも、おいしい出汁がでますから」",
+      "translation": "This is also a delicious broth.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:288",
+      "speaker_original": "",
+      "original": "にんじんの皮と、大根の葉っぱを手に入れた有月さん。",
+      "translation": "Arizuki-san had obtained the skin of a carrot and the leaves of a radish.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:289",
+      "speaker_original": "",
+      "original": "ざく切りにして、ことこと煮ていた。",
+      "translation": "I cut them into pieces and boiled them.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:290",
+      "speaker_original": "理樹",
+      "original": "「…ぐす」",
+      "translation": "...*sniff*",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:291",
+      "speaker_original": "",
+      "original": "あれ、涙が出てきたぞ。",
+      "translation": "I'm starting to cry.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:292",
+      "speaker_original": "",
+      "original": "きっと、さっきのたまねぎが染みたんだろう…。",
+      "translation": "I'm sure the onions from earlier have seeped into her...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:293",
+      "speaker_original": "氷室",
+      "original": "「…ふむ」",
+      "translation": "...Hmm.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:294",
+      "speaker_original": "",
+      "original": "と、隣を見る。",
+      "translation": "I look beside me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:295",
+      "speaker_original": "",
+      "original": "携帯電話とにらめっこしながら、なにやら考え込んでいた。",
+      "translation": "I stared at my cell phone, thinking about something.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:296",
+      "speaker_original": "理樹",
+      "original": "「そういえば、氷室さんって料理は…？」",
+      "translation": "By the way, Himuro-san, do you cook...?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:297",
+      "speaker_original": "氷室",
+      "original": "「できそうにもないっていうの？」",
+      "translation": "You don't think you can do it?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:298",
+      "speaker_original": "理樹",
+      "original": "「なんとなく、イメージ的に」",
+      "translation": "Somehow, it's just an image.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:299",
+      "speaker_original": "氷室",
+      "original": "「失礼ね、直枝くん」",
+      "translation": "How rude, Naoe-kun.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:300",
+      "speaker_original": "氷室",
+      "original": "「お姉さんは、深く傷ついたわ」",
+      "translation": "Your sister was deeply hurt.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:301",
+      "speaker_original": "氷室",
+      "original": "「どうせ、生活力のない駄目な女だって思ってるんでしょうっ」",
+      "translation": "I'm sure you think I'm a useless woman with no life force.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:302",
+      "speaker_original": "理樹",
+      "original": "「いえ、そこまではっ」",
+      "translation": "No, that's not it!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:303",
+      "speaker_original": "氷室",
+      "original": "「手料理のひとつもできず、可愛げのない行き遅れになるって思ってるんでしょうっ」",
+      "translation": "I'm sure he thinks he'll be late because he can't cook at all!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:304",
+      "speaker_original": "氷室",
+      "original": "「そして世を恨みつつ、ひとり孤独な老後を送るんだろうって、そう思ってるんでしょうっ！」",
+      "translation": "And you think you're going to live a lonely old age while holding a grudge against the world!",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "And you think you're going to live a lonely old age while holding a grudge against the..."
+    },
+    {
+      "id": "seen3802:305",
+      "speaker_original": "氷室",
+      "original": "「そんなイメージを持ってるなんて、酷すぎるわよっ！」",
+      "translation": "It's too cruel to have that image!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:306",
+      "speaker_original": "氷室",
+      "original": "「私だって、女の子らしいところあるんだからねっ！」",
+      "translation": "I'm a girl too, you know!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:307",
+      "speaker_original": "理樹",
+      "original": "「す、すみませんっ！」",
+      "translation": "I-I'm sorry!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:308",
+      "speaker_original": "氷室",
+      "original": "「まあ、料理なんてできないんだけど」",
+      "translation": "Well, I can't cook.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:309",
+      "speaker_original": "理樹",
+      "original": "「あたってるんじゃないですか…」",
+      "translation": "It's touching, isn't it...?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:310",
+      "speaker_original": "氷室",
+      "original": "「ま、余裕よ。レシピも分かったし」",
+      "translation": "Well, I'm fine. I know the recipe.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:311",
+      "speaker_original": "氷室",
+      "original": "「多段衝突式ハイブリッドロケットを作るよか、ずっと簡単でしょ」",
+      "translation": "I'll make a multi-stage hybrid rocket. It'll be much easier.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:312",
+      "speaker_original": "理樹",
+      "original": "「そりゃそうでしょうけど」",
+      "translation": "Well, I guess that's true.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:313",
+      "speaker_original": "",
+      "original": "再び、まじまじと携帯に見入る。",
+      "translation": "I stare at my phone again.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:314",
+      "speaker_original": "氷室",
+      "original": "「なるほど、まずは野菜を細かく切り刻む…か」",
+      "translation": "I see. So you're going to start by chopping up the vegetables...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:315",
+      "speaker_original": "氷室",
+      "original": "「これでいいか」",
+      "translation": "Is this good enough?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:316",
+      "speaker_original": "",
+      "original": "そういって、用意したのはミキサーだった。",
+      "translation": "I prepare a blender.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:317",
+      "speaker_original": "",
+      "original": "適当に切った野菜を、ぽいぽいと放り込んで…。",
+      "translation": "I tossed in some random cut vegetables...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:318",
+      "speaker_original": "氷室",
+      "original": "「ぽちっとな」",
+      "translation": "Just a little.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:319",
+      "speaker_original": "",
+      "original": "どががががががが！！！",
+      "translation": "ggghhhh!!!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:320",
+      "speaker_original": "",
+      "original": "もの凄い音をたてて、野菜を砕き始めた？",
+      "translation": "I heard a terrible sound as I started to crush the vegetables?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:321",
+      "speaker_original": "理樹",
+      "original": "「氷室さん！　なんか煙吹いてるんですけどっ！？」",
+      "translation": "Himuro-san! There's some kind of smoke blowing!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:322",
+      "speaker_original": "氷室",
+      "original": "「パワーが足りないわねぇ」",
+      "translation": "You don't have enough power.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:323",
+      "speaker_original": "氷室",
+      "original": "「ちょっと弄っちゃいましょう」",
+      "translation": "Let's play with it a little.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:324",
+      "speaker_original": "",
+      "original": "白衣からドライバーを取り出して、分解してるぞ…。",
+      "translation": "I took the screwdriver out of my lab coat and took it apart...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:325",
+      "speaker_original": "",
+      "original": "すでに、料理の体をなしていなかった。",
+      "translation": "I don't have a cooking body anymore.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:326",
+      "speaker_original": "クド",
+      "original": "「カレーのいい匂いがしてきましたね」",
+      "translation": "I can smell the nice smell of curry.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:327",
+      "speaker_original": "椎菜",
+      "original": "「おなかすいたよぉ」",
+      "translation": "I'm hungry.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:328",
+      "speaker_original": "",
+      "original": "テーブルについて、にこにこと微笑みあっている。",
+      "translation": "We're sitting at the table, smiling at each other.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:329",
+      "speaker_original": "",
+      "original": "調理は進み、すでに煮込みに入っているのだが…。",
+      "translation": "It's already been cooked, and it's already in the stew...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:330",
+      "speaker_original": "佳奈多",
+      "original": "「お水はきっちり４００ｃｃ、カレールゥはちょうど半分入れた…と」",
+      "translation": "The water's exactly 400cc, and Kalelu is exactly half filled...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:331",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「かなきゅん、失礼っ」",
+      "translation": "Kana-kyun, excuse me!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:332",
+      "speaker_original": "",
+      "original": "ちゃぽちゃぽと、得体のしれないものが投下されている。",
+      "translation": "I don't know what's going on, but something's been thrown down.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:333",
+      "speaker_original": "佳奈多",
+      "original": "「あーちゃん先輩！　なに入れたんですかぁっ！」",
+      "translation": "Ah-chan-senpai! What did you put in there!?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:334",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「チョコ、ソース、あとインスタントコーヒーを少々」",
+      "translation": "Chocolate, sauce, and a little instant coffee.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:335",
+      "speaker_original": "佳奈多",
+      "original": "「やめてくださいっ、やめてくださいっ！」",
+      "translation": "Please stop! Please stop!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:336",
+      "speaker_original": "佳奈多",
+      "original": "「レシピにないことをしないでくださいっ！！」",
+      "translation": "Please don't do things that aren't in the recipe!!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:337",
+      "speaker_original": "",
+      "original": "相変わらず揉めてるなぁ。",
+      "translation": "I guess they're still arguing.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:338",
+      "speaker_original": "有月",
+      "original": "「あの、お二人とも」",
+      "translation": "Um, you two.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:339",
+      "speaker_original": "有月",
+      "original": "「ルゥ、もらってもいいですか？」",
+      "translation": "Lu, can I have it?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:340",
+      "speaker_original": "佳奈多",
+      "original": "「有月さんの分、渡さなかったっけ？」",
+      "translation": "Didn't I give you your share?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:341",
+      "speaker_original": "有月",
+      "original": "「あんまり使わないから」",
+      "translation": "I don't use it much.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:342",
+      "speaker_original": "有月",
+      "original": "「新しいの、封開けるの勿体なくて」",
+      "translation": "It's a waste to open a new one.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:343",
+      "speaker_original": "有月",
+      "original": "「ひとかけらだけ、もらっていきますね」",
+      "translation": "I'll take a piece of it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:344",
+      "speaker_original": "",
+      "original": "十分の一ぐらいの量を持っていく。",
+      "translation": "I take about a tenth of the amount.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:345",
+      "speaker_original": "理樹",
+      "original": "「あの、有月さん？」",
+      "translation": "Um, Arizuki-san?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:346",
+      "speaker_original": "理樹",
+      "original": "「そんな量で、足りるの？」",
+      "translation": "Is that enough for you?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:347",
+      "speaker_original": "有月",
+      "original": "「足りるの、じゃなくて、足りさせるんです」",
+      "translation": "I'm not saying it's enough, I'm just making it enough.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:348",
+      "speaker_original": "有月",
+      "original": "「カレールゥは、一食につき一個」",
+      "translation": "Kareruu is one per meal.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:349",
+      "speaker_original": "有月",
+      "original": "「有月家の鉄則ですから」",
+      "translation": "It's an ironclad rule of the Arizuki family.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:350",
+      "speaker_original": "理樹",
+      "original": "「一個って…有月さんちは三人家族で、だとすると…」",
+      "translation": "One...? If Arizuki-san's family is three people, then...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:351",
+      "speaker_original": "",
+      "original": "とても足りないように思える。",
+      "translation": "I think it's very lacking.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:352",
+      "speaker_original": "有月",
+      "original": "「マーガリンと小麦粉でかさを増します」",
+      "translation": "The margarine and flour will make it bigger.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:353",
+      "speaker_original": "有月",
+      "original": "「あとさっきの出汁をくわえて、じゃがいもでとろみをつけて…」",
+      "translation": "Also, add the broth from earlier to your mouth, add the potato syrup...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:354",
+      "speaker_original": "理樹",
+      "original": "「…ぐす」",
+      "translation": "...*sniff*",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:355",
+      "speaker_original": "",
+      "original": "また涙が出てきた。",
+      "translation": "I started to cry again.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:356",
+      "speaker_original": "",
+      "original": "きっと、香辛料がきつすぎるんだな…。",
+      "translation": "I'm sure the spices are too strong...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:357",
+      "speaker_original": "氷室",
+      "original": "「まだ水分が多いわねぇ」",
+      "translation": "There's still a lot of water.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:358",
+      "speaker_original": "",
+      "original": "さっきから、氷室さんは強火で煮続けている。",
+      "translation": "I've been cooking over high heat for a while now.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:359",
+      "speaker_original": "",
+      "original": "そろそろできるのだろうか？",
+      "translation": "I wonder if I'll be able to do it soon?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:360",
+      "speaker_original": "理樹",
+      "original": "「って、もうカラカラじゃないですか！？」",
+      "translation": "Wait, it's already empty!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:361",
+      "speaker_original": "理樹",
+      "original": "「これ、ドライカレーにしても、加熱しすぎじゃ？」",
+      "translation": "Isn't this too hot for dry curry?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:362",
+      "speaker_original": "氷室",
+      "original": "「しょうがないじゃない、そういう作り方なんだから」",
+      "translation": "I can't help it. That's how you make it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:363",
+      "speaker_original": "理樹",
+      "original": "「いったい、どんなレシピなんですか？」",
+      "translation": "What kind of recipe is it?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:364",
+      "speaker_original": "氷室",
+      "original": "「ん」",
+      "translation": "Mm",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:365",
+      "speaker_original": "",
+      "original": "携帯を見せてくれる。",
+      "translation": "He shows me his phone.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:366",
+      "speaker_original": "理樹",
+      "original": "「宇宙食の作り方、加水還元カレー編…？」",
+      "translation": "How to make space food, water-reduction curry...?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:367",
+      "speaker_original": "氷室",
+      "original": "「なんせ、軽くなくちゃいけないから」",
+      "translation": "I have to be light, after all.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:368",
+      "speaker_original": "氷室",
+      "original": "「こうやって、可能な限り水分を飛ばしておかないとね」",
+      "translation": "I need to get as much water out of it as I can.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:369",
+      "speaker_original": "理樹",
+      "original": "「な、なんでこんな、妙な作り方をするんですかっ」",
+      "translation": "Wh-Why are you making it in such a strange way?!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:370",
+      "speaker_original": "氷室",
+      "original": "「それは、こっちの質問よ」",
+      "translation": "That's my question.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:371",
+      "speaker_original": "氷室",
+      "original": "「宇宙に持って行けないものを作る意味なんて、ないでしょ！」",
+      "translation": "There's no point in making something you can't take to space!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:372",
+      "speaker_original": "理樹",
+      "original": "「ありますから！」",
+      "translation": "I do!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:373",
+      "speaker_original": "",
+      "original": "根本的に、この人はズレている…。",
+      "translation": "It's fundamentally wrong for her to be...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:374",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「完成ねっ」",
+      "translation": "It's done!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:375",
+      "speaker_original": "佳奈多",
+      "original": "「不本意ですが…一応」",
+      "translation": "I don't want to, but... more or less.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:376",
+      "speaker_original": "有月",
+      "original": "「私も、できました」",
+      "translation": "I did it too.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:377",
+      "speaker_original": "氷室",
+      "original": "「完璧ね」",
+      "translation": "It's perfect.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:378",
+      "speaker_original": "",
+      "original": "同時に、各人カレーを完成させていた。",
+      "translation": "I finished the curry for each of them at the same time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:379",
+      "speaker_original": "クド",
+      "original": "「では、さっそくいただきます」",
+      "translation": "Well then, let's dig in.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:380",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「にゅっふっふっ、まずは私たちのポークカレーからね」",
+      "translation": "Nyufufu, let's start with our pork curry.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:381",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「複雑に絡み合う、芳醇な味わいを堪能するがいいわ」",
+      "translation": "I hope you enjoy the rich flavors of our complex intertwining.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:382",
+      "speaker_original": "",
+      "original": "お皿を、二人の前に置く。",
+      "translation": "I place the plate in front of them.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:383",
+      "speaker_original": "クド",
+      "original": "「こ、これは？」",
+      "translation": "Wh-What's this?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:384",
+      "speaker_original": "椎菜",
+      "original": "「なんだか、どすぐろい…」",
+      "translation": "It's kinda ticklish...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:385",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「そ、そうかな？　光の加減じゃない？」",
+      "translation": "Y-You think so? Isn't it the light?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:386",
+      "speaker_original": "佳奈多",
+      "original": "「…あーちゃん先輩、ちゃんと説明してあげてください」",
+      "translation": "...Ah-chan-senpai, please explain it to her.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:387",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「いやー、プルーンを入れてみたら、こんななっちゃって…」",
+      "translation": "Man, when I tried putting the prune in, it turned out like this...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:388",
+      "speaker_original": "クド",
+      "original": "「ぷ、プルーンですか？」",
+      "translation": "A-A prune?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:389",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「いいらしいのよ、これが」",
+      "translation": "It seems this is good.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:390",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「ま、初めて試してみたら、ちょっと加減を間違えたみたいで…」",
+      "translation": "Well, when I tried it for the first time, I guess I went a little overboard...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:391",
+      "speaker_original": "佳奈多",
+      "original": "「だから私は、やめておけっていったんですっ」",
+      "translation": "That's why I told you to stop!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:392",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「いやー、でもおいしいかもしれないし」",
+      "translation": "Well, it might taste good, though.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:393",
+      "speaker_original": "",
+      "original": "二人の個性がぶつかりあったカレー。",
+      "translation": "The curry where their personalities clashed.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:394",
+      "speaker_original": "",
+      "original": "その味はと言うと…。",
+      "translation": "And as for the taste...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:395",
+      "speaker_original": "クド",
+      "original": "「………」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:396",
+      "speaker_original": "",
+      "original": "すごくコメントしづらそうな顔をしているぞ…。",
+      "translation": "I can't believe she's making such a difficult face to comment on...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:397",
+      "speaker_original": "クド",
+      "original": "「甘くて、しょっぱい感じですね」",
+      "translation": "It's sweet and salty, isn't it?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:398",
+      "speaker_original": "椎菜",
+      "original": "「あじがよくわかんないよぉ」",
+      "translation": "I don't really get it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:399",
+      "speaker_original": "有月",
+      "original": "「不評みたいですね」",
+      "translation": "It seems unpopular.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:400",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「かなたんは、料理経験が少ないから、仕方ないか」",
+      "translation": "You don't have much cooking experience, so I guess it can't be helped.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:401",
+      "speaker_original": "佳奈多",
+      "original": "「全部あーちゃん先輩のせいなんですけど。あと、かなたんってなんですか！　やめてください！」",
+      "translation": "It's all your fault, Ageha-senpai. Also, what's this about Kanatan?! Please stop!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:402",
+      "speaker_original": "有月",
+      "original": "「じゃあ、次は私」",
+      "translation": "Okay, I'll be next.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:403",
+      "speaker_original": "",
+      "original": "有月さんが、カレーを差し出す。",
+      "translation": "Arizuki-san holds out the curry.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:404",
+      "speaker_original": "クド",
+      "original": "「淡い色のカレーですね」",
+      "translation": "It's a light-colored curry.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:405",
+      "speaker_original": "",
+      "original": "早速、クドは口に運ぶ。",
+      "translation": "I brought it to my mouth right away.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:406",
+      "speaker_original": "クド",
+      "original": "「あっさりとしていて、いいお味です」",
+      "translation": "It's light and has a nice flavor.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:407",
+      "speaker_original": "クド",
+      "original": "「私は好きですよ？」",
+      "translation": "I like it, you know?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:408",
+      "speaker_original": "椎菜",
+      "original": "「でも、ちょっとものたりないよぉ…」",
+      "translation": "But I don't have enough...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:409",
+      "speaker_original": "有月",
+      "original": "「しぃ、あんたいつからそんな贅沢になったの？」",
+      "translation": "Shhh, so you've become such a luxury?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:410",
+      "speaker_original": "有月",
+      "original": "「お肉が食べられるだけ、ありがたいと思いなさいっ！」",
+      "translation": "You should be grateful that you can eat meat!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:411",
+      "speaker_original": "クド",
+      "original": "「ま、まあまあ、有月さん…」",
+      "translation": "W-Well, well, Arizuki-san...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:412",
+      "speaker_original": "氷室",
+      "original": "「さて。どきなさい、前座たち」",
+      "translation": "Now then. Get out of the way, opening act.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:413",
+      "speaker_original": "有月",
+      "original": "「うぅ…」",
+      "translation": "Uuu...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:414",
+      "speaker_original": "氷室",
+      "original": "「私が最高のビーフカレーをごちそうしてあげるわ」",
+      "translation": "I'll treat you to the best beef curry I can.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:415",
+      "speaker_original": "氷室",
+      "original": "「さ、召し上がれ」",
+      "translation": "Now, eat up.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:416",
+      "speaker_original": "クド",
+      "original": "「…なんですか、これ」",
+      "translation": "...What is this?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:417",
+      "speaker_original": "",
+      "original": "目の前に置かれた、お皿。",
+      "translation": "A plate is placed in front of me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:418",
+      "speaker_original": "",
+      "original": "そこには、真四角の固形物がある。",
+      "translation": "It's a solid, square object.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:419",
+      "speaker_original": "氷室",
+      "original": "「これはね、宇宙食カレーよ」",
+      "translation": "This is space-eating curry.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:420",
+      "speaker_original": "氷室",
+      "original": "「こうやって熱湯をかけることで、たちまちふやけるの」",
+      "translation": "By pouring boiling water on it like this, it gets soggy in no time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:421",
+      "speaker_original": "",
+      "original": "じょぼじょぼと、やかんからお湯を注いでいく。",
+      "translation": "I pour hot water from the kettle.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:422",
+      "speaker_original": "",
+      "original": "すると、びちゃびちゃになったカレーが現れていた。",
+      "translation": "A splash of curry appeared.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:423",
+      "speaker_original": "椎菜",
+      "original": "「………」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:424",
+      "speaker_original": "",
+      "original": "うわぁ、って顔をしているぞ…。",
+      "translation": "Wow,\" she says with a look on her face...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:425",
+      "speaker_original": "クド",
+      "original": "「い、いただきましょうか」",
+      "translation": "W-Would you like some?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:426",
+      "speaker_original": "椎菜",
+      "original": "「そ、そうだねぇ」",
+      "translation": "Y-Yeah, you're right.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:427",
+      "speaker_original": "",
+      "original": "気を取り直して、ぱくりと一口。",
+      "translation": "I pull myself together and take a bite.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:428",
+      "speaker_original": "クド",
+      "original": "「………」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:429",
+      "speaker_original": "",
+      "original": "お世辞にも褒められないという顔をしていた。",
+      "translation": "I could see the look on her face as if she couldn't praise me for my flattery.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:430",
+      "speaker_original": "氷室",
+      "original": "「口にすると、眼前に星々が広がるでしょう？」",
+      "translation": "When you say it, the stars spread out before you, right?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:431",
+      "speaker_original": "氷室",
+      "original": "「青き星、母なる地球を見下ろしながら、カレーを食べる…」",
+      "translation": "The Blue Star, looking down on Mother Earth, eating curry...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:432",
+      "speaker_original": "氷室",
+      "original": "「こんな幸せがあるかしら？」",
+      "translation": "Is there any happiness like this?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:433",
+      "speaker_original": "椎菜",
+      "original": "「おいしくない」",
+      "translation": "It's not good.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:434",
+      "speaker_original": "氷室",
+      "original": "「なんですってぇっ！」",
+      "translation": "What did you say!?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:435",
+      "speaker_original": "",
+      "original": "三人とも、評価は芳しくなかった。",
+      "translation": "The three of them didn't have a good reputation.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:436",
+      "speaker_original": "",
+      "original": "残されたのは『イマイチ』の烙印を押された、カレーがみっつ。",
+      "translation": "Not very good\" was the branding mark on the three left over curry.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:437",
+      "speaker_original": "",
+      "original": "そして、なんだかへこんでいる女の子たち。",
+      "translation": "And the girls are kind of depressed.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:438",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「私たち…なんのために争ってたのかしら」",
+      "translation": "What were we... fighting for?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:439",
+      "speaker_original": "佳奈多",
+      "original": "「組む相手を間違えたような気がします」",
+      "translation": "I feel like I've chosen the wrong person to team up with.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:440",
+      "speaker_original": "有月",
+      "original": "「せっかくのお肉を、無駄にしちゃうなんて…」",
+      "translation": "I can't believe I wasted all that meat...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:441",
+      "speaker_original": "氷室",
+      "original": "「宇宙食にカレーは適してないのかしら」",
+      "translation": "I wonder if curry isn't suitable for space food.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:442",
+      "speaker_original": "",
+      "original": "若干一名、別のことを考えているみたいだけど…。",
+      "translation": "I think one of them is thinking about something else...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:443",
+      "speaker_original": "椎菜",
+      "original": "「あれ？」",
+      "translation": "Huh?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:444",
+      "speaker_original": "椎菜",
+      "original": "「なんだか、いいにおいがするよぉ」",
+      "translation": "It smells kinda nice.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:445",
+      "speaker_original": "佳奈多",
+      "original": "「って、直枝？　なにやってるのよ」",
+      "translation": "Hey, Naoe? What are you doing?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:446",
+      "speaker_original": "有月",
+      "original": "「もしかして…カレー、作り直してます？」",
+      "translation": "Could it be... that you're making curry again?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:447",
+      "speaker_original": "理樹",
+      "original": "「作り直すというか、再利用ってところかな」",
+      "translation": "I guess it's more like remaking it, or reusing it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:448",
+      "speaker_original": "",
+      "original": "鍋を回収していく。",
+      "translation": "I collect the pot.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:449",
+      "speaker_original": "",
+      "original": "そして、大鍋にまとめていた。",
+      "translation": "I put it all together in a big pot.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:450",
+      "speaker_original": "",
+      "original": "そこではあらかじめ、トマトを煮込んでおいたのだ。",
+      "translation": "I had stewed tomatoes there beforehand.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:451",
+      "speaker_original": "",
+      "original": "みんなの調理を手伝いながら、こっそりと仕込んでおいたものだ。",
+      "translation": "It was something I had secretly prepared while helping everyone cook",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:452",
+      "speaker_original": "理樹",
+      "original": "「部長と二木さんのカレーは、味の要素が多すぎるんですよ」",
+      "translation": "Prez and Futaki-san's curry has too much flavor.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:453",
+      "speaker_original": "理樹",
+      "original": "「市販のカレールゥに、あれだけ隠し味を入れれば、喧嘩しちゃいます」",
+      "translation": "If you add that much of a secret ingredient to the kaleruu on the market, we'll end up fighting.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:454",
+      "speaker_original": "理樹",
+      "original": "「だから、有月さんのカレーと混ぜ合わせれば、ちょうどよくなると思います」",
+      "translation": "So I think mixing it with Arizuki-san's curry will make it perfect.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:455",
+      "speaker_original": "理樹",
+      "original": "「氷室さんの宇宙カレーは、水でふやかすから、べちゃべちゃになっちゃうんですよ」",
+      "translation": "Himuro-san's space curry is soggy because it's soaked with water.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:456",
+      "speaker_original": "理樹",
+      "original": "「こうやってトマトで煮込めば、おいしくなるはずです」",
+      "translation": "If you boil it with tomatoes like this, it should taste better.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:457",
+      "speaker_original": "理樹",
+      "original": "「トマトはバラバラの味をまとめてくれますし、ね」",
+      "translation": "Tomatoes can help you sort out the flavors of the pieces, after all.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:458",
+      "speaker_original": "佳奈多",
+      "original": "「直枝…すごい」",
+      "translation": "Naoe... You're amazing.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:459",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「むむむ、やるわねぇ」",
+      "translation": "Mmmm, not bad.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:460",
+      "speaker_original": "有月",
+      "original": "「…おいしそう」",
+      "translation": "...It looks delicious.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:461",
+      "speaker_original": "氷室",
+      "original": "「あとは重量さえクリアできればね」",
+      "translation": "All that's left is to clear the weight.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:462",
+      "speaker_original": "",
+      "original": "若干一名を除いて、尊敬の眼差しを受ける。",
+      "translation": "Aside from a few, he was respected.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:463",
+      "speaker_original": "",
+      "original": "全部クドの受け売りだなんて、とても言い出せないな…。",
+      "translation": "I can't bring myself to say that it's all Kud's fault...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:464",
+      "speaker_original": "理樹",
+      "original": "「はい、できましたよ」",
+      "translation": "Yes, it's done.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:465",
+      "speaker_original": "理樹",
+      "original": "「みんなで食べましょう？」",
+      "translation": "Why don't we all eat together?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:466",
+      "speaker_original": "",
+      "original": "どうも、クドはこうなりそうなことを見越していたようで。",
+      "translation": "I guess Kud had expected this to happen.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:467",
+      "speaker_original": "",
+      "original": "こっそりと僕に、下ごしらえしてはどうかと、勧めてくれたのだ。",
+      "translation": "I had secretly recommended that she prepare something for me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:468",
+      "speaker_original": "クド",
+      "original": "「…ふふ」",
+      "translation": "...Hehe.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:469",
+      "speaker_original": "",
+      "original": "さすがだなぁ。",
+      "translation": "I guess that's to be expected.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:470",
+      "speaker_original": "クド",
+      "original": "「では、改めて…」",
+      "translation": "Then, once again...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:471",
+      "speaker_original": "クド",
+      "original": "「れっつ、かれーぱーてぃーなのですーっ！」",
+      "translation": "I'm Karepaaate!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:472",
+      "speaker_original": "クド",
+      "original": "「ではみなさん」",
+      "translation": "All right, everyone.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:473",
+      "speaker_original": "",
+      "original": "ぱん、とクドがいつものように手を合わせた。",
+      "translation": "She clapped her hands together as usual.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:474",
+      "speaker_original": "クド",
+      "original": "「いただきますー」",
+      "translation": "Thank you for the food.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:475",
+      "speaker_original": "全員",
+      "original": "「いただきまーすっ」",
+      "translation": "Thank you for the food!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:476",
+      "speaker_original": "",
+      "original": "僕たちは、中庭へやってきていた。",
+      "translation": "We came to the courtyard.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:477",
+      "speaker_original": "",
+      "original": "せっかくなので、外で食べようという話になったのだ。",
+      "translation": "I decided to eat outside while I had the chance.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:478",
+      "speaker_original": "",
+      "original": "レジャーシートを広げて、ピクニック気分でカレーを囲んでいた。",
+      "translation": "I spread out the picnic blanket and sat around the curry like it was a picnic.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:479",
+      "speaker_original": "椎菜",
+      "original": "「おいしー♪」",
+      "translation": "Delicious",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:480",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「やるわね、直枝くん」",
+      "translation": "You're good, Naoe-kun.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:481",
+      "speaker_original": "佳奈多",
+      "original": "「あーちゃん先輩の作ったカレーよりも、ずっとまともですね」",
+      "translation": "It's much more normal than the curry you made, Ageha-senpai.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:482",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「うるさいわね」",
+      "translation": "Shut up.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:483",
+      "speaker_original": "有月",
+      "original": "「お肉、たくさん入ってる…」",
+      "translation": "There's a lot of meat in here...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:484",
+      "speaker_original": "氷室",
+      "original": "「たんぱく質をたくさんとって、大きくなりなさい」",
+      "translation": "Take a lot of protein and grow up.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:485",
+      "speaker_original": "クド",
+      "original": "「なぜ、そんなに胸を張るのですか？」",
+      "translation": "Why are you so proud?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:486",
+      "speaker_original": "氷室",
+      "original": "「他意はないけど？」",
+      "translation": "I don't mean anything by it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:487",
+      "speaker_original": "",
+      "original": "和やかな食事風景だった。",
+      "translation": "It was a peaceful meal scene.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:488",
+      "speaker_original": "理樹",
+      "original": "「トッピングも色々と用意したので、お好きにどうぞ」",
+      "translation": "I've prepared a lot of different toppings, so feel free to do as you like.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:489",
+      "speaker_original": "",
+      "original": "めぼしい調味料を広げてみる。",
+      "translation": "I spread out the seasonings.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:490",
+      "speaker_original": "氷室",
+      "original": "「カレーはやっぱり、激辛でなくちゃね」",
+      "translation": "Curry really has to be super spicy.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:491",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「ちょっとスパイスかけすぎじゃない？」",
+      "translation": "Isn't that a little too much spice?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:492",
+      "speaker_original": "理樹",
+      "original": "「部長もいかがですか？」",
+      "translation": "Would you like to join us?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:493",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「私は辛いのは苦手だから、このままでいいわ」",
+      "translation": "I'm not very good at spicy food, so I'm fine like this.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:494",
+      "speaker_original": "有月",
+      "original": "「私はお醤油、ちょっとだけ」",
+      "translation": "I'll have some soy sauce. Just a little.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:495",
+      "speaker_original": "佳奈多",
+      "original": "「ケチャップもらえるかな？」",
+      "translation": "Could I get some ketchup?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:496",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「…かなちゃん、にんじんもちゃんと食べないとだめよ？」",
+      "translation": "...Kana-chan, you need to eat your carrots too, okay?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:497",
+      "speaker_original": "佳奈多",
+      "original": "「ひとを何だと思っているんですか」",
+      "translation": "What do you think people are?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:498",
+      "speaker_original": "椎菜",
+      "original": "「おいしー」",
+      "translation": "It's so good.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:499",
+      "speaker_original": "",
+      "original": "みんな、思い思いに楽しんでくれていた。",
+      "translation": "I'm sure everyone's enjoying themselves.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:500",
+      "speaker_original": "",
+      "original": "さて、僕もいただこうかな。",
+      "translation": "I guess I'll have some too.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:501",
+      "speaker_original": "理樹",
+      "original": "「あつっ…」",
+      "translation": "It's hot...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:502",
+      "speaker_original": "クド",
+      "original": "「わわ、リキ…だいじょうぶですか？」",
+      "translation": "Wawa, Riki... Are you okay?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:503",
+      "speaker_original": "クド",
+      "original": "「スプーン貸してみてください」",
+      "translation": "Please lend me your spoon.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:504",
+      "speaker_original": "",
+      "original": "クドが、木のスプーンを受け取る。",
+      "translation": "I took the wooden spoon from her.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:505",
+      "speaker_original": "クド",
+      "original": "「ふー、ふーっ…」",
+      "translation": "Fuu, fuu...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:506",
+      "speaker_original": "",
+      "original": "熱冷ましのため吹いてくれる。",
+      "translation": "It blows to cool off the heat.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:507",
+      "speaker_original": "",
+      "original": "うーん、これは恥ずかしいぞ…。",
+      "translation": "It's embarrassing...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:508",
+      "speaker_original": "クド",
+      "original": "「はい、どうぞ」",
+      "translation": "Here you go.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:509",
+      "speaker_original": "理樹",
+      "original": "「あ、うん。ありがと…」",
+      "translation": "Ah, yeah. Thanks...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:510",
+      "speaker_original": "理樹",
+      "original": "「ってなに、口を開けなきゃだめなの？」",
+      "translation": "Wait, what? Do I have to open my mouth?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:511",
+      "speaker_original": "クド",
+      "original": "「あーんってしてください」",
+      "translation": "Please say 'Ahhh'.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:512",
+      "speaker_original": "理樹",
+      "original": "「……」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:513",
+      "speaker_original": "",
+      "original": "僕は思わず、周りを見回した。",
+      "translation": "I couldn't help but look around.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:514",
+      "speaker_original": "有月",
+      "original": "「しぃ、見ちゃだめよ」",
+      "translation": "Shhh, don't look.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:515",
+      "speaker_original": "椎菜",
+      "original": "「なんでぇ？」",
+      "translation": "Why?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:516",
+      "speaker_original": "氷室",
+      "original": "「若さとは、無鉄砲さでもあるのね…」",
+      "translation": "Young people are reckless, aren't they...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:517",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「あ、私たちのことは気にせずどうぞ」",
+      "translation": "Oh, don't worry about us.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:518",
+      "speaker_original": "理樹",
+      "original": "「気になるよっ！」",
+      "translation": "I'm curious!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:519",
+      "speaker_original": "クド",
+      "original": "「リキ、早くしてください」",
+      "translation": "Riki, please hurry.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:520",
+      "speaker_original": "",
+      "original": "しかも怒られた！",
+      "translation": "And she got mad at me!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:521",
+      "speaker_original": "理樹",
+      "original": "「あ、あーん…」",
+      "translation": "Ah, ahhh...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:522",
+      "speaker_original": "",
+      "original": "ご、拷問だ。",
+      "translation": "I-It's torture.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:523",
+      "speaker_original": "理樹",
+      "original": "「…おいしいね」",
+      "translation": "...It's delicious.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:524",
+      "speaker_original": "",
+      "original": "自分の作ったものなのに。",
+      "translation": "I made it myself, but...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:525",
+      "speaker_original": "",
+      "original": "正確に言うと…みんなが作って、クドがまとめたもの、か。",
+      "translation": "I guess... everyone made it, and Kud put it all together, huh?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:526",
+      "speaker_original": "",
+      "original": "複雑な味わいが、爽やかな酸味で見事にまとまっていた。",
+      "translation": "The complex flavor was beautifully cohesive with a refreshing sourness.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:527",
+      "speaker_original": "理樹",
+      "original": "「トマト、恐るべし」",
+      "translation": "Tomatoes are scary.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:528",
+      "speaker_original": "佳奈多",
+      "original": "「トマトを馬鹿にしないでよね」",
+      "translation": "Don't make fun of tomatoes, okay?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:529",
+      "speaker_original": "理樹",
+      "original": "「うわぁっ、いきなりなに？」",
+      "translation": "Uwah, what's this all of a sudden?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:530",
+      "speaker_original": "佳奈多",
+      "original": "「トマトは、冷やしてよし温めてよし潰してよしの万能食材よ」",
+      "translation": "Tomatoes are an all-purpose ingredient that can be cooled, warmed, and crushed.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:531",
+      "speaker_original": "佳奈多",
+      "original": "「ぐちゅぐちゅが嫌などとのたまう輩は、煉獄で焼きトマトとなるがいいわ…」",
+      "translation": "Those who don't want to be smooched like that should turn into roasted tomatoes in purgatory...",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "Those who don't want to be smooched like that should turn into roasted tomatoes in..."
+    },
+    {
+      "id": "seen3802:532",
+      "speaker_original": "",
+      "original": "なんだか物騒なことを口にしている。",
+      "translation": "I can't help but feel that she's saying something dangerous.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:533",
+      "speaker_original": "",
+      "original": "要約すると多分『トマト大好き』なだけだろう…。",
+      "translation": "I love tomatoes\" is probably the only way to sum it up...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:534",
+      "speaker_original": "佳奈多",
+      "original": "「にしても、あなたたち…」",
+      "translation": "Still, you guys...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:535",
+      "speaker_original": "",
+      "original": "はぁ、とひとつため息。",
+      "translation": "Hah.\" She sighed.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:536",
+      "speaker_original": "佳奈多",
+      "original": "「本当にバカップルね」",
+      "translation": "We really are a stupid couple.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:537",
+      "speaker_original": "",
+      "original": "吐き捨てるように罵られる。",
+      "translation": "He spat out insults at me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:538",
+      "speaker_original": "理樹",
+      "original": "「ぐっ！」",
+      "translation": "Guh!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:539",
+      "speaker_original": "佳奈多",
+      "original": "「バカップルね」",
+      "translation": "You two are such a stupid couple.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:540",
+      "speaker_original": "理樹",
+      "original": "「二回も言われたっ！？」",
+      "translation": "You said it twice!?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:541",
+      "speaker_original": "",
+      "original": "そして、そのとおりなので、何も言い返せなかった。",
+      "translation": "And since she was right, I couldn't say anything back.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:542",
+      "speaker_original": "クド",
+      "original": "「どうかしましたかー？」",
+      "translation": "What's wrong?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:543",
+      "speaker_original": "",
+      "original": "そして笑顔のクド。",
+      "translation": "And then she smiled.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:544",
+      "speaker_original": "",
+      "original": "クドだけが何もわかっていなかった…。",
+      "translation": "It was only Kud who didn't understand anything...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:545",
+      "speaker_original": "",
+      "original": "……",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:546",
+      "speaker_original": "",
+      "original": "…",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:547",
+      "speaker_original": "",
+      "original": "後片付けが終わるころには日が傾いていた。",
+      "translation": "The sun was setting by the time we finished cleaning up.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:548",
+      "speaker_original": "",
+      "original": "女子寮へ帰る部長や二木さんを見送る。",
+      "translation": "I watched Prez and Futaki-san go back to the girls' dorm.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:549",
+      "speaker_original": "",
+      "original": "氷室さんは、なにやらすることがあるらしく、一人でどこかへ。",
+      "translation": "I don't know what she's doing, but she's gone off by herself.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:550",
+      "speaker_original": "",
+      "original": "騒がしい有月姉妹は、一緒に帰っていった。",
+      "translation": "The noisy Arizuki sisters went home together.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:551",
+      "speaker_original": "理樹",
+      "original": "「ふぅ」",
+      "translation": "Phew.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:552",
+      "speaker_original": "",
+      "original": "僕はタオルで汗を拭くと、ベンチに座った。",
+      "translation": "I wiped off my sweat with a towel and sat down on the bench.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:553",
+      "speaker_original": "理樹",
+      "original": "「ん…」",
+      "translation": "Mm...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:554",
+      "speaker_original": "",
+      "original": "夏の夕焼けは、どこか懐かしい気持ちになる。",
+      "translation": "The summer sunset felt somehow nostalgic.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:555",
+      "speaker_original": "理樹",
+      "original": "「みんな…うまくやってるかな」",
+      "translation": "I wonder... if everyone's doing well.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:556",
+      "speaker_original": "",
+      "original": "思い浮かぶ顔は様々だったけれど…。",
+      "translation": "The faces I could think of were all different, but...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:557",
+      "speaker_original": "",
+      "original": "僕と同じように、思い出していてくれたらうれしかった。",
+      "translation": "I was just as happy as I was if she remembered.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:558",
+      "speaker_original": "",
+      "original": "と、そのとき。",
+      "translation": "And just then...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:559",
+      "speaker_original": "理樹",
+      "original": "「っわっ！」",
+      "translation": "Wah!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:560",
+      "speaker_original": "",
+      "original": "頬に、いきなり冷たいものを感じた。",
+      "translation": "I suddenly feel something cold on my cheek.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:561",
+      "speaker_original": "クド",
+      "original": "「りーきっ」",
+      "translation": "Riki!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:562",
+      "speaker_original": "理樹",
+      "original": "「びっくりした…驚かさないでよ、クド」",
+      "translation": "You surprised me... Don't scare me like that, Kud.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:563",
+      "speaker_original": "クド",
+      "original": "「お疲れ様でした」",
+      "translation": "Thank you for your hard work.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:564",
+      "speaker_original": "クド",
+      "original": "「お茶とサイダー、どっちがいいですか？」",
+      "translation": "Would you like tea or cider?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:565",
+      "speaker_original": "理樹",
+      "original": "「えっと、サイダーで」",
+      "translation": "Umm, with cider.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:566",
+      "speaker_original": "クド",
+      "original": "「はい、どうぞ」",
+      "translation": "Here you go.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:567",
+      "speaker_original": "",
+      "original": "缶ジュースを渡される。",
+      "translation": "I was handed a can of juice.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:568",
+      "speaker_original": "",
+      "original": "かしゅ。",
+      "translation": "I'm not sure what to do with myself.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:569",
+      "speaker_original": "",
+      "original": "プルトップを引き上げ、炭酸飲料を飲む。",
+      "translation": "I pull up the top and drink the carbonated drink.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:570",
+      "speaker_original": "理樹",
+      "original": "「ふーっ」",
+      "translation": "Phew.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:571",
+      "speaker_original": "理樹",
+      "original": "「すっきりしゃっきり」",
+      "translation": "I feel refreshed and refreshed.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:572",
+      "speaker_original": "クド",
+      "original": "「なんですか、そのせりふ」",
+      "translation": "What's with that line?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:573",
+      "speaker_original": "理樹",
+      "original": "「いや、そんなＣＭがあったなぁって」",
+      "translation": "No, I was just thinking that there was a commercial like that.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:574",
+      "speaker_original": "クド",
+      "original": "「ふふっ、変なＣＭです」",
+      "translation": "Hehe, it's a weird commercial.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:575",
+      "speaker_original": "理樹",
+      "original": "「うん…」",
+      "translation": "Yeah...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:576",
+      "speaker_original": "",
+      "original": "ごくごくと飲んでいると、不意に肩に重みを感じた。",
+      "translation": "I was gulping it down, when suddenly I felt a weight on my shoulder.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:577",
+      "speaker_original": "クド",
+      "original": "「リキ？」",
+      "translation": "Riki?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:578",
+      "speaker_original": "理樹",
+      "original": "「んー？」",
+      "translation": "Hmm?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:579",
+      "speaker_original": "クド",
+      "original": "「何を考えていますか？」",
+      "translation": "What are you thinking?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:580",
+      "speaker_original": "理樹",
+      "original": "「特に何も…ううん、そうじゃないな」",
+      "translation": "Nothing in particular... No, that's not it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:581",
+      "speaker_original": "理樹",
+      "original": "「夏の夕日って、なんか懐かしさを誘うよねって」",
+      "translation": "The summer sun makes me feel nostalgic, doesn't it?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:582",
+      "speaker_original": "クド",
+      "original": "「友だちと長い間遊んでいて、もうすぐ別れなければいけない…」",
+      "translation": "I've been playing with my friends for a long time, and I'll have to part soon...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:583",
+      "speaker_original": "クド",
+      "original": "「そんな時間を思い出しますか？」",
+      "translation": "Do you remember that time?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:584",
+      "speaker_original": "理樹",
+      "original": "「クドはどう？」",
+      "translation": "What about you, Kud?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:585",
+      "speaker_original": "クド",
+      "original": "「うーん、私にはわかりません」",
+      "translation": "Hmm, I don't know.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:586",
+      "speaker_original": "クド",
+      "original": "「外国を回っているときは、そんな経験はありませんでしたから」",
+      "translation": "I've never had that experience when I was traveling around the world.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:587",
+      "speaker_original": "クド",
+      "original": "「いつも長く伸びる影だけ、つれていましたよ」",
+      "translation": "The shadows that always stretched long were always the only ones that were tangled up.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:588",
+      "speaker_original": "",
+      "original": "僕の頬を、髪の毛がくすぐる。",
+      "translation": "A strand of hair tickled my cheek.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:589",
+      "speaker_original": "",
+      "original": "肩の上にあるのは、他人の重み。",
+      "translation": "I feel the weight of someone else on my shoulder.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:590",
+      "speaker_original": "",
+      "original": "ずしりと重たいような、そうでもないような。",
+      "translation": "It felt heavy, but not so much.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:591",
+      "speaker_original": "クド",
+      "original": "「でもその影は気まぐれで、一緒に帰ってくれる時間はばらばらなのです」",
+      "translation": "But that shadow is just a whim, and the time we spend together is different.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:592",
+      "speaker_original": "クド",
+      "original": "「早かったり遅かったりします」",
+      "translation": "It's too early or too late.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:593",
+      "speaker_original": "クド",
+      "original": "「あの街では長くいてくれたのに、違う街だとあっという間にいなくなってしまう…」",
+      "translation": "You stayed in that city for so long, but in a different city, you'd disappear in the blink of an eye...",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "You stayed in that city for so long, but in a different city, you'd disappear in the blink..."
+    },
+    {
+      "id": "seen3802:594",
+      "speaker_original": "クド",
+      "original": "「一晩中いてくれたこともありましたけどね」",
+      "translation": "You stayed with me all night, though.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:595",
+      "speaker_original": "理樹",
+      "original": "「白夜？」",
+      "translation": "Hakuya?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:596",
+      "speaker_original": "クド",
+      "original": "「そうです」",
+      "translation": "Exactly.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:597",
+      "speaker_original": "クド",
+      "original": "「北欧の基地の白夜は、とても美しかったですよ」",
+      "translation": "The White Night at the Norse base was very beautiful.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:598",
+      "speaker_original": "クド",
+      "original": "「あれも夏のころの記憶です」",
+      "translation": "Those are also memories of summer.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:599",
+      "speaker_original": "",
+      "original": "クドはそこでも、ひとりだったのだろうか。",
+      "translation": "I wondered if she was alone there, too.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:600",
+      "speaker_original": "理樹",
+      "original": "「クドは、どの街が一番好きだった？」",
+      "translation": "Which city did you like the most?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:601",
+      "speaker_original": "クド",
+      "original": "「そんなの、決まってます」",
+      "translation": "That's obvious.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:602",
+      "speaker_original": "クド",
+      "original": "「私の友だちが、たくさんいる街です」",
+      "translation": "It's a city where I have many friends.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:603",
+      "speaker_original": "クド",
+      "original": "「リキがいる…この街です」",
+      "translation": "Riki is here... in this city.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:604",
+      "speaker_original": "理樹",
+      "original": "「ん…」",
+      "translation": "Mm...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:605",
+      "speaker_original": "",
+      "original": "ぎゅっと、僕のことを抱きしめてくれる。",
+      "translation": "I felt her hug me tightly.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:606",
+      "speaker_original": "クド",
+      "original": "「私は夕日を見ると、すこし哀しくなります」",
+      "translation": "I feel a little sad when I see the sunset.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:607",
+      "speaker_original": "理樹",
+      "original": "「どうして？」",
+      "translation": "Why?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:608",
+      "speaker_original": "クド",
+      "original": "「どうしようもなく弱くて、逃げることしかできなくて…」",
+      "translation": "I was hopelessly weak, and all I could do was run away...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:609",
+      "speaker_original": "クド",
+      "original": "「そんな後悔を、思い出すからです」",
+      "translation": "It's because I remember those regrets.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:610",
+      "speaker_original": "理樹",
+      "original": "「クドは、一人じゃないよ？」",
+      "translation": "You're not alone, Kud.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:611",
+      "speaker_original": "クド",
+      "original": "「はいです」",
+      "translation": "Yes.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:612",
+      "speaker_original": "クド",
+      "original": "「もう、一人じゃありません」",
+      "translation": "I'm not alone anymore.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:613",
+      "speaker_original": "クド",
+      "original": "「私を友だちと呼んでくれる、みなさんが…」",
+      "translation": "Everyone who calls me a friend...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:614",
+      "speaker_original": "クド",
+      "original": "「私を好きと言ってくれる、リキがいます」",
+      "translation": "I have Riki, who says she likes me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:615",
+      "speaker_original": "クド",
+      "original": "「まだ…弱いままですけど」",
+      "translation": "I'm still... weak.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:616",
+      "speaker_original": "クド",
+      "original": "「でも、いまなら…逃げずにいられるかもしれません」",
+      "translation": "But now... I might not be able to run away.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:617",
+      "speaker_original": "",
+      "original": "なにから、とは聞かなかった。",
+      "translation": "I didn't ask what she was talking about.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:618",
+      "speaker_original": "",
+      "original": "それはきっと、クドの一番大切な想いなのだろう。",
+      "translation": "I'm sure that's the most important thing to her.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:619",
+      "speaker_original": "",
+      "original": "だったら、なにがあろうとも、僕は側にいてあげたいと思った。",
+      "translation": "I wanted to be by her side, no matter what.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:620",
+      "speaker_original": "クド",
+      "original": "「リキ…」",
+      "translation": "Riki...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen3802:621",
+      "speaker_original": "クド",
+      "original": "「私に、勇気を与えてくれる人…」",
+      "translation": "Someone who gives me courage...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:622",
+      "speaker_original": "",
+      "original": "ちゅ、と僕の頬にキスをして。",
+      "translation": "A kiss on my cheek.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen3802:623",
+      "speaker_original": "",
+      "original": "僕たちは頬を寄せ合って、じっと夕日を眺めていた。",
+      "translation": "We leaned in close and stared at the sunset.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    }
+  ]
+}

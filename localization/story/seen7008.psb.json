@@ -1,0 +1,1717 @@
+{
+  "format": 1,
+  "script": "seen7008.psb",
+  "source_sha256": "71b2ed499d60094ca0427c57d08ee4791df1c3edc41b0c36432c8e87b48feb73",
+  "messages": [
+    {
+      "id": "seen7008:0",
+      "speaker_original": "理樹",
+      "original": "「それじゃあ、有月さんで」",
+      "translation": "Okay, let's go with Arizuki-san.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:1",
+      "speaker_original": "クド",
+      "original": "「わふ！？」",
+      "translation": "Waf!?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:2",
+      "speaker_original": "有月",
+      "original": "「私ですか？」",
+      "translation": "Me?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:3",
+      "speaker_original": "理樹",
+      "original": "「いや、クドがものすごく怖がってるみたいだから」",
+      "translation": "No, it's just that you seem really scared.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:4",
+      "speaker_original": "",
+      "original": "前にやった時も逃げようとしていたし、無理やり連れて行くのもかわいそうだ。",
+      "translation": "I'd tried to run away the last time I'd done it, and I felt bad for forcing her to come with me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:5",
+      "speaker_original": "有月",
+      "original": "「いいですよ。たまにはこういうイベントにも付き合っておきますよ」",
+      "translation": "It's fine. I'll go along with these kinds of events every once in a while.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:6",
+      "speaker_original": "理樹",
+      "original": "「それじゃあ、行こうか」",
+      "translation": "Well then, let's go.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:7",
+      "speaker_original": "有月",
+      "original": "「はい」",
+      "translation": "Yes.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:8",
+      "speaker_original": "",
+      "original": "真っ暗な校舎内に足を踏み入れる。",
+      "translation": "I stepped into the pitch-black school building.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:9",
+      "speaker_original": "",
+      "original": "生徒のいない校舎は信じられないくらい静かで、シーンという音が聞こえてきそうだ。",
+      "translation": "It was unbelievably quiet in the school building without students, and I could almost hear the sound of a scene.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "It was unbelievably quiet in the school building without students, and I could almost..."
+    },
+    {
+      "id": "seen7008:10",
+      "speaker_original": "",
+      "original": "…矛盾してるけど。",
+      "translation": "...It's contradictory, though.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:11",
+      "speaker_original": "",
+      "original": "さて、まずは教室だ。",
+      "translation": "I'll start with the classroom.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:12",
+      "speaker_original": "",
+      "original": "指示に従って一つ目の教室に入る。",
+      "translation": "I follow her instructions and enter the first classroom.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:13",
+      "speaker_original": "有月",
+      "original": "「きゃっ！」",
+      "translation": "Kyah!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:14",
+      "speaker_original": "理樹",
+      "original": "「ど、どうしたの有月さん」",
+      "translation": "Wh-What's wrong, Arizuki-san?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:15",
+      "speaker_original": "有月",
+      "original": "「い、いま…私の腕に何か、冷たくてぬるっとしたものが」",
+      "translation": "I-I just... felt something cold and slippery on my arm.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:16",
+      "speaker_original": "有月",
+      "original": "「あの感触ってまさか…」",
+      "translation": "That sensation... Could it be...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:17",
+      "speaker_original": "理樹",
+      "original": "「え？　なに？」",
+      "translation": "Huh? What?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:18",
+      "speaker_original": "",
+      "original": "有月さんが触れられた部分の匂いを嗅ぐ。",
+      "translation": "I sniff the area where Arizuki-san touched me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:19",
+      "speaker_original": "有月",
+      "original": "「やっぱり。こんなの…信じられない！」",
+      "translation": "I knew it. I... can't believe this!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:20",
+      "speaker_original": "理樹",
+      "original": "「な、なんだったの？」",
+      "translation": "Wh-What was that all about?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:21",
+      "speaker_original": "",
+      "original": "有月さんがここまで感情を表に出してるんだ、普通では起こりえない何かが起こったんだ。",
+      "translation": "Arizuki-san's showing her emotions this much. Something that wouldn't normally happen happened.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "Arizuki-san's showing her emotions this much. Something that wouldn't normally happen..."
+    },
+    {
+      "id": "seen7008:22",
+      "speaker_original": "有月",
+      "original": "「さっきの、コンニャクですよ！」",
+      "translation": "It's the konjac from earlier!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:23",
+      "speaker_original": "理樹",
+      "original": "「コンニャク？」",
+      "translation": "Konjac?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:24",
+      "speaker_original": "",
+      "original": "わりと普通だった。",
+      "translation": "It was pretty normal.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:25",
+      "speaker_original": "理樹",
+      "original": "「えっと、キモ試しでコンニャクを使うのって定番だと思うけど…」",
+      "translation": "Umm, I think using konjac as a test of grossness is a standard tactic...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:26",
+      "speaker_original": "",
+      "original": "むしろ古いくらいだ。",
+      "translation": "I'd say it's old.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:27",
+      "speaker_original": "有月",
+      "original": "「直枝くんはなんとも思わないんですか？」",
+      "translation": "Don't you think so, Naoe-kun?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:28",
+      "speaker_original": "理樹",
+      "original": "「別に」",
+      "translation": "Not really.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:29",
+      "speaker_original": "有月",
+      "original": "「食べ物で遊んじゃいけないって教わりませんでした？」",
+      "translation": "Didn't they teach you not to play with food?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:30",
+      "speaker_original": "理樹",
+      "original": "「そこに怒ってるの！？」",
+      "translation": "Are you mad at that!?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:31",
+      "speaker_original": "有月",
+      "original": "「怒りますよ、もったいない」",
+      "translation": "I'll get angry. What a waste.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:32",
+      "speaker_original": "有月",
+      "original": "「終わった後に食べたりしないんですよね？」",
+      "translation": "You don't eat after you're done, do you?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:33",
+      "speaker_original": "理樹",
+      "original": "「うん、人の肌に触れたものだし」",
+      "translation": "Yeah, it touched people's skin.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:34",
+      "speaker_original": "",
+      "original": "はあ、と有月さんは大きなため息を吐く。",
+      "translation": "Hah.\" Arizuki-san let out a big sigh.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:35",
+      "speaker_original": "有月",
+      "original": "「もったいないお化けが出ますよ？」",
+      "translation": "You're going to get a ghost that's a waste.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:36",
+      "speaker_original": "理樹",
+      "original": "「キモ試しなんだし、むしろ出てほしいかもね」",
+      "translation": "It's a gross test, so I'd rather you answer it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:37",
+      "speaker_original": "",
+      "original": "もう一度大きなため息を吐くと、次に行きましょうと教室を後にした。",
+      "translation": "I let out another big sigh, then left the classroom to go next.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:38",
+      "speaker_original": "理樹",
+      "original": "「次は音楽室だね」",
+      "translation": "Next is the music room.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:39",
+      "speaker_original": "有月",
+      "original": "「直枝くん、先にどうぞ」",
+      "translation": "Naoe-kun, go on ahead.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:40",
+      "speaker_original": "理樹",
+      "original": "「う、うん」",
+      "translation": "Y-yeah.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:41",
+      "speaker_original": "",
+      "original": "音楽室に入ると。",
+      "translation": "I enter the music room.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:42",
+      "speaker_original": "理樹",
+      "original": "「うわ！」",
+      "translation": "Whoa!",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:43",
+      "speaker_original": "",
+      "original": "ピアノが音を立てたかと思うと、その影から血まみれのベートーヴェンが這い出してきた。",
+      "translation": "The piano made a sound, and then a bloody Beethoven crawled out of its shadow.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:44",
+      "speaker_original": "",
+      "original": "生徒だろうけどかなり気合が入っている。",
+      "translation": "I'm sure she's a student, but she's pretty fired up.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:45",
+      "speaker_original": "有月",
+      "original": "「あ、あぁぁぁ！」",
+      "translation": "Ah, ahhh!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:46",
+      "speaker_original": "",
+      "original": "有月さんが、ベートーヴェンを指差してわなわなと震えだした。",
+      "translation": "Arizuki-san pointed at Beethoven and began trembling.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:47",
+      "speaker_original": "理樹",
+      "original": "「有月さん、大丈夫だから落ち着いて！」",
+      "translation": "Arizuki-san, it's okay, so calm down!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:48",
+      "speaker_original": "有月",
+      "original": "「あ…あぁ…」",
+      "translation": "Ah... ahh...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:49",
+      "speaker_original": "有月",
+      "original": "「ベートーヴェンから、トマトピューレの匂いが！」",
+      "translation": "Beethoven smells of tomato puree!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:50",
+      "speaker_original": "理樹",
+      "original": "「…」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:51",
+      "speaker_original": "",
+      "original": "ベートーヴェンが、ちょっと悲しそうな顔をしている。",
+      "translation": "A slightly sad look came over Beethoven's face.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:52",
+      "speaker_original": "有月",
+      "original": "「血のりなんて絵具でも作れるのに…なんてもったいないことを」",
+      "translation": "I can even make paints for blood... What a waste.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:53",
+      "speaker_original": "有月",
+      "original": "「直枝くんも、そう思いませんか」",
+      "translation": "Don't you think so too, Naoe-kun?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:54",
+      "speaker_original": "理樹",
+      "original": "「う、うん…そうだね」",
+      "translation": "Y-Yeah... You're right.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:55",
+      "speaker_original": "有月",
+      "original": "「はぁ…絶対もったいないお化けが出ますって」",
+      "translation": "Sigh... There's definitely going to be a waste of ghosts out there.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:56",
+      "speaker_original": "",
+      "original": "校内に二体のもったいないお化けが出ることになった。",
+      "translation": "It's a waste of two ghosts in the school.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:57",
+      "speaker_original": "",
+      "original": "今度は図書室に入る。",
+      "translation": "I enter the library this time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:58",
+      "speaker_original": "",
+      "original": "…今回は食べ物が関係しないでほしいな。",
+      "translation": "...I hope the food doesn't have anything to do with it this time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:59",
+      "speaker_original": "",
+      "original": "そんなことを考えていると。",
+      "translation": "And as I was thinking about that...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:60",
+      "speaker_original": "理樹",
+      "original": "「うわ？」",
+      "translation": "Whoa?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:61",
+      "speaker_original": "",
+      "original": "辺りからミシミシと音が聞こえ、照明が何度も点滅する。",
+      "translation": "A creaking sound could be heard from the area, and the lights flashed over and over.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:62",
+      "speaker_original": "",
+      "original": "これはたぶん、ラップ現象だ。",
+      "translation": "It's probably a rap phenomenon.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:63",
+      "speaker_original": "有月",
+      "original": "「私、そろそろ本気で怒っていいですか？」",
+      "translation": "Is it about time for me to get seriously angry?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:64",
+      "speaker_original": "理樹",
+      "original": "「…今度はどうしたの？」",
+      "translation": "...What happened this time?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:65",
+      "speaker_original": "",
+      "original": "食べ物は出てきてないから、さっきみたいにはならないと思うけど。",
+      "translation": "I don't think it'll turn out like it did before, since no food came out.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:66",
+      "speaker_original": "有月",
+      "original": "「電灯は、点けるときが一番電気代がかかるんです」",
+      "translation": "Lights cost the most when they're turned on.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:67",
+      "speaker_original": "有月",
+      "original": "「こんなことしてたら、蛍光灯の寿命も早まりますし」",
+      "translation": "If we do this, the fluorescent lights will live longer.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:68",
+      "speaker_original": "理樹",
+      "original": "「そ、そうなんだ」",
+      "translation": "I-I see.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:69",
+      "speaker_original": "有月",
+      "original": "「…はぁ」",
+      "translation": "...Hah.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:70",
+      "speaker_original": "",
+      "original": "ため息を吐かれた。",
+      "translation": "He sighs.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:71",
+      "speaker_original": "有月",
+      "original": "「そういう部分も気にしたほうがいいと思いますよ」",
+      "translation": "I think you should worry about that too.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:72",
+      "speaker_original": "理樹",
+      "original": "「うん、そうだね…」",
+      "translation": "Yeah, I guess so...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:73",
+      "speaker_original": "有月",
+      "original": "「はぁ。ここにもきっと、もったいないお化けが出てきますよ」",
+      "translation": "Hah. I'm sure there'll be a wasteful ghost here too.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:74",
+      "speaker_original": "",
+      "original": "これで校内に三体のもったいないお化けが出ることになった。",
+      "translation": "It's a waste of three monsters in the school.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:75",
+      "speaker_original": "",
+      "original": "大盛況だ。",
+      "translation": "It's a huge success.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:76",
+      "speaker_original": "理樹",
+      "original": "「あとは戻るだけだね」",
+      "translation": "All that's left is to go back.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:77",
+      "speaker_original": "有月",
+      "original": "「それまでに、まだ仕掛けはありそうですけどね」",
+      "translation": "Though it looks like there'll be more traps before then.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:78",
+      "speaker_original": "理樹",
+      "original": "「それにしても有月さん、驚くほど冷静だったね」",
+      "translation": "Still, Arizuki-san was surprisingly calm.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:79",
+      "speaker_original": "有月",
+      "original": "「あ、もしかしてつまらなかったですか？」",
+      "translation": "Ah, were you bored?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:80",
+      "speaker_original": "理樹",
+      "original": "「え？」",
+      "translation": "Huh?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:81",
+      "speaker_original": "有月",
+      "original": "「いえ、男の子としては、もっと『キャー！』とか言いながら抱き付いてくる子の方がよかったんじゃないかなって」",
+      "translation": "No, as a boy, I thought it would've been better if you'd just say Kyah!' and hug me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:82",
+      "speaker_original": "理樹",
+      "original": "「そんなことないよ」",
+      "translation": "That's not true.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:83",
+      "speaker_original": "理樹",
+      "original": "「それにクドがいるから、そんな感じで来られても困っちゃうし」",
+      "translation": "And since you're here, it'd be a problem if you came like that.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:84",
+      "speaker_original": "有月",
+      "original": "「そうですか」",
+      "translation": "I see.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:85",
+      "speaker_original": "",
+      "original": "そう言って軽く微笑む。",
+      "translation": "I smile lightly as I speak.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:86",
+      "speaker_original": "理樹",
+      "original": "「有月さんは幽霊とか平気な方なの？」",
+      "translation": "Are you okay with ghosts, Arizuki-san?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:87",
+      "speaker_original": "有月",
+      "original": "「本物を見たことがないのでわかりませんね」",
+      "translation": "I've never seen the real thing before, so I don't know.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:88",
+      "speaker_original": "有月",
+      "original": "「でも、たぶん平気だと思います」",
+      "translation": "But I think I'll be fine.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:89",
+      "speaker_original": "理樹",
+      "original": "「自信ありそうだけど、どうして？」",
+      "translation": "You seem pretty confident. Why?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:90",
+      "speaker_original": "",
+      "original": "有月さんは、一瞬間を空けるとつぶやくようにこう口に出した。",
+      "translation": "Arizuki-san muttered aloud, as if to say that she had a moment to spare.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:91",
+      "speaker_original": "有月",
+      "original": "「幽霊よりも怖いものを知っていますから」",
+      "translation": "I know something scarier than ghosts.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:92",
+      "speaker_original": "理樹",
+      "original": "「え？」",
+      "translation": "Huh?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:93",
+      "speaker_original": "",
+      "original": "その言葉は、驚くほど無機質で感情がこもっていなかった。",
+      "translation": "The words were shockingly inorganic and devoid of emotion.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:94",
+      "speaker_original": "理樹",
+      "original": "「幽霊よりも怖いものって…」",
+      "translation": "Something scarier than ghosts...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:95",
+      "speaker_original": "有月",
+      "original": "「人の悪意です」",
+      "translation": "It's human malice.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:96",
+      "speaker_original": "理樹",
+      "original": "「…」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:97",
+      "speaker_original": "",
+      "original": "…すごく重い。",
+      "translation": "...It's really heavy.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:98",
+      "speaker_original": "有月",
+      "original": "「生きている人間の悪意の方が、幽霊なんかよりずっと恐ろしいです」",
+      "translation": "The malice of a living human is far more terrifying than that of a ghost.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:99",
+      "speaker_original": "理樹",
+      "original": "「え、えーっと…」",
+      "translation": "U-Umm...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:100",
+      "speaker_original": "有月",
+      "original": "「霊なんて…別に何してくるわけでもない…」",
+      "translation": "It's not like... spirits do anything...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:101",
+      "speaker_original": "",
+      "original": "そう言って少しうつむく。",
+      "translation": "I lower my head a little as I say that.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:102",
+      "speaker_original": "理樹",
+      "original": "「有月さん…僕に何かできることがあったら協力するけど」",
+      "translation": "Arizuki-san... If there's anything I can do, I'll help.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:103",
+      "speaker_original": "有月",
+      "original": "「直枝くんが…協力？」",
+      "translation": "Naoe-kun... is cooperating?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:104",
+      "speaker_original": "",
+      "original": "有月さんはどこかしら影のある人だ。",
+      "translation": "Arizuki-san is a shadowy person.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:105",
+      "speaker_original": "",
+      "original": "僕たちの知らない苦労や悩みがあるのかもしれない。",
+      "translation": "I guess there are some hardships and worries that we don't know about.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:106",
+      "speaker_original": "理樹",
+      "original": "「うん、力になれるかはわからないけど」",
+      "translation": "Yeah, I don't know if I'll be able to help.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:107",
+      "speaker_original": "",
+      "original": "知り合って短いけど、何かあるんなら力になってあげたい。",
+      "translation": "I've only known her for a short time, but if there's something going on, I want to help her.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:108",
+      "speaker_original": "有月",
+      "original": "「…直枝くんは、食べているお弁当の上に上履きを乗っけられたことはある？」",
+      "translation": "...Naoe-kun, have you ever had your indoor shoes on top of the lunch you're eating?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:109",
+      "speaker_original": "理樹",
+      "original": "「え？　いや、そんなことはないけど」",
+      "translation": "Huh? No, that's not it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:110",
+      "speaker_original": "有月",
+      "original": "「誹謗中傷のビラをまかれたり、一晩中ドアを叩かれたことは？」",
+      "translation": "Have you ever been slandered or knocked on the door all night?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:111",
+      "speaker_original": "理樹",
+      "original": "「…ないけど」",
+      "translation": "...I don't, but...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:112",
+      "speaker_original": "",
+      "original": "…有月さん、そんなことをされたことがあるのか。",
+      "translation": "I didn't know she'd done something like that before.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:113",
+      "speaker_original": "",
+      "original": "だとしたら…。",
+      "translation": "And if that's true...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:114",
+      "speaker_original": "理樹",
+      "original": "「許せないよ」",
+      "translation": "I can't forgive you.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:115",
+      "speaker_original": "有月",
+      "original": "「え？」",
+      "translation": "Huh?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:116",
+      "speaker_original": "理樹",
+      "original": "「そんなことする奴ら、絶対に許せないよ」",
+      "translation": "I'll never forgive anyone who does that.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:117",
+      "speaker_original": "有月",
+      "original": "「…直枝くん」",
+      "translation": "...Naoe",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:118",
+      "speaker_original": "理樹",
+      "original": "「今は僕にできることは思いつかないけど…みんなの力を借りれば」",
+      "translation": "I can't think of anything I can do right now, but... with everyone's help.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:119",
+      "speaker_original": "有月",
+      "original": "「…」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:120",
+      "speaker_original": "",
+      "original": "二木さんも氷室さんも頼りになるし、もちろんクドだって協力してくれるはずだ。",
+      "translation": "I can rely on Futaki-san and Himuro-san, and of course Kud will help me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:121",
+      "speaker_original": "",
+      "original": "部長も普段はああだけど、こういう時には力になってくれるだろう。",
+      "translation": "I'm sure Prez is usually like that, but at times like this, he'll help us out.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:122",
+      "speaker_original": "",
+      "original": "何だったら恭介やリトルバスターズの力を借りてもいい。",
+      "translation": "I could borrow the help of Kyousuke and the Little Busters if I wanted.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:123",
+      "speaker_original": "理樹",
+      "original": "「あ、でも他の人に知られたくないんだったら、絶対内緒にしておくから」",
+      "translation": "Oh, but if you don't want anyone else to know, I'll keep it a secret.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:124",
+      "speaker_original": "有月",
+      "original": "「あの、直枝くん…」",
+      "translation": "Um, Naoe-kun...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:125",
+      "speaker_original": "有月",
+      "original": "「これ、別に私の話じゃないから」",
+      "translation": "This isn't about me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:126",
+      "speaker_original": "理樹",
+      "original": "「…」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:127",
+      "speaker_original": "理樹",
+      "original": "「じゃあなんでこの話題出したの！？」",
+      "translation": "Then why did you bring up this topic?!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:128",
+      "speaker_original": "",
+      "original": "一人でものすごく熱くなっちゃったじゃないか！",
+      "translation": "I got really hot on my own, didn't I!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:129",
+      "speaker_original": "有月",
+      "original": "「具体的に例あげた方が、怖さが増すと思って」",
+      "translation": "I thought giving you a concrete example would make you more scared.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:130",
+      "speaker_original": "",
+      "original": "確かに怖かったけど！",
+      "translation": "I was definitely scared, but!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:131",
+      "speaker_original": "理樹",
+      "original": "「それじゃあ、お弁当に上履きを乗っけられたり、誹謗中傷のビラをまかれたり、一晩中ドアを叩かれたりはないんだね？」",
+      "translation": "I guess that means you don't have your indoor shoes on your lunch, or your slander flyers on your face, or your knocks on your door all night long?",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I guess that means you don't have your indoor shoes on your lunch, or your slander flyers..."
+    },
+    {
+      "id": "seen7008:132",
+      "speaker_original": "有月",
+      "original": "「ないですよ」",
+      "translation": "I don't have one.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:133",
+      "speaker_original": "有月",
+      "original": "「それに、そんなことをされたらまずは担任や警察に相談に行きますから」",
+      "translation": "Besides, if you do that, I'll go talk to the homeroom teacher and the police first.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:134",
+      "speaker_original": "理樹",
+      "original": "「…そうだよね」",
+      "translation": "...You're right.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:135",
+      "speaker_original": "有月",
+      "original": "「うまくいけば慰謝料とかとれそうですし」",
+      "translation": "I think I'll be able to get some alimony if it goes well.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:136",
+      "speaker_original": "",
+      "original": "ものすごく現実的な解決方法だ。",
+      "translation": "It's an incredibly realistic solution.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:137",
+      "speaker_original": "有月",
+      "original": "「でも、これで幽霊より人の悪意の方が怖いってわかったんじゃないですか？」",
+      "translation": "But now you know that people's malice is scarier than ghosts', right?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:138",
+      "speaker_original": "理樹",
+      "original": "「どちらかというと、有月さんの悪意が伝わってきたよ」",
+      "translation": "If anything, I can sense your malice, Arizuki-san.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:139",
+      "speaker_original": "有月",
+      "original": "「…？」",
+      "translation": "...?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:140",
+      "speaker_original": "理樹",
+      "original": "「まるで自分のことのように話して、勘違いするように誘導したでしょ？」",
+      "translation": "You talked as if it were about you, and you led me to the wrong conclusion, didn't you?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:141",
+      "speaker_original": "有月",
+      "original": "「あはは、ばれました？」",
+      "translation": "Ahaha, did they find out?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:142",
+      "speaker_original": "",
+      "original": "そう言って軽く笑う。",
+      "translation": "I smile lightly as I speak.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:143",
+      "speaker_original": "有月",
+      "original": "「でも、直枝くんにはそういう部分ってないんですね」",
+      "translation": "But you don't understand that, Naoe-kun.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:144",
+      "speaker_original": "理樹",
+      "original": "「え？」",
+      "translation": "Huh?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:145",
+      "speaker_original": "有月",
+      "original": "「『自分には何もできないかもしれないけど力になる』って、中々言えないと思いますよ」",
+      "translation": "?? I don't think I can say ?? I might not be able to do anything, but I'll help you ?? very often.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "?? I don't think I can say ?? I might not be able to do anything, but I'll help you..."
+    },
+    {
+      "id": "seen7008:146",
+      "speaker_original": "理樹",
+      "original": "「そうかな」",
+      "translation": "You think so?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:147",
+      "speaker_original": "有月",
+      "original": "「自分に力が無いことをわかっているのに、それでも相手を助けたいってことですよね」",
+      "translation": "You know you don't have the strength, but you still want to help the other person, right?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:148",
+      "speaker_original": "有月",
+      "original": "「それはたぶん、善意の塊みたいな人じゃないと言えないことだと思います」",
+      "translation": "I don't think you can say that unless you're a person with good intentions.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:149",
+      "speaker_original": "理樹",
+      "original": "「買いかぶりすぎだよ」",
+      "translation": "You're overestimating me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:150",
+      "speaker_original": "有月",
+      "original": "「いいえ。だから能美さんは、直枝くんのことを好きなんだと思いますよ」",
+      "translation": "No. I think that's why you like Naoe-kun.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:151",
+      "speaker_original": "",
+      "original": "だとしたら、それはたぶん恭介やみんなのおかげだと思う。",
+      "translation": "It was probably thanks to Kyousuke and everyone else, in that case.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:152",
+      "speaker_original": "",
+      "original": "少し離れてみてわかるけど、彼らが僕に与えた影響は本当に大きい。",
+      "translation": "I can tell from the distance that they've really had a huge impact on me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:153",
+      "speaker_original": "有月",
+      "original": "「じゃあ直枝くん」",
+      "translation": "Okay, Naoe-kun.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:154",
+      "speaker_original": "有月",
+      "original": "「もし本当に、私だけじゃ解決できない問題があった時、相談させてもらっていい？」",
+      "translation": "If there really is a problem I can't solve on my own, can I talk to you about it?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:155",
+      "speaker_original": "理樹",
+      "original": "「うん、もちろんだよ」",
+      "translation": "Yeah, of course.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:156",
+      "speaker_original": "理樹",
+      "original": "「ってあれ？」",
+      "translation": "Wait, what?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:157",
+      "speaker_original": "有月",
+      "original": "「どうしたんですか？」",
+      "translation": "What's wrong?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:158",
+      "speaker_original": "理樹",
+      "original": "「あそこ…椎菜ちゃんかな？」",
+      "translation": "Is that... Shiina-chan?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:159",
+      "speaker_original": "有月",
+      "original": "「え？」",
+      "translation": "Huh?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:160",
+      "speaker_original": "理樹",
+      "original": "「子供が走って行ったんだけど」",
+      "translation": "A kid ran off.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:161",
+      "speaker_original": "",
+      "original": "目を凝らすと、遠くの廊下の角を子供が走っていく。",
+      "translation": "I squinted, and a child ran down the corner of the hallway in the distance.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:162",
+      "speaker_original": "有月",
+      "original": "「はぁ…まったくあの子は」",
+      "translation": "Sigh... Sheesh, that girl...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:163",
+      "speaker_original": "有月",
+      "original": "「しぃ！　ここには入っちゃいけないって言ったでしょ！」",
+      "translation": "Shhh! I told you not to go in here!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:164",
+      "speaker_original": "",
+      "original": "…。",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:165",
+      "speaker_original": "",
+      "original": "何も返事がない。",
+      "translation": "I don't get a response.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:166",
+      "speaker_original": "有月",
+      "original": "「しぃ！　出てこないと頭ごっつんするからね！」",
+      "translation": "Shhh! If you don't come out, my head will be pounded!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:167",
+      "speaker_original": "理樹",
+      "original": "「迷うと危ないし、捕まえようか」",
+      "translation": "It's dangerous to hesitate, so let's catch him.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:168",
+      "speaker_original": "有月",
+      "original": "「はあ、そう言ってくれると助かります」",
+      "translation": "Haa, I'm glad to hear that.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:169",
+      "speaker_original": "",
+      "original": "しばらく探したけど、椎菜ちゃんは見つからなかった。",
+      "translation": "I searched for Shiina-chan for a while, but I couldn't find her.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:170",
+      "speaker_original": "",
+      "original": "一人で外に出たのだろうと思って、僕たちは出口に向かうことにした。",
+      "translation": "We decided to head for the exit, thinking that she must have gone outside by herself.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:171",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「ずいぶん遅かったわね」",
+      "translation": "You're pretty late.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:172",
+      "speaker_original": "理樹",
+      "original": "「ええ、ちょっと」",
+      "translation": "Yeah, a little.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:173",
+      "speaker_original": "有月",
+      "original": "「あの、しぃはどこにいますか？」",
+      "translation": "Um, where is Shii?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:174",
+      "speaker_original": "クド",
+      "original": "「わふ、椎菜さんだったらここで眠っています」",
+      "translation": "Wafu. Shiina-san would be sleeping here.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:175",
+      "speaker_original": "椎菜",
+      "original": "「すぅ～…すぅ～…んむぅ」",
+      "translation": "Zzz... Zzz... Mmm...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:176",
+      "speaker_original": "有月",
+      "original": "「はぁ…」",
+      "translation": "Haa...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:177",
+      "speaker_original": "",
+      "original": "有月さんは溜息を吐いてつかつかと椎菜ちゃんに詰め寄ると。",
+      "translation": "Arizuki-san sighs and approaches Shiina-chan.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:178",
+      "speaker_original": "",
+      "original": "ポカッと頭を叩いた。",
+      "translation": "I smacked my head.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:179",
+      "speaker_original": "椎菜",
+      "original": "「ふぇぇ？　い、いたいぃ～…」",
+      "translation": "Fwehh? O-Owwww...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:180",
+      "speaker_original": "佳奈多",
+      "original": "「ちょっと有月さん！」",
+      "translation": "Hey, Arizuki-san!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:181",
+      "speaker_original": "有月",
+      "original": "「寮長は黙っていてください。この子はこうしないとわからないんですから」",
+      "translation": "Please be quiet, dorm head. This girl won't know unless we do this.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:182",
+      "speaker_original": "佳奈多",
+      "original": "「はぁ？」",
+      "translation": "Huh?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:183",
+      "speaker_original": "椎菜",
+      "original": "「う、うぅぅぅ～…おねえちゃんなにするのぉ」",
+      "translation": "U-UUU~... Onee-chan, what are you doing?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:184",
+      "speaker_original": "",
+      "original": "椎菜ちゃんは涙目で有月さんを見ている。",
+      "translation": "I see Shiina-chan looking at Arizuki-san with teary eyes.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:185",
+      "speaker_original": "有月",
+      "original": "「あれだけ校舎には入っちゃいけないって言ったでしょう」",
+      "translation": "I told you not to go into the school building.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:186",
+      "speaker_original": "椎菜",
+      "original": "「んぅ？　なんのこと？」",
+      "translation": "Hmm? What are you talking about?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:187",
+      "speaker_original": "有月",
+      "original": "「とぼけないで」",
+      "translation": "Don't play dumb.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:188",
+      "speaker_original": "有月",
+      "original": "「あんな暗い中を走り回って、怪我でもしたらどうする気だったの？」",
+      "translation": "What were you planning to do if you got hurt after running around in that darkness?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:189",
+      "speaker_original": "理樹",
+      "original": "「椎菜ちゃん、お姉ちゃんは心配して探し回ったんだよ。きちんと謝ろう？」",
+      "translation": "Shiina-chan, Onee-chan was worried about you, so she went around looking for you. Let's apologize properly, okay?",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "Shiina-chan, Onee-chan was worried about you, so she went around looking for you. Let's..."
+    },
+    {
+      "id": "seen7008:190",
+      "speaker_original": "椎菜",
+      "original": "「ふぇぇ？　おにいちゃんもおねえちゃんも、なにいってるかわかんないー！」",
+      "translation": "Fwehh? Onii-chan and Onee-chan, I don't know what you're saying!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:191",
+      "speaker_original": "有月",
+      "original": "「しぃ！　怒るよ！」",
+      "translation": "Shhh! I'll get mad!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:192",
+      "speaker_original": "クド",
+      "original": "「あ、あの！　有月さん落ち着いてください！」",
+      "translation": "U-Um! Arizuki-san, please calm down!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:193",
+      "speaker_original": "有月",
+      "original": "「だけどこの子が…」",
+      "translation": "But this girl...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:194",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「あのー…話が見えないんだけど、椎菜ちゃんがなにかしたの？」",
+      "translation": "Umm... I don't get what you're saying, but did Shiina-chan do something?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:195",
+      "speaker_original": "理樹",
+      "original": "「校内で椎菜ちゃんを見かけたんです」",
+      "translation": "I saw Shiina-chan at school.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:196",
+      "speaker_original": "佳奈多",
+      "original": "「え？」",
+      "translation": "Huh?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:197",
+      "speaker_original": "クド",
+      "original": "「わふ？」",
+      "translation": "Waf?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:198",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「うそ…」",
+      "translation": "No way...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:199",
+      "speaker_original": "",
+      "original": "三人の動きが止まった。",
+      "translation": "The three of them stopped moving",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:200",
+      "speaker_original": "氷室",
+      "original": "「椎菜ちゃんだったら、おおすみさんといっしょにここでずっと寝てたわよ」",
+      "translation": "Shiina-chan would have slept here with Osumi-san the whole time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:201",
+      "speaker_original": "理樹",
+      "original": "「え？」",
+      "translation": "Huh?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:202",
+      "speaker_original": "氷室",
+      "original": "「間違いないわよ。おおすみさんのリードを持ったまま寝てたから、何かあったら一緒に動くはずだし」",
+      "translation": "I'm sure of it. I was sleeping with Osumi-san's leash, so if anything happened, we should move together.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I'm sure of it. I was sleeping with Osumi-san's leash, so if anything happened, we should..."
+    },
+    {
+      "id": "seen7008:203",
+      "speaker_original": "有月",
+      "original": "「それじゃあ、さっきの子供って…」",
+      "translation": "So, that kid...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:204",
+      "speaker_original": "",
+      "original": "…。",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7008:205",
+      "speaker_original": "",
+      "original": "考えないようにした方がいいかもしれない。",
+      "translation": "It might be better not to think about it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:206",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「か、解散にしましょうか？」",
+      "translation": "S-Shall we disband?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:207",
+      "speaker_original": "佳奈多",
+      "original": "「そ、そうですね」",
+      "translation": "Y-You're right.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:208",
+      "speaker_original": "クド",
+      "original": "「わふ～…なにか聞いてはいけないことを聞いてしまった気がします」",
+      "translation": "Wafu~... I feel like I've asked something I shouldn't have.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:209",
+      "speaker_original": "有月",
+      "original": "「しぃ…今日はお姉ちゃんと一緒に寝ようか？」",
+      "translation": "Shhh... Should I sleep with Onee-chan today?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:210",
+      "speaker_original": "椎菜",
+      "original": "「…？　なんでぇ」",
+      "translation": "...? Why?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:211",
+      "speaker_original": "有月",
+      "original": "「なんでもよ」",
+      "translation": "Anything.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7008:212",
+      "speaker_original": "",
+      "original": "その夜、誰もがなかなか寝付けなかったのは言うまでもない。",
+      "translation": "It goes without saying that everyone had a hard time sleeping that night.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    }
+  ]
+}

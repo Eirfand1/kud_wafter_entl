@@ -1,4 +1,5 @@
 """Append enlarged script extents to a separate ISO9660 image and audit it."""
+import hashlib
 import os
 from pathlib import Path
 import shutil
@@ -10,7 +11,27 @@ def both_endian(value):
     return value.to_bytes(4, 'little') + value.to_bytes(4, 'big')
 
 
-def plan_extents(iso_path, replacements):
+def font_directory_edit(iso, position, module):
+    """Keep the original library as kudfont.prx alongside the Nunito module."""
+    for path, digest in (
+        ('PSP_GAME/SYSDIR/EBOOT.BIN', 'b481f016bf55edfb56652540ce82c7fcb88ae6a6d1729bc176ae79c24d590b4a'),
+        ('PSP_GAME/USRDIR/module', '67bbd571e6b4683b52d5823d1c09bf135d3eee243fb638fed51bbcb1447ec38b'),
+    ):
+        entry = iso.find(path)
+        data = iso.read(entry['offset'], entry['size'])
+        if hashlib.sha256(data).hexdigest() != digest:
+            raise ValueError(f'Unsupported Nunito build: {path}')
+    if not module.startswith(b'\x7fELF') or b'KudNunito\0' not in module:
+        raise ValueError('Expected the KudNunito user module')
+    start = 96
+    old = data[start:start + 58]
+    assert old[33:44] == b'libfont.prx'
+    new = old[:2] + both_endian(position // SECTOR) + both_endian(len(module)) + old[18:]
+    directory = data[:start] + old.replace(b'libfont.prx', b'kudfont.prx') + new + data[start + 58:-58]
+    return entry['offset'], directory
+
+
+def plan_extents(iso_path, replacements, *, font_module=None):
     size = Path(iso_path).stat().st_size
     if size % SECTOR:
         raise ValueError('Source ISO is not sector-aligned')
@@ -49,6 +70,12 @@ def plan_extents(iso_path, replacements):
             appended.append({'path': path, 'offset': position, 'data': data,
                              'padded_size': padded_size})
             position += padded_size
+        if font_module is not None:
+            edits.append(font_directory_edit(iso, position, font_module))
+            padded_size = (len(font_module) + SECTOR - 1) // SECTOR * SECTOR
+            appended.append({'path': 'PSP_GAME/USRDIR/module/libfont.prx',
+                             'offset': position, 'data': font_module, 'padded_size': padded_size})
+            position += padded_size
     if position // SECTOR > 0xffffffff:
         raise ValueError('ISO extent limit exceeded')
     edits.append((16 * SECTOR + 80, both_endian(position // SECTOR)))
@@ -86,13 +113,20 @@ def audit_rebuilt_iso(source_path, output_path, edits, appended, final_size):
             entry = iso.find(item['path'])
             if entry['offset'] != item['offset'] or entry['size'] != len(item['data']):
                 raise ValueError('ISO file lookup did not find the rebuilt extent')
+            if item['path'] == 'PSP_GAME/USRDIR/module/libfont.prx':
+                backup = iso.find('PSP_GAME/USRDIR/module/kudfont.prx')
+                with Iso(source_path) as source:
+                    original = source.find(item['path'])
+                    if source.read(original['offset'], original['size']) != iso.read(
+                            backup['offset'], backup['size']):
+                        raise ValueError('Original font library was not preserved')
 
 
-def build_iso(source_path, output_path, replacements):
+def build_iso(source_path, output_path, replacements, *, font_module=None):
     output_path = Path(output_path)
     if output_path.resolve() == Path(source_path).resolve():
         raise ValueError('Refusing to overwrite source ISO')
-    edits, appended, final_size = plan_extents(source_path, replacements)
+    edits, appended, final_size = plan_extents(source_path, replacements, font_module=font_module)
     if output_path.exists():
         raise ValueError('Output already exists; use a new filename')
     if shutil.disk_usage(output_path.parent).free < final_size + 256 * 1024 * 1024:
@@ -111,4 +145,4 @@ def build_iso(source_path, output_path, replacements):
         os.fsync(output.fileno())
     audit_rebuilt_iso(source_path, output_path, edits, appended, final_size)
     return {'output_bytes': final_size, 'appended_bytes': final_size - Path(source_path).stat().st_size,
-            'scripts_relocated': len(appended), 'metadata_edits': len(edits)}
+            'scripts_relocated': len(replacements), 'metadata_edits': len(edits)}

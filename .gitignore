@@ -14,18 +14,24 @@
 *.psb
 *.pak
 *.prx
+/tools/psp_font/*.o
+/tools/psp_font/*.elf
+/tools/psp_font/exports.c
+/tools/psp_font/letters.h
 *.pmf
 
 # Legacy exports and generated probe data
 /translations/
 /font-trial/*.psb.json
 /font-trial/previews/
+/font-trial/*.pgf
 /scale-probe/*.psb.json
 
 # Generated validation reports, not translation JSON or technical manifests
 /localization/validation*.json
 /localization/drafts/*-validation.json
 /localization/drafts/*.assessment.json
+/localization/.story-cache/
 
 # Local screenshots and incomplete downloads
 /WhatsApp Image *

@@ -1,0 +1,1632 @@
+{
+  "format": 1,
+  "script": "seen7006.psb",
+  "source_sha256": "43a8f5f7066c01c20dbcad2799c77d62ac04aa229b7889363620e1da91e7d9ca",
+  "messages": [
+    {
+      "id": "seen7006:0",
+      "speaker_original": "理樹",
+      "original": "「えっと、それじゃあ氷室さんで」",
+      "translation": "Umm, then Himuro-san.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:1",
+      "speaker_original": "クド",
+      "original": "「わふ！？」",
+      "translation": "Waf!?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:2",
+      "speaker_original": "氷室",
+      "original": "「あら、リャーチカじゃないの？」",
+      "translation": "Oh, if it isn't Ryachika?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:3",
+      "speaker_original": "理樹",
+      "original": "「いや、クドがものすごく怖がってるみたいですから」",
+      "translation": "No, it's because you're really scared.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:4",
+      "speaker_original": "",
+      "original": "前にやった時も逃げようとしていたし、無理やり連れて行くのもかわいそうだ。",
+      "translation": "I'd tried to run away the last time I'd done it, and I felt bad for forcing her to come with me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:5",
+      "speaker_original": "氷室",
+      "original": "「なるほど、つまりリャーチカに飽きたってことね？」",
+      "translation": "I see. In other words, you're tired of Ryachika?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:6",
+      "speaker_original": "クド",
+      "original": "「わふっ！？　リ、リキ、それは本当ですか…」",
+      "translation": "Wafu!? R-Riki, is that true...?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:7",
+      "speaker_original": "理樹",
+      "original": "「二人とも僕の話聞いてた？」",
+      "translation": "Were you two listening to me?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:8",
+      "speaker_original": "",
+      "original": "クドがかわいそうだからって言ったのに。",
+      "translation": "I told her it was because I felt sorry for her.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:9",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「まあ、直枝くんが氷室さんに何かするなんてことはないだろうから、大丈夫でしょ」",
+      "translation": "Well, there's no way Naoe-kun would do anything to Himuro-san, so it should be fine.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:10",
+      "speaker_original": "有月",
+      "original": "「逆ならありそうですけどね」",
+      "translation": "Though it would be the other way around.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:11",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「にゅっふっふ～。そうなったらそうなったで面白そうだし、いいんじゃないかしら」",
+      "translation": "Nyu-fu-fu~. If that happens, it'll be fun, so I think it's fine.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:12",
+      "speaker_original": "理樹",
+      "original": "「よくないですよ！」",
+      "translation": "That's not good!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:13",
+      "speaker_original": "クド",
+      "original": "「よくないです！」",
+      "translation": "That's not good!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:14",
+      "speaker_original": "",
+      "original": "もしそんなことになったら、三人同部屋で三角関係になってしまう。",
+      "translation": "We'd end up in a love triangle in the same room if that happened.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:15",
+      "speaker_original": "",
+      "original": "確かに部長にとっては面白い状況なのかもしれない。",
+      "translation": "It might be an interesting situation for the club president.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:16",
+      "speaker_original": "氷室",
+      "original": "「さて、それじゃあ出発しましょうか！」",
+      "translation": "Now then, let's get going!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:17",
+      "speaker_original": "",
+      "original": "真っ暗な校舎内に足を踏み入れる。",
+      "translation": "I stepped into the pitch-black school building.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:18",
+      "speaker_original": "",
+      "original": "生徒のいない校舎は信じられないくらい静かで、シーンという音が聞こえてきそうだ。",
+      "translation": "It was unbelievably quiet in the school building without students, and I could almost hear the sound of a scene.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "It was unbelievably quiet in the school building without students, and I could almost..."
+    },
+    {
+      "id": "seen7006:19",
+      "speaker_original": "",
+      "original": "…矛盾してるけど。",
+      "translation": "...It's contradictory, though.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:20",
+      "speaker_original": "",
+      "original": "さて、まずは教室だ。",
+      "translation": "I'll start with the classroom.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:21",
+      "speaker_original": "",
+      "original": "指示に従って一つ目の教室に入る。",
+      "translation": "I follow her instructions and enter the first classroom.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:22",
+      "speaker_original": "理樹",
+      "original": "「こう暗いと、なんだか不気味ですね」",
+      "translation": "It's kind of creepy when it's this dark.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:23",
+      "speaker_original": "氷室",
+      "original": "「あ、直枝くん。もうちょっと私の方に寄ってもらえる？」",
+      "translation": "Ah, Naoe-kun. Could you come a little closer to me?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:24",
+      "speaker_original": "理樹",
+      "original": "「え？」",
+      "translation": "Huh?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:25",
+      "speaker_original": "氷室",
+      "original": "「いいから早く、私にぴったり寄り添うように」",
+      "translation": "Just hurry up and get close to me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:26",
+      "speaker_original": "理樹",
+      "original": "「は、はい」",
+      "translation": "Y-yes.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:27",
+      "speaker_original": "",
+      "original": "どうしたんだろう急に。",
+      "translation": "I wonder what's wrong all of a sudden.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:28",
+      "speaker_original": "",
+      "original": "氷室さんでもやっぱり、幽霊とか暗いものは苦手なんだろうか？",
+      "translation": "I wonder if Himuro really doesn't like ghosts or dark things?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:29",
+      "speaker_original": "氷室",
+      "original": "「ほら、早くこっち」",
+      "translation": "Come on, hurry over here.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:31",
+      "speaker_original": "理樹",
+      "original": "「わかりまし…うわぁぁぁ！？」",
+      "translation": "I get it... Uwaaa!?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:32",
+      "speaker_original": "",
+      "original": "僕の背中に、何か冷たくてぬるっとしたものが押し付けられた。",
+      "translation": "I felt something cold and slippery press against my back.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:33",
+      "speaker_original": "理樹",
+      "original": "「び、びっくりした。なんだったんだ、いったい」",
+      "translation": "I-I was surprised. What the hell was that all about?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:34",
+      "speaker_original": "氷室",
+      "original": "「天井の方から、吊るされたコンニャクが降りてきたのよ」",
+      "translation": "A hanging konjac came down from the ceiling.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:35",
+      "speaker_original": "氷室",
+      "original": "「で、せっかくだから、落下地点に直枝くんを設置したってわけ」",
+      "translation": "So, since you're here, I set you up at the drop point.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:36",
+      "speaker_original": "理樹",
+      "original": "「設置しないでください！」",
+      "translation": "Please don't set it up!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:37",
+      "speaker_original": "",
+      "original": "そう言って、教室の中を二人で見回す。",
+      "translation": "We both look around the classroom as we say that.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:38",
+      "speaker_original": "氷室",
+      "original": "「この教室はコンニャクだけで終わりかしら？」",
+      "translation": "Is this classroom going to end with just konjac?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:39",
+      "speaker_original": "理樹",
+      "original": "「みたいですね」",
+      "translation": "Looks like it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:40",
+      "speaker_original": "氷室",
+      "original": "「他にも何か落ちてくるなら、直枝くんを設置しようと思ったのに」",
+      "translation": "I was thinking of setting up Naoe-kun if anything else fell.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:41",
+      "speaker_original": "理樹",
+      "original": "「やめてくださいよ」",
+      "translation": "Please don't.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:42",
+      "speaker_original": "",
+      "original": "次の教室に向かう。",
+      "translation": "I head to the next classroom.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:43",
+      "speaker_original": "理樹",
+      "original": "「次は音楽室ですね」",
+      "translation": "Next is the music room.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:44",
+      "speaker_original": "氷室",
+      "original": "「やっぱり、ベートーヴェンやモーツァルトの目が光ったりするのかしら？」",
+      "translation": "I wonder if Beethoven and Mozart's eyes are shining after all?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:45",
+      "speaker_original": "理樹",
+      "original": "「そういうこと言ってもし当たってたら、脅かし役の人たちがやる気なくしちゃいますよ」",
+      "translation": "If you say that, the people who are supposed to be the ones to scare you will lose their motivation.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "If you say that, the people who are supposed to be the ones to scare you will lose their..."
+    },
+    {
+      "id": "seen7006:46",
+      "speaker_original": "氷室",
+      "original": "「まあ、そのくらいじゃ誰も驚かないし、いいんじゃない？」",
+      "translation": "Well, that's not enough to surprise anyone, so it's fine, right?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:47",
+      "speaker_original": "理樹",
+      "original": "「…」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:48",
+      "speaker_original": "",
+      "original": "これほどキモ試しに不向きな人がいるのだろうか。",
+      "translation": "I wonder if there's someone this unsuited to the creep test.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:49",
+      "speaker_original": "",
+      "original": "とりあえず音楽室に入ると。",
+      "translation": "I enter the music room.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:50",
+      "speaker_original": "理樹",
+      "original": "「うわ！」",
+      "translation": "Whoa!",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:51",
+      "speaker_original": "",
+      "original": "ピアノが音を立てたかと思うと、その影から血まみれのベートーヴェンが這い出してきた。",
+      "translation": "The piano made a sound, and then a bloody Beethoven crawled out of its shadow.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:52",
+      "speaker_original": "",
+      "original": "生徒だろうけどかなり気合が入っている。",
+      "translation": "I'm sure she's a student, but she's pretty fired up.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:53",
+      "speaker_original": "理樹",
+      "original": "「こっちに近寄ってくる」",
+      "translation": "They're coming this way.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:54",
+      "speaker_original": "氷室",
+      "original": "「こ…怖いわ」",
+      "translation": "I... I'm scared.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:55",
+      "speaker_original": "",
+      "original": "そして予想外なことに氷室さんが怖がっていた。",
+      "translation": "And unexpectedly, Himuro-san was scared.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:56",
+      "speaker_original": "氷室",
+      "original": "「ベートーヴェンって肝硬変で他界したのに、なんで血まみれなの？」",
+      "translation": "Beethoven died of cirrhosis. Why are you covered in blood?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:57",
+      "speaker_original": "氷室",
+      "original": "「無知って怖いわ…」",
+      "translation": "I'm scared of the unknown...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:58",
+      "speaker_original": "理樹",
+      "original": "「…」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:59",
+      "speaker_original": "",
+      "original": "這い出してきたベートーヴェンが膝から崩れ落ちた。",
+      "translation": "I see Beethoven fall to his knees as he crawls out.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:60",
+      "speaker_original": "",
+      "original": "そして少しだけ泣いている。",
+      "translation": "And she's crying a little.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:61",
+      "speaker_original": "",
+      "original": "これだけ気合入れたのに『無知』なんて斬られ方したんじゃこうなるだろう。",
+      "translation": "Ignorance\" would probably be like this if I was cut down after putting so much effort into it.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "Ignorance\" would probably be like this if I was cut down after putting so much effort..."
+    },
+    {
+      "id": "seen7006:62",
+      "speaker_original": "",
+      "original": "ベートーヴェンに同情しながら音楽室を出た。",
+      "translation": "I left the music room, sympathizing with Beethoven.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:63",
+      "speaker_original": "",
+      "original": "次は図書室に入った。",
+      "translation": "I enter the library next.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:64",
+      "speaker_original": "理樹",
+      "original": "「うわっ！　今度は何だ？」",
+      "translation": "Uwah! What is it this time?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:65",
+      "speaker_original": "",
+      "original": "辺りからミシミシと音が聞こえ、照明が何度も点滅する。",
+      "translation": "A creaking sound could be heard from the area, and the lights flashed over and over.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:66",
+      "speaker_original": "",
+      "original": "これはたぶん、ラップ現象だ。",
+      "translation": "It's probably a rap phenomenon.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:67",
+      "speaker_original": "氷室",
+      "original": "「んーっと」",
+      "translation": "Hmmm...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:68",
+      "speaker_original": "",
+      "original": "氷室さんは図書室に入ると、ある場所に向かっていき。",
+      "translation": "A moment later, Himuro entered the library and headed off to a certain place.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:69",
+      "speaker_original": "",
+      "original": "――バチン",
+      "translation": "?? Batchin.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:70",
+      "speaker_original": "氷室",
+      "original": "「これでよし」",
+      "translation": "That should do it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:71",
+      "speaker_original": "理樹",
+      "original": "「えー…」",
+      "translation": "Ehhh...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:72",
+      "speaker_original": "",
+      "original": "図書室のブレーカーを落としたらしい。",
+      "translation": "I must have dropped the breaker in the library.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:73",
+      "speaker_original": "",
+      "original": "まさかこんな対処をするなんて。",
+      "translation": "I didn't expect her to deal with me like this.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:74",
+      "speaker_original": "氷室",
+      "original": "「普通に考えて目に悪いでしょ」",
+      "translation": "Normally, it'd be bad for the eyes.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:75",
+      "speaker_original": "氷室",
+      "original": "「私やリャーチカが目指している職業は視力が必須なのよ。こんなところで落としたくないの」",
+      "translation": "The job Ryachika and I are aiming for requires eyesight. I don't want to lose it here.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:76",
+      "speaker_original": "",
+      "original": "それにしてもだ。",
+      "translation": "I'm not sure what to say.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:77",
+      "speaker_original": "",
+      "original": "この人は怖がる気配すらない。",
+      "translation": "I don't even see her getting scared.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:78",
+      "speaker_original": "理樹",
+      "original": "「あとは戻るだけですね」",
+      "translation": "All that's left is to go back.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:79",
+      "speaker_original": "氷室",
+      "original": "「えっ、もう終わりなの？」",
+      "translation": "Huh? It's already over?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:80",
+      "speaker_original": "理樹",
+      "original": "「もしかしたら、帰りのルートに何かあるかもしれませんけど、たぶん終わりです」",
+      "translation": "There might be something on the route home, but it's probably over.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:81",
+      "speaker_original": "氷室",
+      "original": "「ふーん。もうちょっと迫力が欲しかったわね」",
+      "translation": "Hmm. I wish I had a little more intensity.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:82",
+      "speaker_original": "",
+      "original": "迫力はキモ試しに必要ないと思うけど。",
+      "translation": "I don't think there's any need to test the intensity.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:83",
+      "speaker_original": "",
+      "original": "っていうか、なんでも科学で解明しちゃう氷室さんに、怖い物なんてあるのだろうか。",
+      "translation": "I wonder if there's anything scary about Himuro, who can solve anything with science.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:84",
+      "speaker_original": "",
+      "original": "そもそも幽霊なんて信じてなさそうだし。",
+      "translation": "I don't think she believes in ghosts in the first place.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:85",
+      "speaker_original": "理樹",
+      "original": "「そもそも氷室さんって、幽霊なんていないと思ってる人ですよね？」",
+      "translation": "You don't think ghosts exist in the first place, do you, Himuro?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:86",
+      "speaker_original": "氷室",
+      "original": "「いると思ってるわよ」",
+      "translation": "I think he's here.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:87",
+      "speaker_original": "理樹",
+      "original": "「え？　そうなんですか？」",
+      "translation": "Huh? Really?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:88",
+      "speaker_original": "",
+      "original": "意外な回答だ。",
+      "translation": "I didn't expect that answer.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:89",
+      "speaker_original": "理樹",
+      "original": "「幽霊とか宇宙人とか、信じてないと思ってました」",
+      "translation": "I didn't think you believed in ghosts or aliens.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:90",
+      "speaker_original": "",
+      "original": "氷室さんは軽く笑うと、いつものような口調でこう言った。",
+      "translation": "A light smile spread across Himuro's face, and she spoke in her usual tone.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:91",
+      "speaker_original": "氷室",
+      "original": "「ハイズヴィルで行われた公開実験は知ってる？」",
+      "translation": "Do you know about the public experiment that was conducted in Heisville?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:92",
+      "speaker_original": "理樹",
+      "original": "「いいえ」",
+      "translation": "No.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:93",
+      "speaker_original": "氷室",
+      "original": "「今から幽霊の話をするけど、あんまり驚かないでね」",
+      "translation": "I'm going to talk about ghosts now, but don't be too surprised.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:94",
+      "speaker_original": "",
+      "original": "氷室さんの口から、科学用語以外が飛び出すことにまずびっくりだよ。",
+      "translation": "I'm surprised to hear anything other than scientific terms pop out of Himuro's mouth.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:95",
+      "speaker_original": "氷室",
+      "original": "「古いボストンジャーナルにも載ってるんだけど、５００人が集まる中で実験が行われたの」",
+      "translation": "It's in the old Boston Journal, but an experiment was conducted while 500 people were gathered.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:96",
+      "speaker_original": "氷室",
+      "original": "「幽霊屋敷と呼ばれてる屋敷で、アルファベットを順に言っていく」",
+      "translation": "I'm going to say the alphabet one by one in the mansion they call the haunted house.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:97",
+      "speaker_original": "氷室",
+      "original": "「すると、ところどころでラップ音が鳴った」",
+      "translation": "And then there were rapping sounds here and there.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:98",
+      "speaker_original": "氷室",
+      "original": "「反応のあったアルファベットを繋げてみると、こういう文章になったのよ…」",
+      "translation": "When I tried connecting the letters that reacted to it, this is what it ended up like...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:99",
+      "speaker_original": "",
+      "original": "氷室さんは目を細めて声のトーンを落とし、こう言った。",
+      "translation": "I'm sorry.\" Himuro narrowed her eyes and lowered the tone of her voice.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:100",
+      "speaker_original": "氷室",
+      "original": "「寝室で首を切られました。今、地下に埋められています。墓に葬ってください」",
+      "translation": "I was beheaded in my bedroom. I'm buried underground right now. Please bury me in my grave.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:101",
+      "speaker_original": "氷室",
+      "original": "「ってね」",
+      "translation": "And so on.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:102",
+      "speaker_original": "理樹",
+      "original": "「…」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:103",
+      "speaker_original": "",
+      "original": "…普通に怖い話だ。",
+      "translation": "...It's a normal scary story.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:104",
+      "speaker_original": "氷室",
+      "original": "「どう思う？」",
+      "translation": "What do you think?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:105",
+      "speaker_original": "理樹",
+      "original": "「…ゾクっとしました」",
+      "translation": "...I shuddered.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:106",
+      "speaker_original": "氷室",
+      "original": "「まあ、この話はインチキだって告白されてるんだけどね」",
+      "translation": "Well, I've been told that this story is a fake.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:107",
+      "speaker_original": "",
+      "original": "いやいやいやいや。",
+      "translation": "No, no, no, no.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:108",
+      "speaker_original": "",
+      "original": "僕今かなり信じちゃったけど。",
+      "translation": "I believe in you quite a bit just now.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:109",
+      "speaker_original": "理樹",
+      "original": "「えっと、結局なにが言いたいんですか？」",
+      "translation": "Umm, what are you trying to say in the end?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:110",
+      "speaker_original": "氷室",
+      "original": "「直枝くんを驚かそうと思っただけよ」",
+      "translation": "I was just trying to surprise you, Naoe-kun.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:111",
+      "speaker_original": "理樹",
+      "original": "「やめてくださいよ、こんな時に」",
+      "translation": "Please don't do that at a time like this.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:112",
+      "speaker_original": "",
+      "original": "正直、かなり怖かった。",
+      "translation": "I was pretty scared, honestly.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:113",
+      "speaker_original": "理樹",
+      "original": "「やっぱり氷室さんは、幽霊とか、ＵＭＡとか、宇宙人とかそういうオカルトっぽいのは信じてないんですね」",
+      "translation": "So you don't believe in ghosts, UMAs, aliens, or other occult stuff like that, huh?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:114",
+      "speaker_original": "氷室",
+      "original": "「『霊を信じてるか』って部分に関しては本当よ」",
+      "translation": "It's true when it comes to whether or not you believe in spirits.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:115",
+      "speaker_original": "理樹",
+      "original": "「またそうやって僕をからかう気ですよね」",
+      "translation": "You're going to tease me like that again, aren't you?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:116",
+      "speaker_original": "氷室",
+      "original": "「まあ、直枝くんをからかうのは楽しいけど、今のは本当」",
+      "translation": "Well, teasing you is fun, but that was the truth.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:117",
+      "speaker_original": "氷室",
+      "original": "「そうね…例えば」",
+      "translation": "Yeah... For example...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:118",
+      "speaker_original": "",
+      "original": "氷室さんは近くにあった水道に駆け寄ると、片方の手を水をすくうような形にした。",
+      "translation": "I'm sorry,\" Himuro said as she ran over to the nearby water supply and scooped up one of her hands.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I'm sorry,\" Himuro said as she ran over to the nearby water supply and scooped up one of..."
+    },
+    {
+      "id": "seen7006:119",
+      "speaker_original": "",
+      "original": "そしてそこに水を貯めると、こちらに戻ってくる。",
+      "translation": "And then, after storing the water there, she comes back here.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:120",
+      "speaker_original": "氷室",
+      "original": "「この中に魚はいると思う？」",
+      "translation": "Do you think there's any fish in here?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:121",
+      "speaker_original": "",
+      "original": "コップ一杯にも満たないような水量だ。",
+      "translation": "I can't even fill a cup of water.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:122",
+      "speaker_original": "理樹",
+      "original": "「…普通に考えたらいませんよね」",
+      "translation": "...If you think about it normally, she's not here.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:123",
+      "speaker_original": "氷室",
+      "original": "「正解」",
+      "translation": "Correct.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:124",
+      "speaker_original": "氷室",
+      "original": "「じゃあ、水たまりくらいの大きさだったらどう？」",
+      "translation": "Then what if it's about the size of a puddle?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:125",
+      "speaker_original": "理樹",
+      "original": "「それでもたぶんいませんよね」",
+      "translation": "I don't think he's here.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:126",
+      "speaker_original": "氷室",
+      "original": "「そうね」",
+      "translation": "Right.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:127",
+      "speaker_original": "氷室",
+      "original": "「ならこの水が…そうね、プールと同じくらいあったらどうかしら？」",
+      "translation": "Then this water... Well, what if it's the same as the pool?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:128",
+      "speaker_original": "理樹",
+      "original": "「そのくらいなら、いそうな気がしますけど」",
+      "translation": "I feel like that's about it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:129",
+      "speaker_original": "氷室",
+      "original": "「沼や湖と同じくらいだったら？」",
+      "translation": "What if it's about the same as a swamp or a lake?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:130",
+      "speaker_original": "理樹",
+      "original": "「うーん…それはたぶん、いるんじゃないですか？」",
+      "translation": "Hmm... I think there's someone there.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:131",
+      "speaker_original": "氷室",
+      "original": "「河だったら？」",
+      "translation": "What if it's a river?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:132",
+      "speaker_original": "理樹",
+      "original": "「いない方がおかしいと思います」",
+      "translation": "I think it would be strange if he weren't here.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:133",
+      "speaker_original": "氷室",
+      "original": "「ええ。きっとそうだし、いない方が不自然だと思うわ」",
+      "translation": "Yes. I'm sure that's the case, and I think it'd be more unnatural if she weren't here.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:134",
+      "speaker_original": "",
+      "original": "そう言って氷室さんは窓の外に目を向ける。",
+      "translation": "He looks out the window as he speaks.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:135",
+      "speaker_original": "",
+      "original": "空…いや、宇宙を見ているのだろう。",
+      "translation": "I guess she's looking at the sky... No, at the universe.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:136",
+      "speaker_original": "氷室",
+      "original": "「この宇宙の大きさが海だとしたら、私たちが見ている範囲なんてこの手の平の水にも満たないわ」",
+      "translation": "If the size of this universe is the ocean, then the area we're looking at isn't even close to the water in our palms.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "If the size of this universe is the ocean, then the area we're looking at isn't even close..."
+    },
+    {
+      "id": "seen7006:137",
+      "speaker_original": "氷室",
+      "original": "「でもそれが、水たまりになって、プールになって、沼になって、河になったら」",
+      "translation": "But if it becomes a puddle, a pool, a swamp, and a river...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:138",
+      "speaker_original": "氷室",
+      "original": "「それはやっぱり、いない方が不自然なのよ」",
+      "translation": "It's unnatural for her not to be here.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:139",
+      "speaker_original": "氷室",
+      "original": "「直枝くんはこの手の平の水を見て、魚がいるかなんて議論できる？」",
+      "translation": "Naoe-kun, can you look at the water in your palm and argue about whether there are any fish?",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "Naoe-kun, can you look at the water in your palm and argue about whether there are any..."
+    },
+    {
+      "id": "seen7006:140",
+      "speaker_original": "理樹",
+      "original": "「いいえ、できません」",
+      "translation": "No, I can't.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:141",
+      "speaker_original": "氷室",
+      "original": "「そういうこと。私たちはまだ、議論するほど宇宙のことを知らない」",
+      "translation": "Exactly. We still don't know enough about the universe to discuss it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:142",
+      "speaker_original": "氷室",
+      "original": "「でもそれが、どのくらい大きなものかは知っている」",
+      "translation": "But I know how big it is.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:143",
+      "speaker_original": "氷室",
+      "original": "「海の大きさを知っているのに、手の平の水を見て『ここに魚はいないから、海にもいない』なんて言えないでしょ？」",
+      "translation": "You know how big the ocean is, but you can't just look at the water in your palm and say, There aren't any fish here, so they're not even in the ocean,' can you?",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "You know how big the ocean is, but you can't just look at the water in your palm and say..."
+    },
+    {
+      "id": "seen7006:144",
+      "speaker_original": "氷室",
+      "original": "「だから『いない』なんて絶対に言わない。むしろいない方が不自然」",
+      "translation": "?? That's why I'd never say ?? no ?? If anything, it'd be unnatural if she wasn't here.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:145",
+      "speaker_original": "氷室",
+      "original": "「宇宙では想像できないようなことが起きているんだから、人間程度が想像できるようなことはきっと起こるのよ」",
+      "translation": "There are things happening in the universe that you can't imagine, so I'm sure things that humans can imagine will happen.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "There are things happening in the universe that you can't imagine, so I'm sure things..."
+    },
+    {
+      "id": "seen7006:146",
+      "speaker_original": "氷室",
+      "original": "「だから宇宙人も心霊現象も、否定する気なんて全然ないわ」",
+      "translation": "So I have no intention of denying any alien or psychic phenomena.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:147",
+      "speaker_original": "理樹",
+      "original": "「…」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:148",
+      "speaker_original": "氷室",
+      "original": "「どしたの？」",
+      "translation": "What's wrong?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:149",
+      "speaker_original": "理樹",
+      "original": "「いえ…」",
+      "translation": "No...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:150",
+      "speaker_original": "",
+      "original": "ちょっと悔しいけど、納得できてしまった。",
+      "translation": "It was a little frustrating, but I was able to accept it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:151",
+      "speaker_original": "",
+      "original": "改めてこの人はすごい人なんだなって。",
+      "translation": "I thought again that this person was amazing.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:152",
+      "speaker_original": "理樹",
+      "original": "「なんていうか、ちょっと感動しました」",
+      "translation": "I'm a little moved.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:153",
+      "speaker_original": "氷室",
+      "original": "「ふふーん。いいわよ、崇めるように感動しても」",
+      "translation": "Hehe. It's fine. You can be moved as if you're worshipping me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:154",
+      "speaker_original": "理樹",
+      "original": "「それは遠慮しておきます」",
+      "translation": "I'll pass on that.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:155",
+      "speaker_original": "理樹",
+      "original": "「だけど…」",
+      "translation": "But...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:156",
+      "speaker_original": "氷室",
+      "original": "「ん？」",
+      "translation": "Hm?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:157",
+      "speaker_original": "理樹",
+      "original": "「クドが氷室さんに憧れてる理由が、なんとなくわかりました」",
+      "translation": "I think I understand why you admire Himuro-san.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:158",
+      "speaker_original": "氷室",
+      "original": "「そう」",
+      "translation": "Right.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:159",
+      "speaker_original": "",
+      "original": "ほんの少し嬉しそうに微笑んだ。",
+      "translation": "I smiled, feeling just a little happy.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:160",
+      "speaker_original": "理樹",
+      "original": "「ってあれ？」",
+      "translation": "Wait, what?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:161",
+      "speaker_original": "氷室",
+      "original": "「ん？　どうしたの？」",
+      "translation": "Hm? What's wrong?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:162",
+      "speaker_original": "理樹",
+      "original": "「あそこ…椎菜ちゃんかな？」",
+      "translation": "Is that... Shiina-chan?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:163",
+      "speaker_original": "氷室",
+      "original": "「椎菜ちゃん？」",
+      "translation": "Shiina?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:164",
+      "speaker_original": "理樹",
+      "original": "「今、子供が走って行ったように見えたんですけど」",
+      "translation": "It looked like a child just ran off.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:165",
+      "speaker_original": "",
+      "original": "目を凝らすと、遠くの廊下の角を子供が走っていく。",
+      "translation": "I squinted, and a child ran down the corner of the hallway in the distance.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:166",
+      "speaker_original": "氷室",
+      "original": "「最後の仕掛けかしら？」",
+      "translation": "I wonder if it's the final trick?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:167",
+      "speaker_original": "理樹",
+      "original": "「かもしれませんね」",
+      "translation": "Perhaps.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:168",
+      "speaker_original": "氷室",
+      "original": "「あそこの角を曲がったわよね」",
+      "translation": "You went around that corner, didn't you?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:169",
+      "speaker_original": "氷室",
+      "original": "「逆にこっちから脅かしてあげましょうか」",
+      "translation": "Let's scare them instead.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:170",
+      "speaker_original": "",
+      "original": "氷室さんらしい、いたずらっぽい笑みを浮かべて後を追う。",
+      "translation": "I follow Himuro with a mischievous smile, just like her.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:171",
+      "speaker_original": "氷室",
+      "original": "「直枝くん、靴脱いで」",
+      "translation": "Naoe-kun, take off your shoes.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:172",
+      "speaker_original": "理樹",
+      "original": "「はい」",
+      "translation": "Yes.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:173",
+      "speaker_original": "",
+      "original": "お互い靴下になって、足音がしないように忍び足で廊下を歩いた。",
+      "translation": "We both turned into socks and walked down the hallway in secret, careful not to hear our footsteps.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "We both turned into socks and walked down the hallway in secret, careful not to hear..."
+    },
+    {
+      "id": "seen7006:174",
+      "speaker_original": "",
+      "original": "そして椎菜ちゃんが曲がった角に辿り着くと。",
+      "translation": "I reach the corner where Shiina-chan turns.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:175",
+      "speaker_original": "",
+      "original": "…。",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:176",
+      "speaker_original": "氷室",
+      "original": "「あら？」",
+      "translation": "Oh?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:177",
+      "speaker_original": "理樹",
+      "original": "「いませんね」",
+      "translation": "She's not here.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:178",
+      "speaker_original": "氷室",
+      "original": "「見失ったかしら」",
+      "translation": "Have you lost sight of him?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:179",
+      "speaker_original": "理樹",
+      "original": "「そうですね。小さいから抜け穴があったのかも」",
+      "translation": "Yeah. Maybe there was a loophole because it was small.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:180",
+      "speaker_original": "氷室",
+      "original": "「まあいいわ。戻りましょうか」",
+      "translation": "Well, whatever. Let's go back.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:181",
+      "speaker_original": "",
+      "original": "こうして僕たちは校舎を後にした。",
+      "translation": "We left the school building like that.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:182",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「おかえりー二人とも」",
+      "translation": "Welcome back, you two.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:183",
+      "speaker_original": "理樹",
+      "original": "「ただいま戻りました」",
+      "translation": "I'm back.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:184",
+      "speaker_original": "クド",
+      "original": "「どうでした？」",
+      "translation": "How was it?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:185",
+      "speaker_original": "氷室",
+      "original": "「なんてことなかったわね。仕掛けもわかりやすいのばっかりだったし」",
+      "translation": "I guess it wasn't that bad. All the traps were easy to understand.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:186",
+      "speaker_original": "氷室",
+      "original": "「ただ、最後のはどういう仕掛けなのかわからなかったわ」",
+      "translation": "But I didn't know what kind of trick that was.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:187",
+      "speaker_original": "理樹",
+      "original": "「ああ、椎菜ちゃんが出てくるやつですね」",
+      "translation": "Oh, the one where Shiina-chan comes out.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:188",
+      "speaker_original": "有月",
+      "original": "「はい？」",
+      "translation": "Pardon?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:189",
+      "speaker_original": "有月",
+      "original": "「えっと、何のことでしょう？」",
+      "translation": "Um, what is it?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:190",
+      "speaker_original": "",
+      "original": "有月さんが心底不思議そうな顔を浮かべている。",
+      "translation": "Arizuki-san looks genuinely puzzled.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:191",
+      "speaker_original": "有月",
+      "original": "「あの…しぃならここでずっと寝てましたけど？」",
+      "translation": "Um... If you're looking for Shii, she's been sleeping here the whole time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:192",
+      "speaker_original": "氷室",
+      "original": "「え？　私たち、校内で子供が走ってるのを見たんだけど」",
+      "translation": "Huh? We saw a kid running around the school.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:193",
+      "speaker_original": "有月",
+      "original": "「ずっとここにいましたけど？」",
+      "translation": "I've been here the whole time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:194",
+      "speaker_original": "",
+      "original": "それじゃあ、僕達が見た子供って。",
+      "translation": "I guess that means the kid we saw was...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:195",
+      "speaker_original": "クド",
+      "original": "「わふ！？　ストレルカもおおすみさんもどうしましたか？」",
+      "translation": "Wafu!? What's wrong with Strelka and Osumi-san?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:196",
+      "speaker_original": "",
+      "original": "二匹が僕達の近くに吠えかかっている。",
+      "translation": "The two of them were barking at us.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:197",
+      "speaker_original": "",
+      "original": "…。",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen7006:198",
+      "speaker_original": "",
+      "original": "考えないようにした方がいいかもしれない。",
+      "translation": "It might be better not to think about it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:199",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「か、解散にしましょうか？」",
+      "translation": "S-Shall we disband?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:200",
+      "speaker_original": "佳奈多",
+      "original": "「そ、そうですね」",
+      "translation": "Y-You're right.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:201",
+      "speaker_original": "クド",
+      "original": "「わふ～…なにか聞いてはいけないことを聞いてしまった気がします」",
+      "translation": "Wafu~... I feel like I've asked something I shouldn't have.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen7006:202",
+      "speaker_original": "",
+      "original": "その夜、誰もがなかなか寝付けなかったのは言うまでもない。",
+      "translation": "It goes without saying that everyone had a hard time sleeping that night.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    }
+  ]
+}

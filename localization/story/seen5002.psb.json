@@ -1,0 +1,3735 @@
+{
+  "format": 1,
+  "script": "seen5002.psb",
+  "source_sha256": "657b03e5389b67f7d5f8a94fa2892a16f1065178fa5540bdd28c2cb9a8bdad2c",
+  "messages": [
+    {
+      "id": "seen5002:0",
+      "speaker_original": "氷室",
+      "original": "「座って」",
+      "translation": "Sit down.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:1",
+      "speaker_original": "",
+      "original": "促されて隣に座る。",
+      "translation": "I sit down next to her at her urging.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:2",
+      "speaker_original": "",
+      "original": "ネットブックを開けた氷室さんはキーボードを叩いた。",
+      "translation": "I opened the net book and Himuro typed on the keyboard.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:3",
+      "speaker_original": "",
+      "original": "液晶には赤い光点がいくつか現われた。",
+      "translation": "A few red points of light appeared on the LCD screen.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:4",
+      "speaker_original": "理樹",
+      "original": "「これは？」",
+      "translation": "What's this?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:5",
+      "speaker_original": "氷室",
+      "original": "「通信端末の位置よ」",
+      "translation": "It's the location of the communication terminal.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:6",
+      "speaker_original": "氷室",
+      "original": "「校舎の四階のはしっこ、校門、フェンス、体育館の屋上…」",
+      "translation": "At the edge of the fourth floor of the school building, the gate, the fence, the gym roof...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:7",
+      "speaker_original": "理樹",
+      "original": "「お、屋上って…まさか登ったんですか」",
+      "translation": "Oh, the roof...? Don't tell me you climbed it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:8",
+      "speaker_original": "氷室",
+      "original": "「登らないと風船はくくりつけられないでしょ？」",
+      "translation": "You can't attach balloons unless you climb them, right?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:9",
+      "speaker_original": "",
+      "original": "それは、そうだけど。",
+      "translation": "It's true, but...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:10",
+      "speaker_original": "理樹",
+      "original": "「校舎内をあちこち歩き回っていたのは、この実験のためだったんですか」",
+      "translation": "Was this experiment the reason you were walking around the school building?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:11",
+      "speaker_original": "氷室",
+      "original": "「そうよ。事故が起こるのは想定外だったけど…」",
+      "translation": "That's right. I didn't expect an accident to happen, but...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:12",
+      "speaker_original": "氷室",
+      "original": "「あの子の前で、あの子のおかあさんから出された課題を解いてみせたかった」",
+      "translation": "I wanted to solve the homework her mother gave me in front of her.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:13",
+      "speaker_original": "氷室",
+      "original": "「…私がここへ来た目的の、ひとつ…」",
+      "translation": "...One of the reasons I came here...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:14",
+      "speaker_original": "",
+      "original": "そう呟くと、よけいな思考を追い出すためなのか、氷室さんは頭を振った。",
+      "translation": "I mutter to myself, and Himuro shakes her head, as if to drive out unnecessary thoughts.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:15",
+      "speaker_original": "氷室",
+      "original": "「今はそんなことより説明を聞きなさい」",
+      "translation": "Forget about that for now. Listen to my explanation.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:16",
+      "speaker_original": "理樹",
+      "original": "「…はい」",
+      "translation": "...Yes.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:17",
+      "speaker_original": "",
+      "original": "そうだった。",
+      "translation": "Oh, right.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:18",
+      "speaker_original": "",
+      "original": "時間は限られているのだ。",
+      "translation": "I don't have much time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:19",
+      "speaker_original": "氷室",
+      "original": "「ひとつひとつの通信端末の出力は小さいけど、学校内の全部を集めたら通信が安定すると思う」",
+      "translation": "The output of each communication terminal is small, but if we gather everything in the school, we should be able to keep the communications stable.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "The output of each communication terminal is small, but if we gather everything in the..."
+    },
+    {
+      "id": "seen5002:20",
+      "speaker_original": "理樹",
+      "original": "「校内に浮かんでるのは氷室さんの試作してたやつですか」",
+      "translation": "Is that the one Himuro-san was testing?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:21",
+      "speaker_original": "氷室",
+      "original": "「ええ、そうよ。本来ならリャーチカやあなたが作ったようにもう少し大きいものだけれど」",
+      "translation": "Yes, that's right. Normally, it would be a little bigger, like the ones you and Ryachika made.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:22",
+      "speaker_original": "氷室",
+      "original": "「試作型だから小さいわ。でもその分、やりとりすることは簡単」",
+      "translation": "It's a prototype, so it's small. But it's easier to communicate with it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:23",
+      "speaker_original": "氷室",
+      "original": "「それで？」",
+      "translation": "And then?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:24",
+      "speaker_original": "理樹",
+      "original": "「はい？」",
+      "translation": "Pardon?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:25",
+      "speaker_original": "氷室",
+      "original": "「どんな嘘をつくつもり？」",
+      "translation": "What kind of lie are you going to tell?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:26",
+      "speaker_original": "理樹",
+      "original": "「……」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:27",
+      "speaker_original": "",
+      "original": "面と向かって、そう言われると罪悪感が強くなる。",
+      "translation": "I felt more guilty when she said that to my face.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:28",
+      "speaker_original": "",
+      "original": "僕の表情が曇ったことに気がついたのだろう、氷室さんが言った。",
+      "translation": "I guess she noticed that my expression had clouded over, as Himuro spoke.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:29",
+      "speaker_original": "氷室",
+      "original": "「嘘は嘘よ。どう取り繕ってもそれは偽り」",
+      "translation": "Lies are lies. No matter how you try to smooth things over, that's a lie.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:30",
+      "speaker_original": "氷室",
+      "original": "「そのことに胸を張る覚悟がないのなら、止めたほうがいいんじゃない？」",
+      "translation": "If you're not prepared to be proud of that, then shouldn't you stop?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:31",
+      "speaker_original": "理樹",
+      "original": "「……僕は」",
+      "translation": "...I...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:34",
+      "speaker_original": "理樹",
+      "original": "「そんな覚悟はないですけど、でもあんなクドは見ていられない…」",
+      "translation": "I'm not prepared for that, but I can't stand watching you like that...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:35",
+      "speaker_original": "氷室",
+      "original": "「…そう」",
+      "translation": "...Right.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:36",
+      "speaker_original": "",
+      "original": "そう答えると、何故か氷室さんは僕から視線を逸らした。",
+      "translation": "I answered, and for some reason, Himuro looked away from me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:37",
+      "speaker_original": "理樹",
+      "original": "「…あります」",
+      "translation": "...I do.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:38",
+      "speaker_original": "理樹",
+      "original": "「無駄なことをし続けることに意味なんかない」",
+      "translation": "There's no point in wasting time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:39",
+      "speaker_original": "理樹",
+      "original": "「起こったことを受け止めるのも強さのひとつだと…思います」",
+      "translation": "I think... accepting what happened is one of the strengths.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:40",
+      "speaker_original": "氷室",
+      "original": "「大人の論理ね、それ」",
+      "translation": "That's the logic of an adult.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:41",
+      "speaker_original": "理樹",
+      "original": "「そう、でしょうか」",
+      "translation": "Is that so?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:42",
+      "speaker_original": "氷室",
+      "original": "「でも夢みたいなことばかり言うよりは何倍もマシかもね」",
+      "translation": "But it might be a lot better than saying all those dreamlike things.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:43",
+      "speaker_original": "",
+      "original": "ぽつりと口にすると、何故か氷室さんは僕から視線を逸らした。",
+      "translation": "I blurted out, and for some reason, Himuro looked away from me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:44",
+      "speaker_original": "氷室",
+      "original": "「あなたが自分で納得しているならそれでいい」",
+      "translation": "As long as you're convinced yourself, that's fine.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:45",
+      "speaker_original": "理樹",
+      "original": "「氷室さんはどう思いますか」",
+      "translation": "What do you think, Himuro?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:46",
+      "speaker_original": "氷室",
+      "original": "「何、直枝くん。この期に及んでなお、他人の考えが必要なの？」",
+      "translation": "What, Naoe-kun? Do you still need someone else's thoughts at this point?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:47",
+      "speaker_original": "理樹",
+      "original": "「氷室さんがどんな考えであろうと、僕は僕の思うまま行動します」",
+      "translation": "No matter what you think, Himuro, I'll do what I want.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:48",
+      "speaker_original": "理樹",
+      "original": "「ただ…あなたがどう思っているのか訊きたくなっただけです」",
+      "translation": "I just... wanted to ask you what you think of me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:49",
+      "speaker_original": "氷室",
+      "original": "「私は」",
+      "translation": "I...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:50",
+      "speaker_original": "",
+      "original": "氷室さんは俯いた。",
+      "translation": "Heimuro-san hung her head.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:51",
+      "speaker_original": "氷室",
+      "original": "「あの子には八つ当たりみたいにぶつけてしまったけど、私はあの子を、妬んで羨んでた」",
+      "translation": "I took it out on her like it was my fault, but I was jealous and envious of her.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:52",
+      "speaker_original": "氷室",
+      "original": "「あの子は飛べて、私は飛べない。それが悔しかったんだ」",
+      "translation": "She can fly, and I can't. That's what I was frustrated about.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:53",
+      "speaker_original": "氷室",
+      "original": "「苦くて…とても苦い現実」",
+      "translation": "It's bitter... It's a very bitter reality.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:54",
+      "speaker_original": "氷室",
+      "original": "「リャーチカが故郷の学校から逃げたとき、私は悲しくて、苦しくて、でもどこか嬉しくて…」",
+      "translation": "When Ryachika ran away from her school back home, I was sad, painful, but somehow happy...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:55",
+      "speaker_original": "氷室",
+      "original": "「嬉しがってる自分が嫌で、大嫌いで、情けなくて怒ってた」",
+      "translation": "I hated myself for being happy, hated myself, and was pathetic and angry.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:56",
+      "speaker_original": "氷室",
+      "original": "「ほんとはね、私も逃げてきたの」",
+      "translation": "The truth is, I ran away too.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:57",
+      "speaker_original": "",
+      "original": "顔を上げるとぎこちなく年上のひとは微笑んだ。",
+      "translation": "I looked up to see the older man awkwardly smiling.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:58",
+      "speaker_original": "",
+      "original": "力ない笑み。",
+      "translation": "A weak smile.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:59",
+      "speaker_original": "理樹",
+      "original": "「そんな…」",
+      "translation": "That's...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:60",
+      "speaker_original": "",
+      "original": "氷室さんはいつも自信たっぷりで、天上天下唯我独尊を地で行っていると思っていた。",
+      "translation": "I thought Himuro-san was always so confident, and that she was doing her own thing in the world.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I thought Himuro-san was always so confident, and that she was doing her own thing in the..."
+    },
+    {
+      "id": "seen5002:61",
+      "speaker_original": "氷室",
+      "original": "「そういう私だから、あの子に自分の想いを勝手に重ねていたのかも」",
+      "translation": "I guess it's because I'm like that that I've been putting my feelings on her without asking.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:62",
+      "speaker_original": "氷室",
+      "original": "「それはきっとあまり良くないことだったって自覚はあるのよ」",
+      "translation": "I'm sure that's not a good thing.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:63",
+      "speaker_original": "氷室",
+      "original": "「だから、ね」",
+      "translation": "That's why, you know.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:64",
+      "speaker_original": "氷室",
+      "original": "「あの子がやっていることも、直枝くん、あなたがすることも」",
+      "translation": "What she's doing, what you're doing, Naoe-kun.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:65",
+      "speaker_original": "氷室",
+      "original": "「私には何も言う資格なんてないんだな、って」",
+      "translation": "I don't have the right to say anything, I thought.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:66",
+      "speaker_original": "氷室",
+      "original": "「そう思うのよ」",
+      "translation": "That's what I think.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:67",
+      "speaker_original": "",
+      "original": "僕はそれこそ何も言えなかった。",
+      "translation": "I couldn't say anything.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:68",
+      "speaker_original": "",
+      "original": "氷室さんが垣間見せた劣等感も、クドと何を言い合ったのかも、僕にはわからない。",
+      "translation": "I didn't understand the inferiority complex Himuro had caught a glimpse of, nor what she had said to Kud.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I didn't understand the inferiority complex Himuro had caught a glimpse of, nor what..."
+    },
+    {
+      "id": "seen5002:69",
+      "speaker_original": "",
+      "original": "ただ、氷室さんは僕を手伝ってくれるということ。",
+      "translation": "It's just that Himuro-san is helping me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:70",
+      "speaker_original": "",
+      "original": "それはつまり僕の考えに賛成してくれているも同じではないか、と思った。",
+      "translation": "I thought it was the same for her to agree with me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:71",
+      "speaker_original": "理樹",
+      "original": "「氷室さん、モジュールが大気圏に突入するまでどれぐらいありますか」",
+      "translation": "Himuro-san, how long will it take for the module to enter the atmosphere?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:72",
+      "speaker_original": "氷室",
+      "original": "「そうね…」",
+      "translation": "Right...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:73",
+      "speaker_original": "",
+      "original": "ネットブックに何かのデータを呼び出して計算する氷室さん。",
+      "translation": "He called up some kind of data in his online book and calculated it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:74",
+      "speaker_original": "氷室",
+      "original": "「長くて７日。短くて４日」",
+      "translation": "Seven days at the longest. Four days at the shortest.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:75",
+      "speaker_original": "氷室",
+      "original": "「遅くても６日目には大気圏突入角度が修正できない地点に到達すると予測されるわ」",
+      "translation": "It's predicted that by the sixth day at the latest, we'll reach a point where we can't correct the angle of entry.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "It's predicted that by the sixth day at the latest, we'll reach a point where we can't correct..."
+    },
+    {
+      "id": "seen5002:76",
+      "speaker_original": "",
+      "original": "それまでの間、嘘を吐き続けるのか…。",
+      "translation": "I'll keep lying until then...?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:77",
+      "speaker_original": "理樹",
+      "original": "「クドの願いはモジュールの中のひとが助かることです」",
+      "translation": "Kud's wish is for the person inside the module to be saved.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:78",
+      "speaker_original": "理樹",
+      "original": "「それが叶わないのであれば、これ以上傷つかないようにしてあげたい」",
+      "translation": "I want to make sure you don't get hurt any more than you already have.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:79",
+      "speaker_original": "氷室",
+      "original": "「…ぎりぎりまで希望を持たせるっていうこと？」",
+      "translation": "...So you're saying you're going to make her hope until the very last moment?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:80",
+      "speaker_original": "",
+      "original": "結局は助からないのに、と氷室さんは呟いた。",
+      "translation": "We're not going to be saved in the end,\" Himuro murmured.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:81",
+      "speaker_original": "理樹",
+      "original": "「お母さんと最後に何かやりとりができたら…」",
+      "translation": "If I get to have one last conversation with my mom...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:82",
+      "speaker_original": "理樹",
+      "original": "「…クドは納得してくれるんじゃないかって思います…」",
+      "translation": "...I think you'll agree with me...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:83",
+      "speaker_original": "氷室",
+      "original": "「…そうか…なるほど…確かにね」",
+      "translation": "...I see... I see... You're right.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:84",
+      "speaker_original": "",
+      "original": "末期の言葉を聞かせる。",
+      "translation": "I let her hear my last words.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:85",
+      "speaker_original": "",
+      "original": "それだって十分ひどいことをすると思う。",
+      "translation": "I think that would be bad enough.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:86",
+      "speaker_original": "",
+      "original": "でも、何も聞けず見ているだけの自分でいるよりはましなはずだった。",
+      "translation": "I was supposed to be better than being the one who couldn't ask anything and just watched.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:87",
+      "speaker_original": "",
+      "original": "｜送受信装置《テレメトリ》の電源を入れる。",
+      "translation": "I turn on the transmitter.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:88",
+      "speaker_original": "",
+      "original": "ぶん。",
+      "translation": "Bun\".",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:89",
+      "speaker_original": "",
+      "original": "緑色のモニタには赤い光点がいくつも浮かぶ。",
+      "translation": "A number of red points of light appeared on the green monitor.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:90",
+      "speaker_original": "氷室",
+      "original": "「今見えているのはあの子と同じものよ」",
+      "translation": "What I see now is the same as her.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:91",
+      "speaker_original": "氷室",
+      "original": "「モジュールは数時間単位で日本に接近する」",
+      "translation": "The module will approach Japan in a matter of hours.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:92",
+      "speaker_original": "氷室",
+      "original": "「そのタイミングでダミーデータをあの子のもとへ送る」",
+      "translation": "I'll send the dummy data to her at that time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:93",
+      "speaker_original": "氷室",
+      "original": "「いいわね」",
+      "translation": "Sounds good.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:94",
+      "speaker_original": "理樹",
+      "original": "「はい」",
+      "translation": "Yes.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:95",
+      "speaker_original": "氷室",
+      "original": "「私が手伝うのは初回だけ」",
+      "translation": "I'll only help you for the first time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:96",
+      "speaker_original": "氷室",
+      "original": "「どの時間にダミーを送るかは資料を置いておくけど…」",
+      "translation": "I'll leave the documents on which time to send the dummy, but...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:97",
+      "speaker_original": "氷室",
+      "original": "「しくじったら直枝くん、あなたの責任。それでいい？」",
+      "translation": "If you screw up, Naoe-kun, it's your responsibility. Is that okay?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:98",
+      "speaker_original": "理樹",
+      "original": "「はい。構いません」",
+      "translation": "Yes. I don't mind.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:99",
+      "speaker_original": "理樹",
+      "original": "「…最初だけでも手伝ってくれるとは思いませんでした」",
+      "translation": "...At first, I didn't think you'd help me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:100",
+      "speaker_original": "理樹",
+      "original": "「データもありがとうございます」",
+      "translation": "Thank you for the data.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:101",
+      "speaker_original": "氷室",
+      "original": "「お礼なんて言わないで」",
+      "translation": "Don't thank me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:102",
+      "speaker_original": "氷室",
+      "original": "「ひどいことしようとしてるのよ、私たち」",
+      "translation": "We're trying to do something terrible.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:103",
+      "speaker_original": "理樹",
+      "original": "「…そう、でしたね…」",
+      "translation": "...That's right, isn't it...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:104",
+      "speaker_original": "氷室",
+      "original": "「あの子と同じように、あなたも寝ることができない」",
+      "translation": "Just like her, you can't sleep.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:105",
+      "speaker_original": "氷室",
+      "original": "「覚悟はいい？」",
+      "translation": "Are you ready?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:106",
+      "speaker_original": "理樹",
+      "original": "「…はい」",
+      "translation": "...Yes.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:107",
+      "speaker_original": "氷室",
+      "original": "「…じゃ…はじめましょう」",
+      "translation": "...Then... let's begin.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:108",
+      "speaker_original": "氷室",
+      "original": "「嘘つきゲームを」",
+      "translation": "A game of lies.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:109",
+      "speaker_original": "",
+      "original": "ぴ。",
+      "translation": "Beep.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:110",
+      "speaker_original": "",
+      "original": "氷室さんは｜送受信装置《テレメトリ》の送信スイッチを押した。",
+      "translation": "He pressed the transmission switch on the transmitter.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:111",
+      "speaker_original": "",
+      "original": "嘘をつくときは、少しだけ本当のことを混ぜるといい、と言う。",
+      "translation": "When you lie, you should mix in a little truth,\" she said.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:112",
+      "speaker_original": "",
+      "original": "僕がしていることはそれだった。",
+      "translation": "It was what I was doing.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:113",
+      "speaker_original": "",
+      "original": "モジュールが近づくたびに、ノイズを混ぜてダミーデータを送る。",
+      "translation": "I send dummy data with static every time the module gets close.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:114",
+      "speaker_original": "",
+      "original": "モスクワにある飛行管制センター、｜ＴｓＵＰ《ツープ》に交信を求める単文。",
+      "translation": "A single sentence asking for communication from Tsup, the flight control center in Moscow.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:115",
+      "speaker_original": "理樹",
+      "original": "「……」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:116",
+      "speaker_original": "",
+      "original": "送信ボタンを押すとき、一瞬だけ迷った。",
+      "translation": "I hesitated for a moment when I pressed the send button.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:117",
+      "speaker_original": "",
+      "original": "始めてしまえば、引き返せない。",
+      "translation": "I can't turn back once I start.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:118",
+      "speaker_original": "",
+      "original": "覚悟はあるか、と氷室さんは聞いた。",
+      "translation": "Are you prepared?\" Himuro asked.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:119",
+      "speaker_original": "理樹",
+      "original": "（…覚悟なんか…）",
+      "translation": "(...I'm not prepared for this...)",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:120",
+      "speaker_original": "",
+      "original": "その続きは言えなかった。",
+      "translation": "I couldn't say the rest.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:121",
+      "speaker_original": "",
+      "original": "僕は目を閉じる。",
+      "translation": "I closed my eyes.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:122",
+      "speaker_original": "",
+      "original": "指先は、それがまるで義務であるかのように、静かにボタンを押した。",
+      "translation": "I pressed the button quietly, as if it was my duty.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:123",
+      "speaker_original": "クド",
+      "original": "「リキ！　お母さんから連絡がきました！」",
+      "translation": "Riki! I got a call from my mom!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:124",
+      "speaker_original": "",
+      "original": "周期的に回るモジュール。",
+      "translation": "Circulation modules.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:125",
+      "speaker_original": "",
+      "original": "合間に僕は空き地へと通った。",
+      "translation": "I passed through to the vacant lot in between.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:126",
+      "speaker_original": "",
+      "original": "そのたびに出会うクドは、興奮で顔を紅潮させた笑顔だった。",
+      "translation": "It was a smile that made Kud's face flush with excitement every time we met.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:127",
+      "speaker_original": "",
+      "original": "山道を登る間に覚悟していたのに、後ろ手に隠した手がひきつる。",
+      "translation": "I'd been prepared for this while climbing the mountain path, but my hands, hidden behind my back, twitched.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I'd been prepared for this while climbing the mountain path, but my hands, hidden behind my..."
+    },
+    {
+      "id": "seen5002:128",
+      "speaker_original": "",
+      "original": "嘘をつくって決めたんだろう、直枝理樹！",
+      "translation": "I'm sure you made up your mind by lying, Riki Naoe!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:129",
+      "speaker_original": "",
+      "original": "それなら嘘を突き通せ。",
+      "translation": "I'll lie to you then.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:130",
+      "speaker_original": "",
+      "original": "クドの笑顔で打ちのめされてちゃだめだ。",
+      "translation": "I can't let her beat me down with her smile.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:131",
+      "speaker_original": "",
+      "original": "平静を装って、けれど、心底驚いているように言葉を放つ。",
+      "translation": "I try to act calm, but I'm surprised from the bottom of my heart.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:132",
+      "speaker_original": "理樹",
+      "original": "「連絡！？」",
+      "translation": "Contact!?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:133",
+      "speaker_original": "理樹",
+      "original": "「連絡って、モジュールからなにかメッセージがきたの？」",
+      "translation": "Did you get a message from the module?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:134",
+      "speaker_original": "クド",
+      "original": "「はい！　『通信を確認した』と！　これでリエントリーの角度修正が可能になります！」",
+      "translation": "Yes! Confirmed transmission'! Now we can correct the angle of the reentry!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:135",
+      "speaker_original": "理樹",
+      "original": "「すごい、よかったね、クドっ」",
+      "translation": "Amazing. That was great, Kud.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:136",
+      "speaker_original": "",
+      "original": "ざり、と何かが削れる音が聞こえた。",
+      "translation": "I heard the sound of something scraping.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:137",
+      "speaker_original": "理樹",
+      "original": "「ほんとにすごい！　やっぱりやるだけやってみるもんだね！」",
+      "translation": "It's really amazing! I knew you'd do it!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:138",
+      "speaker_original": "理樹",
+      "original": "「クドのメッセージは届いて役に立ったんだよ！」",
+      "translation": "Your message was helpful because you got it!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:139",
+      "speaker_original": "",
+      "original": "びしり、と薄い膜にひびが入る音がする。",
+      "translation": "I hear a crack in the thin film.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:140",
+      "speaker_original": "クド",
+      "original": "「いえ、その…私たちのメッセージが届いたかどうかはわかりません」",
+      "translation": "No, um... I don't know if we got our message or not.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:141",
+      "speaker_original": "クド",
+      "original": "「けれど、ミール２モジュールの通信が回復したことがわかっただけでもよかったです…！」",
+      "translation": "But I'm just glad to know that the Mir 2 module's communications have been restored...!",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "But I'm just glad to know that the Mir 2 module's communications have been..."
+    },
+    {
+      "id": "seen5002:142",
+      "speaker_original": "クド",
+      "original": "「氷室さん発案の＜Icarus＞がばっちりだったってことです！」",
+      "translation": "Himuro-san's idea of an Icarus was perfect!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:143",
+      "speaker_original": "理樹",
+      "original": "「う、うん…そうだね！」",
+      "translation": "Y-Yeah... You're right!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:144",
+      "speaker_original": "理樹",
+      "original": "「クドもがんばったよ」",
+      "translation": "You did your best too, Kud.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:145",
+      "speaker_original": "クド",
+      "original": "「いえ、リキが私を支えてくれたからです」",
+      "translation": "No, it's because you supported me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:146",
+      "speaker_original": "クド",
+      "original": "「そういえば氷室さんにお礼の報告をしたんですけど、お返事がないんです」",
+      "translation": "By the way, I reported my thanks to Himuro-san, but she didn't answer.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:147",
+      "speaker_original": "理樹",
+      "original": "「えっと…きっと氷室さんもシステムの調整で忙しいんだよ。必死なんじゃないかな」",
+      "translation": "Umm... I'm sure Himuro-san's busy adjusting the system too. She must be desperate.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:148",
+      "speaker_original": "",
+      "original": "ひとつ嘘をつけば、嘘の数がどんどん増える。",
+      "translation": "A single lie would increase the number of lies.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:149",
+      "speaker_original": "",
+      "original": "止めることはできない。",
+      "translation": "I can't stop her.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:150",
+      "speaker_original": "クド",
+      "original": "「そうですかー…」",
+      "translation": "I see...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:151",
+      "speaker_original": "",
+      "original": "考え込むクドに、提案する。",
+      "translation": "I made a suggestion to Kud, who was lost in thought.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:152",
+      "speaker_original": "理樹",
+      "original": "「…氷室さんには僕から伝えておくよ。クドはモニタをきちんと確認してて」",
+      "translation": "...I'll tell Himuro-san. Kud, make sure you check the monitor.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:153",
+      "speaker_original": "理樹",
+      "original": "「いつおかあさんから通信があるかわからないんだから」",
+      "translation": "I don't know when my mom will call me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:154",
+      "speaker_original": "クド",
+      "original": "「そ、そうですね！　わかりました！　リキ、ありがとうございますっ」",
+      "translation": "Y-You're right! Understood! Thank you, Riki!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:155",
+      "speaker_original": "",
+      "original": "｜送受信装置《テレメトリ》の元に走って戻るクド…。",
+      "translation": "I ran back to the transmitter...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:156",
+      "speaker_original": "",
+      "original": "…クドが笑っている。",
+      "translation": "...Kud was smiling.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:157",
+      "speaker_original": "",
+      "original": "あんなに憔悴しきっていたクドの笑顔。",
+      "translation": "I could see the haggard look on her face.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:158",
+      "speaker_original": "",
+      "original": "そんなクドの笑顔を前にして、僕も自然と笑みを浮かべていた。",
+      "translation": "I couldn't help but smile in the face of her smile.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:159",
+      "speaker_original": "",
+      "original": "何か大事な物を削りながら…。",
+      "translation": "I'm scraping away at something important...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:160",
+      "speaker_original": "",
+      "original": "偽りの時間に絡まれながら…。",
+      "translation": "I was caught up in the false time...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:161",
+      "speaker_original": "",
+      "original": "それでも、今笑顔を取り戻したクドを見て…。",
+      "translation": "And yet, when I saw her smile again...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:162",
+      "speaker_original": "",
+      "original": "僕は偽りの笑顔を浮かべる。",
+      "translation": "I gave a fake smile.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:163",
+      "speaker_original": "",
+      "original": "違う…。",
+      "translation": "I'm not...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:164",
+      "speaker_original": "",
+      "original": "…本心なんだ…。",
+      "translation": "...I really mean it...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:165",
+      "speaker_original": "",
+      "original": "僕は今、心の底から笑顔なんだ。",
+      "translation": "I'm smiling from the bottom of my heart right now.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:166",
+      "speaker_original": "",
+      "original": "そう──[cut]強く強く言い聞かせた。",
+      "translation": "That's right--[cut]I told myself over and over.",
+      "status": "draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:167",
+      "speaker_original": "",
+      "original": "そう──強く[cut]強く言い聞かせた。",
+      "translation": "That's right--I told myself[cut]over and over.",
+      "status": "draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:168",
+      "speaker_original": "",
+      "original": "そう──強く強く言い聞かせた。",
+      "translation": "I told her that firmly and firmly.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:169",
+      "speaker_original": "",
+      "original": "手元に置いたデジタル時計が、日付が変わったことを知らせる。",
+      "translation": "The digital clock in my hand tells me that the date has changed.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:170",
+      "speaker_original": "",
+      "original": "クドはどんな気持ちで短文を見ているだろうか。",
+      "translation": "I wonder how Kud feels as she looks at the short passage.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:171",
+      "speaker_original": "",
+      "original": "想像してみた。",
+      "translation": "I tried imagining it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:172",
+      "speaker_original": "",
+      "original": "あの笑顔…。",
+      "translation": "A smile like that...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:173",
+      "speaker_original": "",
+      "original": "おかあさんからのメッセージだと信じて疑わない純真なまなざし。",
+      "translation": "I don't doubt that it's a message from my mother.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:174",
+      "speaker_original": "理樹",
+      "original": "（…ひょっとして…残酷すぎるんじゃないだろうか…）",
+      "translation": "(...Could it be... that she's being too cruel...?)",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:175",
+      "speaker_original": "",
+      "original": "いつか遠い未来に、真実をクドが知ったとしても、謝る必要なんかないはずだ。",
+      "translation": "I don't think there's any need for Kud to apologize if she finds out the truth in the distant future.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I don't think there's any need for Kud to apologize if she finds out the truth in the..."
+    },
+    {
+      "id": "seen5002:176",
+      "speaker_original": "",
+      "original": "人を癒す嘘がある。",
+      "translation": "I have a lie that heals people.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:177",
+      "speaker_original": "",
+      "original": "信じていない言葉でも、ひとを動かすことだってできる。",
+      "translation": "I can move people even if I don't believe them.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:178",
+      "speaker_original": "",
+      "original": "空々しい嘘が満ちる世界。",
+      "translation": "A world filled with empty lies.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:179",
+      "speaker_original": "",
+      "original": "僕は、そのたくさんいる世界中の嘘つきと同じことをしているだけだ。",
+      "translation": "I'm just doing the same thing as all the other liars in the world.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:180",
+      "speaker_original": "理樹",
+      "original": "（…ひどい選択だ…）",
+      "translation": "(...That's a terrible choice...)",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:181",
+      "speaker_original": "",
+      "original": "そんなのは今更だ！",
+      "translation": "It's too late for that now!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:182",
+      "speaker_original": "",
+      "original": "首を振って思考を追い出す。",
+      "translation": "I shake my head to drive away my thoughts.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:183",
+      "speaker_original": "",
+      "original": "今日も、交信を求める英文を送信する。",
+      "translation": "I send another English letter asking for communication today.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:184",
+      "speaker_original": "",
+      "original": "何かなりたいものがあったはずだった。",
+      "translation": "I was sure there was something I wanted to do.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:185",
+      "speaker_original": "",
+      "original": "僕は誰かにそう訴えていた。",
+      "translation": "I was appealing to someone.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:186",
+      "speaker_original": "",
+      "original": "やりたいことがある。",
+      "translation": "I have something I want to do.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:187",
+      "speaker_original": "",
+      "original": "『なれるといいね』",
+      "translation": "I hope you'll become one.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:188",
+      "speaker_original": "",
+      "original": "がんばりなさい、とその誰かは僕に言ってくれた気がする…。",
+      "translation": "I feel like someone told me to do my best...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:189",
+      "speaker_original": "理樹",
+      "original": "「…っ！」",
+      "translation": "...!",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:190",
+      "speaker_original": "",
+      "original": "はっと顔を上げる。",
+      "translation": "I look up with a start.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:191",
+      "speaker_original": "",
+      "original": "校舎の窓からは朝日が差し込んでいた。",
+      "translation": "I could see the morning sun shining through the windows of the building.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:192",
+      "speaker_original": "",
+      "original": "どうも眠ってしまっていたらしい。",
+      "translation": "I guess I fell asleep.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:193",
+      "speaker_original": "",
+      "original": "慌ててスケジュールデータを調べた。",
+      "translation": "I hastily checked the schedule data.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:194",
+      "speaker_original": "理樹",
+      "original": "「…よかった…」",
+      "translation": "...Thank goodness...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:195",
+      "speaker_original": "",
+      "original": "デジタル時計と見比べる。",
+      "translation": "I compare it to a digital clock.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:196",
+      "speaker_original": "",
+      "original": "眠りに落ちていたのはほんの数十分のことだったようだ。",
+      "translation": "I hadn't slept for more than ten minutes.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:197",
+      "speaker_original": "",
+      "original": "モジュールが次に接近する時間にはまだ余裕がある…。",
+      "translation": "I still have time before the module approaches...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:198",
+      "speaker_original": "理樹",
+      "original": "（今のうちにお腹に何か入れておこう…）",
+      "translation": "(I should put something in my stomach while I still can...)",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:199",
+      "speaker_original": "",
+      "original": "部室はしん、と静まり返っていた。",
+      "translation": "The clubroom was dead silent.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:200",
+      "speaker_original": "",
+      "original": "冷蔵庫を開ける。",
+      "translation": "I open the fridge.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:201",
+      "speaker_original": "理樹",
+      "original": "「…なにもないや…」",
+      "translation": "...There's nothing here...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:202",
+      "speaker_original": "",
+      "original": "仕方なくお湯を沸かし、カップラーメンを食べた。",
+      "translation": "I had no choice but to boil some water and eat some cup ramen.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:203",
+      "speaker_original": "理樹",
+      "original": "「…まずいな、これ…」",
+      "translation": "...This is bad...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:204",
+      "speaker_original": "",
+      "original": "夏休みに入る前は気に入っていた味だったのに。",
+      "translation": "It was a flavor I had liked before summer vacation began.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:205",
+      "speaker_original": "理樹",
+      "original": "「クドの作ってくれたご飯に慣れすぎてたのかな、僕…」",
+      "translation": "Maybe I was too used to the food you made for me...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:206",
+      "speaker_original": "",
+      "original": "それはただの炭水化物の塊でしかなかった。",
+      "translation": "It was nothing more than a lump of carbs.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:207",
+      "speaker_original": "",
+      "original": "あまりにまずくて舌に苦い。",
+      "translation": "It's so bad that it's bitter on my tongue.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:208",
+      "speaker_original": "理樹",
+      "original": "「……」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:209",
+      "speaker_original": "",
+      "original": "半分も食べないうちに、箸が動かなくなった。",
+      "translation": "I stopped moving my chopsticks before I could even eat half of it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:210",
+      "speaker_original": "",
+      "original": "食欲が却って減ってしまった感じだ…。",
+      "translation": "I feel like I've lost my appetite...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:211",
+      "speaker_original": "",
+      "original": "食べ残りをごみ箱に捨てた。",
+      "translation": "I threw the rest of the food into the trash.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:212",
+      "speaker_original": "",
+      "original": "誰もいないベンチにからだを預ける。",
+      "translation": "I lean against the empty bench.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:213",
+      "speaker_original": "",
+      "original": "見上げた空は雲があるけれど青空だった。",
+      "translation": "I looked up at the sky, where there were clouds, but it was blue.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:214",
+      "speaker_original": "",
+      "original": "このずっと上に、ひとり取り残されたひとがいる。",
+      "translation": "I've been left alone all this time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:215",
+      "speaker_original": "",
+      "original": "そのひとが助かる可能性はない。",
+      "translation": "I don't think that person will be saved.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:216",
+      "speaker_original": "",
+      "original": "世界中が手段を模索していることだろう。",
+      "translation": "I'm sure the whole world is searching for a way to do it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:217",
+      "speaker_original": "",
+      "original": "でも、ラジオでは生存は絶望的だろう、と告げていた。",
+      "translation": "But\" the radio said, \"surviving is probably hopeless.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:218",
+      "speaker_original": "",
+      "original": "ヴァウ。",
+      "translation": "Woof.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:219",
+      "speaker_original": "",
+      "original": "グラウンドへやってきた僕を迎えたのはヴェルカだった。",
+      "translation": "It was Belka who greeted me when I arrived at the field.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:220",
+      "speaker_original": "理樹",
+      "original": "「…ご主人さまはいるの、ヴェルカ？」",
+      "translation": "...Is Master here, Belka?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:221",
+      "speaker_original": "",
+      "original": "ヴァー。",
+      "translation": "VER.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:222",
+      "speaker_original": "理樹",
+      "original": "「そっか。いないのか」",
+      "translation": "I see. So she's not here.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:223",
+      "speaker_original": "",
+      "original": "僕にはヴェルカの言っていることはわからないけれど。",
+      "translation": "I don't understand what Belka is saying, though.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:224",
+      "speaker_original": "",
+      "original": "なんとなく『いないよ』と言われた気がした。",
+      "translation": "I don't have one,\" I felt like she'd said.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:225",
+      "speaker_original": "理樹",
+      "original": "「ストレルカはまだ治療中だよ」",
+      "translation": "Streka's still being treated.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:226",
+      "speaker_original": "",
+      "original": "ヴァウヴァウ。",
+      "translation": "Vau-vau.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:227",
+      "speaker_original": "理樹",
+      "original": "「ん…早く治るといいね」",
+      "translation": "Mm... I hope it heals soon.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:228",
+      "speaker_original": "",
+      "original": "ヴァ～。",
+      "translation": "AAAh.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:229",
+      "speaker_original": "",
+      "original": "くるくるとヴェルカは僕の周りを回る。",
+      "translation": "Circling around, Belka circled around me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:230",
+      "speaker_original": "",
+      "original": "ヴァウヴァウ！",
+      "translation": "Wow!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:231",
+      "speaker_original": "理樹",
+      "original": "「…？」",
+      "translation": "...?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:232",
+      "speaker_original": "",
+      "original": "ヴ～…。",
+      "translation": "Vuuuu...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:233",
+      "speaker_original": "理樹",
+      "original": "「怒ってるのかな」",
+      "translation": "I wonder if she's mad.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:234",
+      "speaker_original": "",
+      "original": "ヴェルカは鼻のあたりに皺を寄せてうなっている。",
+      "translation": "I can see Belka furrowing his nose and grunting.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:235",
+      "speaker_original": "",
+      "original": "ちらりと見える白い犬歯からすると、やっぱり怒っているのかもしれない。",
+      "translation": "I could see a glimpse of her white canines, so maybe she was angry after all.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:236",
+      "speaker_original": "",
+      "original": "視界の隅を、白いものが横切る。",
+      "translation": "I see something white out of the corner of my eye.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:237",
+      "speaker_original": "理樹",
+      "original": "「…？」",
+      "translation": "...?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:238",
+      "speaker_original": "",
+      "original": "白衣を着た氷室さんだった。",
+      "translation": "It was Himuro-san, wearing a white coat.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:239",
+      "speaker_original": "理樹",
+      "original": "「氷室さん！」",
+      "translation": "Himuro!",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:240",
+      "speaker_original": "",
+      "original": "僕が声を掛けると彼女は立ち止まった。",
+      "translation": "I called out to her, and she stopped.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:241",
+      "speaker_original": "氷室",
+      "original": "「…ひどい顔ね、直枝くん」",
+      "translation": "...You look awful, Naoe-kun.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:242",
+      "speaker_original": "理樹",
+      "original": "「ひとのこと言えませんよ、あなたも」",
+      "translation": "I can't say anything terrible about you.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:243",
+      "speaker_original": "氷室",
+      "original": "「そうかもね」",
+      "translation": "Maybe so.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:244",
+      "speaker_original": "",
+      "original": "氷室さんが片手に持っているのは小さな鞄だった。",
+      "translation": "A small bag was in Himuro's hand.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:245",
+      "speaker_original": "理樹",
+      "original": "「…どこか行くんですか？」",
+      "translation": "...Are you going somewhere?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:246",
+      "speaker_original": "氷室",
+      "original": "「うん。病院へ」",
+      "translation": "Yeah. To the hospital.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:247",
+      "speaker_original": "理樹",
+      "original": "「…病院…？　どこか悪いんですか」",
+      "translation": "...A hospital...? Is there something wrong with that?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:248",
+      "speaker_original": "氷室",
+      "original": "「実は病気持ちなのよ、私は」",
+      "translation": "I'm actually sick.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:249",
+      "speaker_original": "氷室",
+      "original": "「死ぬほどじゃないけどね」",
+      "translation": "Not to the point of dying, though.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:250",
+      "speaker_original": "理樹",
+      "original": "「…そんな」",
+      "translation": "...No way.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:251",
+      "speaker_original": "理樹",
+      "original": "「クドに黙って行くんですか」",
+      "translation": "Are you going to go without telling Kud?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:252",
+      "speaker_original": "氷室",
+      "original": "「そうなるわね」",
+      "translation": "Yeah, that's how it'll be.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:253",
+      "speaker_original": "",
+      "original": "氷室さんは髪の毛をかきあげて、どこか遠いところを見るような目をした。",
+      "translation": "I could see Himuro brushing her hair back, looking at me as if she were looking somewhere far away.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I could see Himuro brushing her hair back, looking at me as if she were looking somewhere..."
+    },
+    {
+      "id": "seen5002:254",
+      "speaker_original": "氷室",
+      "original": "「あの子が故郷を出たときも、私に何も言わなかったから…」",
+      "translation": "When she left her hometown, she didn't say anything to me...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:255",
+      "speaker_original": "氷室",
+      "original": "「これでおあいこね…」",
+      "translation": "Now we're even...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:256",
+      "speaker_original": "理樹",
+      "original": "「……氷室さん」",
+      "translation": "......Himuro",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:257",
+      "speaker_original": "氷室",
+      "original": "「ごめんね」",
+      "translation": "I'm sorry.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:258",
+      "speaker_original": "理樹",
+      "original": "「どうして謝るんです」",
+      "translation": "Why are you apologizing?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:259",
+      "speaker_original": "氷室",
+      "original": "「ここまで引っかき回しておいて…今更ではあるんだけど…」",
+      "translation": "It's a little late to be saying this... after you've stirred things up so much...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:260",
+      "speaker_original": "氷室",
+      "original": "「やっぱり謝っておこうと思うの」",
+      "translation": "I think I'll apologize after all.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:261",
+      "speaker_original": "氷室",
+      "original": "「ごめんなさい」",
+      "translation": "I'm sorry.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:262",
+      "speaker_original": "",
+      "original": "深々と、年上のそのひとは頭を下げた。",
+      "translation": "The older one bowed deeply.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:263",
+      "speaker_original": "氷室",
+      "original": "「結末を見る勇気がないの、私は」",
+      "translation": "I don't have the courage to see the end.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:264",
+      "speaker_original": "氷室",
+      "original": "「偉そうなことを言って、その程度なんだわ」",
+      "translation": "That's all you have to say for acting so high and mighty.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:265",
+      "speaker_original": "氷室",
+      "original": "「リャーチカに説教する資格なんて本当はないのに…ひどい先輩もいたものね」",
+      "translation": "I don't have the right to lecture you, Ryachika... but you were awful, Senpai.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:266",
+      "speaker_original": "",
+      "original": "くっく、と自虐的に氷室さんは笑った。",
+      "translation": "Heh heh.\" Himuro laughed self-deprecatingly.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:267",
+      "speaker_original": "氷室",
+      "original": "「直枝くん、あなたがよければだけど、あの子に伝えて欲しいの」",
+      "translation": "Naoe-kun, if you don't mind, I want you to tell her.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:268",
+      "speaker_original": "理樹",
+      "original": "「…何を、です？」",
+      "translation": "...What are you talking about?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:269",
+      "speaker_original": "氷室",
+      "original": "「楽しかったって」",
+      "translation": "She said it was fun.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:270",
+      "speaker_original": "理樹",
+      "original": "「…え？」",
+      "translation": "...Huh?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:271",
+      "speaker_original": "氷室",
+      "original": "「私もひとりだったの。故郷の学校から退学勧告をくらってからはね、ずっとひとりだった」",
+      "translation": "I was alone too. Ever since I was told by my home school to drop out, I've been alone.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:272",
+      "speaker_original": "氷室",
+      "original": "「居場所がなかったのよ。私の父も母も亡くなっていたし…親戚は縁遠かったわ」",
+      "translation": "I didn't have a place to belong. My mother and father were dead... and my relatives weren't related.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I didn't have a place to belong. My mother and father were dead... and my relatives..."
+    },
+    {
+      "id": "seen5002:273",
+      "speaker_original": "氷室",
+      "original": "「保護者だったひとは…」",
+      "translation": "The person who was your guardian...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:274",
+      "speaker_original": "",
+      "original": "氷室さんは空を見上げた。",
+      "translation": "Heimuro looked up at the sky.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:275",
+      "speaker_original": "理樹",
+      "original": "「保護者…って、もしかして…」",
+      "translation": "A guardian... Wait, could it be...?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:276",
+      "speaker_original": "氷室",
+      "original": "「言わなくていいわ、直枝くん。もう終わってしまうことだし…」",
+      "translation": "You don't have to say it, Naoe-kun. It's already over...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:277",
+      "speaker_original": "氷室",
+      "original": "「そんなひとりの私はね、きっとこの夏を忘れない」",
+      "translation": "I'm sure I'll never forget this summer.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:278",
+      "speaker_original": "氷室",
+      "original": "「本当に楽しかった、って…そう伝えてくれない？」",
+      "translation": "Could you tell her... that it was really fun?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:279",
+      "speaker_original": "理樹",
+      "original": "「…氷室さんが直に言ってあげたほうがいいと…思います」",
+      "translation": "...Himuro-san... I think you should tell her directly.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:280",
+      "speaker_original": "氷室",
+      "original": "「言ったでしょ、資格がないって」",
+      "translation": "I told you, I'm not qualified.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:281",
+      "speaker_original": "",
+      "original": "うっすらと氷室さんは笑った。",
+      "translation": "A faint smile spread across Himuro's face.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:282",
+      "speaker_original": "氷室",
+      "original": "「じゃ、さようなら」",
+      "translation": "Okay, goodbye.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:283",
+      "speaker_original": "氷室",
+      "original": "「もう二度と会うことはないだろうけど」",
+      "translation": "I don't think we'll ever meet again.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:284",
+      "speaker_original": "",
+      "original": "それだけ言って氷室さんは歩き出した。",
+      "translation": "I'm sorry,\" Himuro said, and started walking.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:285",
+      "speaker_original": "氷室",
+      "original": "「そうだ」",
+      "translation": "That's right.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:286",
+      "speaker_original": "",
+      "original": "不意に氷室さんは立ち止まった。",
+      "translation": "Abruptly, Himuro came to a stop.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:287",
+      "speaker_original": "理樹",
+      "original": "「…なんです？」",
+      "translation": "...What is it?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:288",
+      "speaker_original": "氷室",
+      "original": "「もう会うことはないだろうから…教えてあげる」",
+      "translation": "I don't think we'll ever meet again... so I'll tell you.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:289",
+      "speaker_original": "",
+      "original": "ざぁ、と風が吹いた。",
+      "translation": "A gust of wind blows.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:290",
+      "speaker_original": "",
+      "original": "ぱたぱたと白衣の裾が揺れる。",
+      "translation": "The hem of her white coat fluttered.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:291",
+      "speaker_original": "",
+      "original": "クドのマントとは違って、それは緩やかに翻ったりはしなかった。",
+      "translation": "It wasn't like Kud's cape, but it didn't flutter gently.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:292",
+      "speaker_original": "",
+      "original": "地面に縛られたかのように、小さく揺れるだけだ。",
+      "translation": "It only shook a little, as if bound to the ground.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:293",
+      "speaker_original": "氷室",
+      "original": "「家族しか教えない名前」",
+      "translation": "A name that only family would know.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:294",
+      "speaker_original": "氷室",
+      "original": "「私はリャーチカの姉でいようと思っていた」",
+      "translation": "I was thinking of being Ryachika's older sister.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:295",
+      "speaker_original": "氷室",
+      "original": "「あのひともそう願い望んでくれたし、あの子も私を慕ってくれた」",
+      "translation": "She wished for it, and she adored me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:296",
+      "speaker_original": "氷室",
+      "original": "「あの子の家族みたいなものに…なりたかったな」",
+      "translation": "I wanted to be like her family...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:297",
+      "speaker_original": "",
+      "original": "もうなれないけど、と氷室さんは呟く。",
+      "translation": "I can't be one anymore,\" Himuro muttered.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:298",
+      "speaker_original": "理樹",
+      "original": "「…なれますよ。いや、なっていた」",
+      "translation": "...I can. No, I can.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:299",
+      "speaker_original": "理樹",
+      "original": "「あなたはクドのことをよく知ってた。きっと僕以上に」",
+      "translation": "You knew Kud better than I did. I'm sure you knew her better than me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:300",
+      "speaker_original": "理樹",
+      "original": "「立ち止まってしまうクドを引っかき回し、突き動かし、そして飛ぶために背を押しに来たんだ」",
+      "translation": "I came to stir up Kud, who was standing still, to push her, and then to push her back to fly.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:301",
+      "speaker_original": "",
+      "original": "そこまで他人のためにできるひとは少ない。",
+      "translation": "I don't think many people can do that much for other people.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:302",
+      "speaker_original": "",
+      "original": "家族になろうとまでしたその想いは、消えようとしている。",
+      "translation": "I'm trying to erase the feelings I've been trying to become a family with.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:303",
+      "speaker_original": "氷室",
+      "original": "「もうなれないのよ」",
+      "translation": "I can't become one anymore.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:304",
+      "speaker_original": "",
+      "original": "氷室さんは繰り返す。",
+      "translation": "He repeated himself.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:305",
+      "speaker_original": "氷室",
+      "original": "「私自身があの子にふさわしくないとそう結論づけた」",
+      "translation": "I concluded that I was not worthy of her.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:306",
+      "speaker_original": "氷室",
+      "original": "「ただ、それだけ。でもね」",
+      "translation": "That's all. But...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:307",
+      "speaker_original": "氷室",
+      "original": "「その代わりに直枝くん。あなたに教えておくわ」",
+      "translation": "Instead, Naoe-kun, I'll tell you.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:308",
+      "speaker_original": "理樹",
+      "original": "「代償行為のつもりですか」",
+      "translation": "Are you trying to make it up to me?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:309",
+      "speaker_original": "氷室",
+      "original": "「それぐらいは許してよ。もう二度と会えないんだから」",
+      "translation": "Forgive me for that. I'll never see you again.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:310",
+      "speaker_original": "理樹",
+      "original": "「氷室さん…」",
+      "translation": "Himuro...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:311",
+      "speaker_original": "氷室",
+      "original": "「私の名前」",
+      "translation": "My name.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:312",
+      "speaker_original": "氷室",
+      "original": "「憂希はね、いつか日本に帰ったときのためにって、父がつけてくれた名前」",
+      "translation": "Uiki is the name my father gave me, just in case I ever return to Japan.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:313",
+      "speaker_original": "氷室",
+      "original": "「生まれた国では――」",
+      "translation": "In the country where I was born...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:314",
+      "speaker_original": "氷室",
+      "original": "「――『アルビナ』って呼ばれてた」",
+      "translation": "...They called me Albina.'",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:315",
+      "speaker_original": "氷室",
+      "original": "「アルビナ・セルゲイエヴナ・コロリョワ」",
+      "translation": "Albina Sergeievna Kororyova.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:316",
+      "speaker_original": "氷室",
+      "original": "「飛べないアルビナ。白子のアルビナ」",
+      "translation": "An albina who can't fly. An albina with a white child.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:317",
+      "speaker_original": "理樹",
+      "original": "「…どういう意味です、それは…？」",
+      "translation": "...What does that mean...?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:318",
+      "speaker_original": "氷室",
+      "original": "「べつに意味なんてないのよ、もう」",
+      "translation": "There's no point in doing that.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:319",
+      "speaker_original": "氷室",
+      "original": "「私の選択肢はもう潰れてしまって…その先はないから」",
+      "translation": "I've lost all my options... and there's no future for me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:320",
+      "speaker_original": "氷室",
+      "original": "「全ての意味は喪失してしまってる」",
+      "translation": "I've lost all meaning.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:321",
+      "speaker_original": "氷室",
+      "original": "「だからこれは八つ当たり。愚痴みたいなもの」",
+      "translation": "I'm taking this out on you. It's like complaining.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:322",
+      "speaker_original": "氷室",
+      "original": "「私は飛べなくて、飛べないままで、消えていく」",
+      "translation": "I can't fly, and I can't, and I'm going to disappear.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:323",
+      "speaker_original": "氷室",
+      "original": "「でもね、直枝くん」",
+      "translation": "But Naoe-kun...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:324",
+      "speaker_original": "氷室",
+      "original": "「ここに来てよかった」",
+      "translation": "I'm glad I came here.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:325",
+      "speaker_original": "氷室",
+      "original": "「リャーチカと話せて良かった」",
+      "translation": "I'm glad I got to talk to Ryachika.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:326",
+      "speaker_original": "氷室",
+      "original": "「他の人たちにも、どうかよろしくと、伝えてほしい」",
+      "translation": "I want you to tell the others to give your regards.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:327",
+      "speaker_original": "氷室",
+      "original": "「Прощай（さようなら）」",
+      "translation": "Such as I did before.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:328",
+      "speaker_original": "",
+      "original": "それだけ口にすると、氷室さんは歩き出した。",
+      "translation": "I said that much, and Himuro started walking.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:329",
+      "speaker_original": "",
+      "original": "有無を言わせず、声を掛ける隙すら見せず。",
+      "translation": "I didn't say a word, and I didn't see an opening to call out to her.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:330",
+      "speaker_original": "",
+      "original": "ヴァウ！",
+      "translation": "Woof!",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:331",
+      "speaker_original": "",
+      "original": "ヴェルカが吠えても、氷室さんは振り返りもしなかった。",
+      "translation": "I heard Belka bark, but Himuro didn't even turn around.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:332",
+      "speaker_original": "",
+      "original": "[center]『電池と酸素の残量は…』[/center]",
+      "translation": "[center]Battery and oxygen remaining...[/center]",
+      "status": "draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:333",
+      "speaker_original": "",
+      "original": "[center]『交信求む』[/center]",
+      "translation": "[center]Requesting contact.[/center]",
+      "status": "draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:334",
+      "speaker_original": "",
+      "original": "ダミーデータを送信。",
+      "translation": "I'm sending the dummy data.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:335",
+      "speaker_original": "",
+      "original": "ボタンを押すときに心はざわめかなくなった。",
+      "translation": "I can't feel my heart stirring when I press the button.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:336",
+      "speaker_original": "",
+      "original": "氷室さんも消えたこの学校で、僕はただひとりクドと切れそうなやりとりをしている。",
+      "translation": "I was the only one having a conversation with Kud at this school, where Himuro-san had disappeared.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I was the only one having a conversation with Kud at this school, where Himuro-san had..."
+    },
+    {
+      "id": "seen5002:337",
+      "speaker_original": "",
+      "original": "モニタにはクドからのメッセージが表示されている。",
+      "translation": "I saw a message from Kud on the monitor.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:338",
+      "speaker_original": "",
+      "original": "[center]『おかあさん、聞こえていますか』[/center]",
+      "translation": "[center]Mom, can you hear me?[/center]",
+      "status": "draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:339",
+      "speaker_original": "",
+      "original": "[center]『見えていますか』[/center]",
+      "translation": "[center]Can you see me?[/center]",
+      "status": "draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:340",
+      "speaker_original": "",
+      "original": "[center]『伝わっていますか』[/center]",
+      "translation": "[center]Is this reaching you?[/center]",
+      "status": "draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:341",
+      "speaker_original": "",
+      "original": "[center]『だいじょうぶですか』[/center]",
+      "translation": "[center]Are you all right?[/center]",
+      "status": "draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:342",
+      "speaker_original": "",
+      "original": "[center]『さむくないですか』[/center]",
+      "translation": "[center]Are you cold?[/center]",
+      "status": "draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:343",
+      "speaker_original": "",
+      "original": "[center]『苦しくないですか』[/center]",
+      "translation": "[center]Are you in pain?[/center]",
+      "status": "draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:344",
+      "speaker_original": "",
+      "original": "でも、クドのメッセージを見るたびに、心が悲鳴を上げる。",
+      "translation": "But every time I saw Kud's message, my heart screamed.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:345",
+      "speaker_original": "",
+      "original": "だって、それは昔の僕が両親に投げかけたのと同じせりふだったから。",
+      "translation": "I mean, that was the same line I threw at my parents in the past.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:346",
+      "speaker_original": "",
+      "original": "返ってくることのない言葉を、それでも無駄だとわかっていても投げ続けた僕の言葉と同じだったから。",
+      "translation": "It was the same as my words, which never came back, but which I continued to throw even though I knew it was pointless.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "It was the same as my words, which never came back, but which I continued to throw even..."
+    },
+    {
+      "id": "seen5002:347",
+      "speaker_original": "理樹",
+      "original": "「…っ」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:348",
+      "speaker_original": "",
+      "original": "心が、からだが、そのメッセージを見たくなくて拒否する。",
+      "translation": "I refuse, not wanting to see the message.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:349",
+      "speaker_original": "",
+      "original": "モニタを見ているだけで、だらだらと冷や汗が流れて苦しかった。",
+      "translation": "It was painful just looking at the monitor, as cold sweat ran down my body.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:350",
+      "speaker_original": "",
+      "original": "ぽろぽろと零れる塩辛いものはなんだろう？",
+      "translation": "I wonder what the salty stuff that drips out is?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:351",
+      "speaker_original": "",
+      "original": "薄いかさぶたの張った傷跡に、塩をすり込まれるような感覚。",
+      "translation": "I felt like salt was being rubbed into a thin scab-covered scar.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:352",
+      "speaker_original": "理樹",
+      "original": "（僕は…）",
+      "translation": "(I...)",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:353",
+      "speaker_original": "",
+      "original": "何をしているんだろう。",
+      "translation": "I wonder what she's doing.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:354",
+      "speaker_original": "",
+      "original": "クドを救うためだったはずなのに…僕のほうが潰れそうだった。",
+      "translation": "I was supposed to be doing this to save Kud... but I felt like I was going to be the one to be crushed.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I was supposed to be doing this to save Kud... but I felt like I was going to be the one to be..."
+    },
+    {
+      "id": "seen5002:355",
+      "speaker_original": "",
+      "original": "深く、沈み込みそうな…ねむけが…する。",
+      "translation": "I feel like I'm going to sink deep... I'm sleepy...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:356",
+      "speaker_original": "理樹",
+      "original": "「っ！」",
+      "translation": "!",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:357",
+      "speaker_original": "",
+      "original": "ぎりぎりと歯を噛む。",
+      "translation": "I gritted my teeth.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:358",
+      "speaker_original": "",
+      "original": "唇を切ったのか、舌の上にのるのは血の味。",
+      "translation": "I must have cut my lips, because the taste of blood is on my tongue.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:359",
+      "speaker_original": "理樹",
+      "original": "「…だめだ…」",
+      "translation": "...I can't...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:360",
+      "speaker_original": "",
+      "original": "視界が…黒く…しずむ…。",
+      "translation": "I can see... black... and wet...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:361",
+      "speaker_original": "",
+      "original": "『一年に一回だけ嘘つきさんになっていい、とします』",
+      "translation": "Let's say you're allowed to be a liar once a year.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:362",
+      "speaker_original": "",
+      "original": "『一回嘘つきさんになったら…あとはほんとのことを話さなくちゃいけないのです』",
+      "translation": "Once I become a liar... I'll have to tell you the truth.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:363",
+      "speaker_original": "",
+      "original": "…ごめん、クド。",
+      "translation": "I'm sorry, Kud.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:364",
+      "speaker_original": "",
+      "original": "嘘つきさんになるのはとても辛いよ。",
+      "translation": "It's very painful to be a liar.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:365",
+      "speaker_original": "",
+      "original": "自分で選んだことなのに…すごく苦しいよ。",
+      "translation": "It's something I chose for myself... It's really painful.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:366",
+      "speaker_original": "",
+      "original": "それにとてもとても悲しい。",
+      "translation": "I'm also very, very sad.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:367",
+      "speaker_original": "",
+      "original": "こんな想いをするんだったら、嘘なんかつかなきゃ良かった…。",
+      "translation": "I shouldn't have lied if I was going to feel this way...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:368",
+      "speaker_original": "",
+      "original": "ぴ、ぴ、ぴ…",
+      "translation": "pi, pi, p...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:369",
+      "speaker_original": "",
+      "original": "電子音で目が覚めた。",
+      "translation": "I wake up to an electronic sound.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:370",
+      "speaker_original": "理樹",
+      "original": "「う…あ…」",
+      "translation": "Uh... ah...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:371",
+      "speaker_original": "",
+      "original": "世界からまるで色が抜けているようだ…。",
+      "translation": "It's as if the color is draining from the world...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:372",
+      "speaker_original": "",
+      "original": "コールタールの海に沈められたかのようにからだが重たい。",
+      "translation": "I felt heavy, as if I had been submerged in a sea of coal tar.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:373",
+      "speaker_original": "",
+      "original": "目の前のモニターを文字が流れる…。",
+      "translation": "I watched the screen in front of me as the words flowed...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:374",
+      "speaker_original": "",
+      "original": "眩しい文字が…。",
+      "translation": "radiant writing...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:375",
+      "speaker_original": "",
+      "original": "僕の目を焼くような白い文字がモニターを流れる…。",
+      "translation": "I could see the white letters burning in my eyes on the monitor...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:376",
+      "speaker_original": "理樹",
+      "original": "「う…う…」",
+      "translation": "Uu... uu...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:377",
+      "speaker_original": "",
+      "original": "ぶるぶるとこぶしが震えた。",
+      "translation": "trembled in my fists.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:378",
+      "speaker_original": "",
+      "original": "どうしてだろう。",
+      "translation": "I wonder why.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:379",
+      "speaker_original": "",
+      "original": "僕は、僕は――。",
+      "translation": "I, I...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:380",
+      "speaker_original": "理樹",
+      "original": "「うああぁぁぁぁーーーーーーーーーーっ！！」",
+      "translation": "Uwaaahhh!!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:381",
+      "speaker_original": "",
+      "original": "自分でも気がつかずに、絶叫していた。",
+      "translation": "I screamed, not even realizing it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:382",
+      "speaker_original": "クド",
+      "original": "「…っ！」",
+      "translation": "...!",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:383",
+      "speaker_original": "",
+      "original": "唇を噛みしめながら、震えた指で、祈りながら送信ボタンを押す。",
+      "translation": "I bite my lip, and with trembling fingers, I press the send button while praying.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:384",
+      "speaker_original": "",
+      "original": "押すたびに、数分のタイムラグ。",
+      "translation": "A few minutes of time lag pass with each push.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:385",
+      "speaker_original": "",
+      "original": "無反応。",
+      "translation": "No reaction.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:386",
+      "speaker_original": "",
+      "original": "　無反応。",
+      "translation": "No reaction.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:387",
+      "speaker_original": "",
+      "original": "　　無反応。",
+      "translation": "No reaction.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:388",
+      "speaker_original": "",
+      "original": "虚しく空電だけが飛び交う。",
+      "translation": "I can only see empty electricity flying around.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:389",
+      "speaker_original": "",
+      "original": "そのときだった。",
+      "translation": "It was then that...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:390",
+      "speaker_original": "理樹",
+      "original": "「…ねぇ、クド。どうして届くって信じられるのさ」",
+      "translation": "...Hey, Kud. How can you believe that?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:391",
+      "speaker_original": "",
+      "original": "リキの声が背後から聞こえた。",
+      "translation": "I heard Riki's voice from behind me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:392",
+      "speaker_original": "理樹",
+      "original": "「信じてないよね。ほんとうは、届くなんて信じてないよね」",
+      "translation": "You don't believe me, do you? You don't really believe that I can reach you.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:393",
+      "speaker_original": "",
+      "original": "聞こえたリキの声は、ずいぶん久しぶりに感じた。",
+      "translation": "It had been a long time since he'd heard Riki's voice.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:394",
+      "speaker_original": "",
+      "original": "ほんの少し前までずっと聞いていたのに。",
+      "translation": "I'd been listening for a while now.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:395",
+      "speaker_original": "クド",
+      "original": "「…もう嘘つきさんにはなれません…」",
+      "translation": "...I can't be a liar anymore...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:396",
+      "speaker_original": "理樹",
+      "original": "「…クド」",
+      "translation": "...Kud",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:397",
+      "speaker_original": "クド",
+      "original": "「リキに訊ねられたとき…嘘をつきました」",
+      "translation": "When Riki asked me that... I lied.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:398",
+      "speaker_original": "クド",
+      "original": "「ほんとは…諦めかけてました…」",
+      "translation": "Really... I was about to give up...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:399",
+      "speaker_original": "クド",
+      "original": "「だめなんだって…そう思ってました」",
+      "translation": "I thought... I couldn't do that.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:400",
+      "speaker_original": "クド",
+      "original": "「だから私」",
+      "translation": "That's why I",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:401",
+      "speaker_original": "クド",
+      "original": "「もうほんとうのことしか、言えないんです」",
+      "translation": "I can only tell you the truth now.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:402",
+      "speaker_original": "クド",
+      "original": "「もう一度同じことを訊かれたら…私はこう答えます」",
+      "translation": "If you ask me the same thing again... I'll answer.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:403",
+      "speaker_original": "クド",
+      "original": "「届くって、必ず届くって、私は信じています」",
+      "translation": "I believe that it will reach you, no matter what.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:404",
+      "speaker_original": "",
+      "original": "それは、ほんとうのことだろうか。",
+      "translation": "I wonder if that's true.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:405",
+      "speaker_original": "",
+      "original": "だって、今押したメッセージはどこへ向かっている？",
+      "translation": "I mean, where is the message I just pressed going?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:406",
+      "speaker_original": "",
+      "original": "｜送受信装置《テレメトリ》は沈黙したままだった。",
+      "translation": "The transmitter remained silent.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:407",
+      "speaker_original": "",
+      "original": "返事は、まだ来ない。",
+      "translation": "I haven't gotten a reply yet.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:408",
+      "speaker_original": "クド",
+      "original": "「…私は…」",
+      "translation": "...I...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:409",
+      "speaker_original": "",
+      "original": "情けない。",
+      "translation": "It's pathetic.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:410",
+      "speaker_original": "",
+      "original": "ほんとうに情けない。",
+      "translation": "I really am pathetic.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:411",
+      "speaker_original": "",
+      "original": "ボタンをただ押すだけなのに、それが怖くて、こわくて、でも、押すことしかできない。",
+      "translation": "I was just pressing the button, but I was scared, scared, but all I could do was press it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:412",
+      "speaker_original": "クド",
+      "original": "（あきらめたくない）",
+      "translation": "(I don't want to give up.)",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:413",
+      "speaker_original": "クド",
+      "original": "（私にしかできないことがあるはずだって、そう信じてる）",
+      "translation": "(I believe there are things only I can do.)",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:414",
+      "speaker_original": "",
+      "original": "もう嘘はつけないから、だからほんとうに信じているんだ、私は。",
+      "translation": "I can't lie anymore, so that's why I really believe in her.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:415",
+      "speaker_original": "",
+      "original": "雨が降り続く…。",
+      "translation": "It continued to rain...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:416",
+      "speaker_original": "",
+      "original": "空き地で目に入ったのはクドのちいさな後ろ姿。",
+      "translation": "A small figure of Kud caught my eye in the vacant lot.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:417",
+      "speaker_original": "",
+      "original": "濡れた地面に座り込んで、それでもあの機械と向き合っている。",
+      "translation": "It was sitting on the wet ground, but still facing that machine.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:418",
+      "speaker_original": "",
+      "original": "届かない叫び声を、あげ続けることに意味なんかない。",
+      "translation": "It's meaningless to keep screaming.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:419",
+      "speaker_original": "",
+      "original": "無駄なんだ。",
+      "translation": "It's pointless.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:420",
+      "speaker_original": "",
+      "original": "氷室さんだって言ってたじゃないか。",
+      "translation": "It was Himuro, wasn't it?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:421",
+      "speaker_original": "",
+      "original": "『広い海の中でひとりメガホン持って呼びかけようとする行為』",
+      "translation": "The act of holding a megaphone and trying to call out to one person in the vast ocean.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:422",
+      "speaker_original": "",
+      "original": "砂漠に落ちた真珠を探し出すようなものだ。",
+      "translation": "It's like looking for a pearl that fell into a desert.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:423",
+      "speaker_original": "",
+      "original": "星の王子様だってどこに降りたかわかりゃしない。",
+      "translation": "I don't even know where the prince of the stars went down to.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:424",
+      "speaker_original": "",
+      "original": "しかたがない。",
+      "translation": "I had no choice.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:425",
+      "speaker_original": "",
+      "original": "どんなことでも…何かを得るためには、犠牲がいつも求められる。",
+      "translation": "A sacrifice is always required to obtain something, no matter what.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:426",
+      "speaker_original": "",
+      "original": "片道切符で宇宙に打ち上げられた犬たちのように。",
+      "translation": "It was like the dogs that had been launched into space on a one-way ticket.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:427",
+      "speaker_original": "",
+      "original": "――どうして私はクドリャフカ、と名付けられたのでしょうか。",
+      "translation": "I wonder why I was named Kudryavka.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:428",
+      "speaker_original": "",
+      "original": "クドの口にしたいつかの疑問が脳裏によぎる。",
+      "translation": "I recalled the question Kud had asked me before.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:429",
+      "speaker_original": "",
+      "original": "還ってこなかった子の名前をつけたひとが、帰還できないまま消えてしまいそうになっている。",
+      "translation": "The person who named the child who hadn't returned was on the verge of disappearing without being able to return.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "The person who named the child who hadn't returned was on the verge of disappearing without..."
+    },
+    {
+      "id": "seen5002:430",
+      "speaker_original": "",
+      "original": "偉そうなことを言って、僕は誰も救えていない。",
+      "translation": "I was acting all high and mighty, but I couldn't save anyone.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:431",
+      "speaker_original": "",
+      "original": "小さな智恵を振り回して、それで何か成し得るのだろうか？",
+      "translation": "I wonder if I can accomplish anything by swinging my little wisdom around?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:432",
+      "speaker_original": "",
+      "original": "みんな慰めてくれるだろうか。",
+      "translation": "I wonder if they'll all comfort me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:433",
+      "speaker_original": "",
+      "original": "それでもいい、と。",
+      "translation": "That's fine,\" I said.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:434",
+      "speaker_original": "",
+      "original": "僕とクドのそばには答えを教えてくれるひとはいなかった。",
+      "translation": "I didn't have anyone by my side who would tell me the answer.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:435",
+      "speaker_original": "",
+      "original": "そして、僕とクドは初めて、お互いの答えがすれ違った。",
+      "translation": "And for the first time, Kud and I passed each other by each other's answers.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:436",
+      "speaker_original": "",
+      "original": "だから今の僕には、クドのちいさな背中を眺めていることしかできなかったんだ。",
+      "translation": "I couldn't do anything but stare at Kud's small back.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:437",
+      "speaker_original": "",
+      "original": "クドの手元のモニタ。",
+      "translation": "The monitor in Kud's hand.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:438",
+      "speaker_original": "",
+      "original": "その画面に、ゼロが並んでいる。",
+      "translation": "A line of zeroes is displayed on the screen.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:439",
+      "speaker_original": "",
+      "original": "軌道変更限界時間。",
+      "translation": "The time limit for changing trajectory.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:440",
+      "speaker_original": "",
+      "original": "ティ・マイナス・ゼロゼロゼロゼロゼロ。",
+      "translation": "Ti-minus-zero-zero- zero-zero-no",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:441",
+      "speaker_original": "",
+      "original": "その数字が目に入った途端。",
+      "translation": "The moment I saw those numbers...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:442",
+      "speaker_original": "",
+      "original": "僕の視界は全て真っ黒く塗りつぶされた。",
+      "translation": "I was completely painted black.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:443",
+      "speaker_original": "",
+      "original": "ざざっ…。",
+      "translation": "I'm not sure what to do...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:444",
+      "speaker_original": "",
+      "original": "ノイズが混じったラジオがニュースを告げている。",
+      "translation": "The radio, mixed with static, announced the news.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:445",
+      "speaker_original": "ラジオニュース",
+      "original": "「…北米航空宇宙防衛司令部は、ミール２モジュールの大気圏突入を確認したと発表しました」",
+      "translation": "...North American Aerospace Defense Command has confirmed that the Mir 2 module has entered the atmosphere.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "...North American Aerospace Defense Command has confirmed that the Mir 2 module has..."
+    },
+    {
+      "id": "seen5002:446",
+      "speaker_original": "ラジオニュース",
+      "original": "「数日中に、地球大気との摩擦により減速、モジュールは燃え尽きる見込みです…」",
+      "translation": "In a few days, the friction with the Earth's atmosphere will decelerate, and the module will burn out...",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "In a few days, the friction with the Earth's atmosphere will decelerate, and the module..."
+    },
+    {
+      "id": "seen5002:447",
+      "speaker_original": "",
+      "original": "ぴー…ざざっ…。",
+      "translation": "I'm not sure what to do...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:448",
+      "speaker_original": "ラジオニュース",
+      "original": "「…なおＴＡＳＡは………カヤ飛行士の死亡と２階級特進の発表を…」",
+      "translation": "...And the TASA... announced the death of Kaya Astronaut and the promotion of two ranks...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:449",
+      "speaker_original": "",
+      "original": "ざざっ。",
+      "translation": "I'm not sure what to do.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:450",
+      "speaker_original": "",
+      "original": "ラジオは、それきり沈黙した。",
+      "translation": "The radio fell silent after that.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:451",
+      "speaker_original": "",
+      "original": "――僕は弱かった。",
+      "translation": "?? I was weak.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:452",
+      "speaker_original": "",
+      "original": "多くのひとがそうであるように…弱いままだった。",
+      "translation": "I was still weak... just like many others.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:453",
+      "speaker_original": "",
+      "original": "大切な周りの人たちに、どんな顔をしたらいいのだろう。",
+      "translation": "I wonder what kind of face I should make to the people around me who are important to me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:454",
+      "speaker_original": "",
+      "original": "偉そうなことを言って、迷惑を掛けただけではないのか。",
+      "translation": "Aren't I just saying something high-and-mighty and causing trouble?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:455",
+      "speaker_original": "",
+      "original": "もっとやれることがあったんじゃないのか。",
+      "translation": "I thought there was something more I could do.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:456",
+      "speaker_original": "理樹",
+      "original": "（…それとも、僕は、やっぱり…）",
+      "translation": "(...Or maybe I really am...)",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:457",
+      "speaker_original": "",
+      "original": "もっと違う『何か』が無ければ強くなれなかったのだろうか…。",
+      "translation": "I wonder if I would have been able to get stronger without a different kind of 'something'...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:458",
+      "speaker_original": "",
+      "original": "誰かから手を引かれないと僕は強さを得ることはできなかったのだろうか…。",
+      "translation": "I wonder if I would have been able to gain strength without someone pulling my hand...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:459",
+      "speaker_original": "",
+      "original": "そうじゃないと誰かに言って欲しかった。",
+      "translation": "I wanted someone to tell me that wasn't it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:460",
+      "speaker_original": "理樹",
+      "original": "（…いや、違う。僕は…）",
+      "translation": "(...No, that's not it. I...)",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:461",
+      "speaker_original": "理樹",
+      "original": "（『そうじゃない』、と僕の言葉で世界に向けて言わなければならなかったんだ…）",
+      "translation": "(I had to tell the world with my own words that it wasn't...)",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:462",
+      "speaker_original": "",
+      "original": "僕はどこで間違えたのだろう――？",
+      "translation": "I wonder where I went wrong...?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:463",
+      "speaker_original": "",
+      "original": "その疑問は、もう解かれることはない。",
+      "translation": "I can't answer that question anymore.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen5002:464",
+      "speaker_original": "",
+      "original": "僕の意識はただ、黒くて深い暗やみの中で、問いかけることも出来ず――[cut]沈んだ。",
+      "translation": "Unable even to ask, my consciousness sank into the deep, black darkness--[cut]and faded away.",
+      "status": "draft",
+      "notes": ""
+    },
+    {
+      "id": "seen5002:465",
+      "speaker_original": "",
+      "original": "僕の意識はただ、黒くて深い暗やみの中で、問いかけることも出来ず――沈んだ。",
+      "translation": "Unable even to ask, my consciousness sank into the deep, black darkness and faded away.",
+      "status": "draft",
+      "notes": "Review shortened caption.",
+      "display_translation": "Unable even to ask, my consciousness sank into the deep, black darkness and..."
+    }
+  ]
+}

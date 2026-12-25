@@ -1,9 +1,76 @@
 # Font Notes and Typography Probe
 
-Font work is on hold while translation continues. The current build uses
+The current translation build uses
 full-width Latin, ASCII spaces, and 85% scale, chosen from probe case 4.
 "Font 4" in older filenames means that test profile, not a fourth font file.
-Proportional spacing is not implemented.
+Variable spacing is available as an optional runtime mod for the English build.
+
+## Nunito SemiBold for PPSSPP
+
+With the local `font-trial/Nunito-Compact.pgf` present, run:
+
+```sh
+python3 tools/play_nunito.py
+```
+
+This starts `Kud Wafter - English Draft.iso` from the project root with a temporary PPSSPP memory stick and NAND.
+It copies local settings, disables automatic firmware updates in that copy
+and loads only the Nunito spacing mod. Savedata, save states and textures
+are linked to the regular profile; saves persist, settings changes do not.
+Use New Game or an in-game save. Old save states can restore old metrics.
+Exit PPSSPP before switching games. A normal launch uses the original font.
+Use `--emulator` and `--iso` to override the local Linux defaults.
+
+To regenerate locally, install Pillow, supply `static/Nunito-SemiBold.ttf`
+from the Nunito distribution (see its OFL.txt) and use a new output path:
+
+```sh
+python3 tools/nunito_pgf.py --output font-trial/Nunito-Compact.pgf
+```
+
+The converter checks the exact source PGF hash and retains all 9,716
+untargeted records. The 62 full-width letters and digits use 20 px Nunito
+rasters fitted to the 18×18 cell. The game skips two extra rows for `gpq`
+and one for `jy`. The converter compensates in the top bearings and fits
+descenders into three rows below a shared baseline. Original PGF advances,
+shadow data and punctuation are retained. The launcher generates its own
+spacing table from the bitmap widths and left bearings at 15/18 scale.
+The generated file contains original system font data; keep it local.
+Tested on early dialogue in PPSSPP 2.0.1 only. Do not install in PSP flash0.
+PGF format reference: [PPSSPP Core/Font](https://github.com/hrydgard/ppsspp/tree/master/Core/Font).
+
+## English opening spacing mod
+
+Tested with PPSSPP 2.0.1 and `Kud Wafter - Opening 218 EN Font 4.iso`
+(ULJM06264 v1.03). With PPSSPP closed, copy [ULJM06264.ini](ULJM06264.ini)
+to `PSP/Cheats/` in the emulator's memory stick. If a file already exists,
+back it up and merge only the `_C1` section and its `_L` lines. Enable
+cheats in the game's settings, then start a New Game. No debugger is needed.
+To disable, turn off the entry and fully restart the game. Avoid loading
+save states taken with a different patch configuration: they contain RAM.
+
+This applies by game ID, including other ISOs with that same ID. Use only
+with v1.03. The mod assumes `08801000..0880106B` and `08801100..08801237`
+are unused. It checks the original instruction pair and the first word of
+each destination before installation. Avoid other mods sharing those areas.
+Physical PSP compatibility and other CWCheat implementations are untested.
+
+The final X writer at `0887F6D4` overwrites the preliminary X stored at
+`0887DC68`. The mod redirects the pair at `0887F6D0` to adjust the X
+coordinate and the step passed into the running cursor. It uses a signed
+pair of pixel deltas per CP932 key for 15×15 quads, preserving existing
+space adjustments. Other sizes and unmapped keys retain the engine's
+metrics. The engine also has separate branches, including special punctuation.
+The lookup uses dimensions and character keys, not scene IDs. Script line
+breaks, font data and the ISO are unchanged. Changing the PGF alone would
+leave the game's cursor calculation in place.
+
+Early dialogue was checked in the emulator. For example, in `My heart was
+pounding.` the relative X of `i` was 210 and the following `n` was 220,
+while the texture quads stayed 15×15. Static width estimates cover the
+218 translations. They cannot verify every engine branch, backlog layout,
+save/load or later scene transitions. Regenerate to a new file with
+`python3 tools/build_spacing.py new.ini` after adjusting the metrics.
 
 ## Run the Probe
 
@@ -235,9 +302,57 @@ hex) take separate branches that both add that same word (`08892B90` through
 `08892BB4`). Choosing ASCII spaces in case 4 therefore does not prove they are
 narrower on screen. The photo-based preference was not an advance measurement.
 
-Next steps, when font work resumes: confirm the active caller, inspect the
-layout-object values, and measure final scaled positions. There is no executable
-patch or working proportional renderer yet.
+### Dialogue spacing preview
+
+PPSSPP 2.0.1, ULJM06264 v1.03: the opening uses a different path from
+`08892C48`. At `088933CC` the game looks up the character in `a2`, with
+`s0` pointing to a 48-byte record. A cache miss can call the glyph builder
+at `08893464` (return `0889346C`). The renderer reads X at `088934D4`
+and adds the origin (12 in case 0); the right edge also includes the width.
+The object at `s4+24` hex still held 18 in case 0.
+
+| Record offset (hex) | Observed use |
+| --- | --- |
+| 04, 08 | signed 32-bit X, Y relative to origin |
+| 0C, 10 | quad width and height |
+| 14 | Y adjustment (3 at 85%, 0 at 100%) |
+| 24 | 16-bit character key before ASCII conversion |
+| 26 | 16-bit advance including a following space |
+
+All values below are in PSP coordinates before emulator display scaling.
+
+| Probe case | Quad | Letter step | Extra space | X of first i, W, m |
+| --- | --- | --- | --- | --- |
+| 0 | 15×15 | 15 | 15 | 0, 75, 150 |
+| 1 | 7×15 | 7 | 7 | 0, 35, 70 |
+| 2 | 18×18 | 18 | 18 | 0, 90, 180 |
+| 3 | 9×18 | 9 | 9 | 0, 45, 90 |
+| 4 | 15×15 | 15 | 7 | 0, 67, 134 |
+
+ASCII spaces **are** narrower here. ASCII letters also shrink horizontally
+even though the glyph builder later converts them to full-width characters.
+A write breakpoint on the first X stopped at `0887DC68`, copying `fp+C8`
+into the record. Instructions from `0887DBF4` through `0887DC04` calculate an advance at `fp+EA`
+and update `fp+94` on one path. Check other branches and wrapping before
+changing how the engine computes these values.
+
+To reproduce the temporary preview, use a separate PPSSPP profile with
+localhost-only debugging and the typography ISO. The optional Python
+dependency is `websockets` with `websockets.sync.client`.
+
+1. Start New Game. On case 3 (ASCII 100%), set a CPU breakpoint at
+   `088933CC` with condition `s2 == 0`. Advance to case 4 and leave it paused.
+2. Run `python3 tools/spacing_preview.py --port 45317` to inspect. Substitute
+   the configured debugger port. If the sample matches, repeat with `--apply`
+   to rewrite the temporary record buffer with adjusted X coordinates.
+3. Remove the breakpoint and resume. Compare with case 5, which also restores
+   full-width spaces. Restart the probe to discard the preview. Avoid saving
+   state during the experiment.
+
+The preview was verified visually and by RAM readback. The `i`, `W`, `m`
+steps are 6, 17, 16 with unchanged 15×15 quads. These are hand-tuned sample
+values. The preview leaves line breaks, advance fields and the ISO unchanged.
+It does not implement proportional wrapping, backlog layout or PSP support.
 
 Format reference: [PrototypeToolset](https://github.com/xmoezzz/PrototypeToolset),
 `ProtypePt2ToBMP.cpp`, blob `65409fae65f0cbc3d46185b10cedbebdc0f1d29e`.

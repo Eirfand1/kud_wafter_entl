@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "script": "start_d.psb",
+  "source_sha256": "03f352cd85d21e00edc7c2b57c4aa973c20e8c738b5b4ec5e254f1ef22fe43eb",
+  "messages": [
+    {
+      "id": "start_d:0",
+      "speaker_original": "",
+      "original": "イベントデバッグ開始",
+      "translation": "Event debugging started.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "start_d:12",
+      "speaker_original": "クド",
+      "original": "「さあ、冷める前に食べにいきましょう」",
+      "translation": "Now, let's go eat before it gets cold.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "start_d:13",
+      "speaker_original": "理樹",
+      "original": "「うん…」",
+      "translation": "Yeah...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "start_d:14",
+      "speaker_original": "",
+      "original": "結局パンツをポケットに忍ばせたまま、部屋を出ることになってしまった…。",
+      "translation": "I ended up leaving the room with my panties tucked into my pocket...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "start_d:15",
+      "speaker_original": "",
+      "original": "イベント開始待ち完了",
+      "translation": "Ready to start event.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "start_d:42",
+      "speaker_original": "",
+      "original": "デバッグ用起動スクリプト",
+      "translation": "Debug startup script.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "start_d:77",
+      "speaker_original": "三人",
+      "original": "「ちょっと黙ってて！」",
+      "translation": "Shut up for a second!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    }
+  ]
+}

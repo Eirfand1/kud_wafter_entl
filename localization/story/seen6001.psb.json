@@ -1,0 +1,1986 @@
+{
+  "format": 1,
+  "script": "seen6001.psb",
+  "source_sha256": "fdac77f92dc566ca0cf9e04bf969fe35dbf9c18832843f2521ffb02e813c78b2",
+  "messages": [
+    {
+      "id": "seen6001:0",
+      "speaker_original": "少女",
+      "original": "「パパー、はやくーぅっ」",
+      "translation": "Papa, hurry up!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:1",
+      "speaker_original": "",
+      "original": "数歩先で小さな女の子が手を振って僕を急かしている。",
+      "translation": "A few steps away, a small girl waved her hand and urged me to hurry.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:2",
+      "speaker_original": "理樹",
+      "original": "「こら、かーやーっ！」",
+      "translation": "Hey, Kaaa!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:3",
+      "speaker_original": "理樹",
+      "original": "「走っちゃだめだよー！　こけたら痛いよー？」",
+      "translation": "Don't run! It'll hurt if you fall over!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:4",
+      "speaker_original": "",
+      "original": "元気にぴょんぴょんジャンプする女の子。",
+      "translation": "The girl hops up and down energetically.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:5",
+      "speaker_original": "架夜",
+      "original": "「ぼくはーっ、だいじょーぶーぅっ！」",
+      "translation": "I'm... I'm fine!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:6",
+      "speaker_original": "架夜",
+      "original": "「わぁっ！」",
+      "translation": "Wow!",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:7",
+      "speaker_original": "",
+      "original": "言わないこっちゃない。",
+      "translation": "I'm not going to say it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:8",
+      "speaker_original": "",
+      "original": "僕は慌てて駆け寄った。",
+      "translation": "I hurried over to her.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:9",
+      "speaker_original": "理樹",
+      "original": "「だいじょうぶ？」",
+      "translation": "Are you okay?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:10",
+      "speaker_original": "架夜",
+      "original": "「……ーっ」",
+      "translation": "...!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:11",
+      "speaker_original": "架夜",
+      "original": "「…ぐすっ」",
+      "translation": "...*sniff*",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:12",
+      "speaker_original": "理樹",
+      "original": "「坂道で走るときは足下も注意しないといけないよ」",
+      "translation": "When you run on the hill, you have to watch your step.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:13",
+      "speaker_original": "架夜",
+      "original": "「ころぁないと、おもーたんだもん…」",
+      "translation": "If I don't kill you, I'll die...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:14",
+      "speaker_original": "",
+      "original": "すりむいた膝小僧は少し血がにじんでいる。",
+      "translation": "A bit of blood is seeping into the scraped-up knee boy.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:15",
+      "speaker_original": "理樹",
+      "original": "「ん、今度からは気をつけるといいよ」",
+      "translation": "Mm, you should be careful next time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:16",
+      "speaker_original": "架夜",
+      "original": "「…うん。ぉめんなさい、パパ…」",
+      "translation": "...Yeah. I'm sorry, Papa...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:17",
+      "speaker_original": "理樹",
+      "original": "「いーよ、怒ってないから」",
+      "translation": "It's fine. I'm not mad.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:18",
+      "speaker_original": "",
+      "original": "砂を払ってやり、ズボンからハンカチを取り出して膝小僧に巻いた。",
+      "translation": "I brushed off the sand, took a handkerchief out of my pants, and wrapped it around the knee boy.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I brushed off the sand, took a handkerchief out of my pants, and wrapped it around the..."
+    },
+    {
+      "id": "seen6001:19",
+      "speaker_original": "架夜",
+      "original": "「…ぅっくっ」",
+      "translation": "...Ukuh.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:20",
+      "speaker_original": "",
+      "original": "手当されたことで痛みをようやく感じたのだろう、涙がみるみる盛り上がる。",
+      "translation": "I guess she finally felt the pain from being treated, because her tears started to rise.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:21",
+      "speaker_original": "理樹",
+      "original": "「よいしょっ」",
+      "translation": "Here we go!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:22",
+      "speaker_original": "",
+      "original": "小さなからだを抱き上げる。",
+      "translation": "I pick up her small body.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:23",
+      "speaker_original": "架夜",
+      "original": "「わっ！」",
+      "translation": "Wah!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:24",
+      "speaker_original": "",
+      "original": "彼女は視界が一気に上がったことに驚きの声をあげる。",
+      "translation": "She cried out in surprise at the sudden increase in her field of vision.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:25",
+      "speaker_original": "架夜",
+      "original": "「わぁーっ！」",
+      "translation": "Wahhh!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:26",
+      "speaker_original": "",
+      "original": "そのことが痛みを忘れさせたのか、もう笑顔になっていた。",
+      "translation": "It must have made her forget the pain, because she was already smiling.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:27",
+      "speaker_original": "理樹",
+      "original": "「泣いたり笑ったり忙しい子だね、まったく」",
+      "translation": "She's such a busy girl, crying and laughing.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:28",
+      "speaker_original": "",
+      "original": "転職してから何かと忙しかったけど、ようやく落ち着くことができた今週、長めに休みを取ることにした。",
+      "translation": "I've been busy ever since I changed jobs, but now that I've finally calmed down, I've decided to take a long break this week.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I've been busy ever since I changed jobs, but now that I've finally calmed down, I've..."
+    },
+    {
+      "id": "seen6001:29",
+      "speaker_original": "",
+      "original": "理由はふたつある。",
+      "translation": "I had two reasons.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:30",
+      "speaker_original": "架夜",
+      "original": "「んーっ」",
+      "translation": "Mmmm...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:31",
+      "speaker_original": "",
+      "original": "抱き上げた僕のすぐそばには娘の顔。",
+      "translation": "I picked her up, and her face was right next to mine.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:32",
+      "speaker_original": "",
+      "original": "親指で涙をぬぐってやる。",
+      "translation": "I wiped away her tears with my thumb.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:33",
+      "speaker_original": "架夜",
+      "original": "「んんっ…」",
+      "translation": "Mmm...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:34",
+      "speaker_original": "",
+      "original": "理由のひとつめ。",
+      "translation": "The first reason.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:35",
+      "speaker_original": "",
+      "original": "久しぶりに娘と長い時間親子水入らずでいてあげたかったから。",
+      "translation": "It's been a long time since I've had a father-daughter relationship with my daughter.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:36",
+      "speaker_original": "",
+      "original": "普段も機構のオフィスに入り浸ってばかりいるこの子は、学校の裏山みたいな場所がすごく新鮮なのに違いない。",
+      "translation": "I'm sure this girl, who's usually stuck in and out of the Organization's office, finds the mountain-like place behind the school really refreshing.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I'm sure this girl, who's usually stuck in and out of the Organization's office, finds..."
+    },
+    {
+      "id": "seen6001:37",
+      "speaker_original": "理樹",
+      "original": "「もうちょっとでつくからね。よいしょっ」",
+      "translation": "I'll be done soon. Here we go!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:38",
+      "speaker_original": "架夜",
+      "original": "「パパ、すごいねー。どーしてだっこできるのー？」",
+      "translation": "Papa, you're amazing. How can you play?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:39",
+      "speaker_original": "架夜",
+      "original": "「さくらぐみのまーちゃんのパパはだっこでふらふらするんだってー」",
+      "translation": "Sakuragumi's mommy's dad is staggering in the middle of the street.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:40",
+      "speaker_original": "理樹",
+      "original": "「パパは筋肉を鍛えているんだよ」",
+      "translation": "Papa's training his muscles.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:41",
+      "speaker_original": "架夜",
+      "original": "「しってるーぅ。きんにくーきんにくー」",
+      "translation": "I know. *squeeze* *squeeeze*",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:42",
+      "speaker_original": "理樹",
+      "original": "「へんな歌を歌うのはママ譲りだなぁ」",
+      "translation": "It's Mama's turn to sing weird songs.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:43",
+      "speaker_original": "架夜",
+      "original": "「まさとおじさまにおしえてもらったー」",
+      "translation": "Masato-oji-sama taught me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:44",
+      "speaker_original": "理樹",
+      "original": "「真人なのっ！？」",
+      "translation": "Masato!?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:45",
+      "speaker_original": "架夜",
+      "original": "「ここはなぁに、パパ？」",
+      "translation": "What's this place, Papa?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:46",
+      "speaker_original": "理樹",
+      "original": "「秘密基地だよ」",
+      "translation": "It's a secret base.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:47",
+      "speaker_original": "架夜",
+      "original": "「ひみつきち？」",
+      "translation": "Himitsutsukichi?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:48",
+      "speaker_original": "理樹",
+      "original": "「そう。ママの秘密基地。いや、違うか。僕たちの秘密基地」",
+      "translation": "That's right. Mama's secret base. No, that's not it. Our secret base.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:49",
+      "speaker_original": "架夜",
+      "original": "「ふーん…でも、なにもないよ？」",
+      "translation": "Hmm... But there's nothing here.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:50",
+      "speaker_original": "理樹",
+      "original": "「昔は色々あったんだよ」",
+      "translation": "A lot of things happened in the past.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:51",
+      "speaker_original": "",
+      "original": "空き地を見渡す。",
+      "translation": "I look around the vacant lot.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:52",
+      "speaker_original": "",
+      "original": "ざぁざぁと風が木々を揺らす。",
+      "translation": "The wind rustles the trees.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:53",
+      "speaker_original": "架夜",
+      "original": "「ねー、パパ」",
+      "translation": "Hey, Papa.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:54",
+      "speaker_original": "理樹",
+      "original": "「んー？」",
+      "translation": "Hmm?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:55",
+      "speaker_original": "架夜",
+      "original": "「いつ、ママ、みえる？」",
+      "translation": "When will you see Mama?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:56",
+      "speaker_original": "理樹",
+      "original": "「もう少し時間があるよ」",
+      "translation": "We have a little more time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:57",
+      "speaker_original": "",
+      "original": "出がけにきちんと軌道を計算してきた。",
+      "translation": "I've been calculating the trajectory of the attack.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:58",
+      "speaker_original": "",
+      "original": "望遠鏡もなしでは小さな瞬きでしかないはずだけれど、視力が人並み以上にいいからなぁ、この子は。",
+      "translation": "I'm sure it's just a small blink without a telescope, but her eyesight is better than most people's.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I'm sure it's just a small blink without a telescope, but her eyesight is better than most..."
+    },
+    {
+      "id": "seen6001:59",
+      "speaker_original": "",
+      "original": "方角と高度さえぴったりあえば、見ることができるだろう。",
+      "translation": "I'll be able to see it as long as it fits perfectly with the direction and altitude.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:60",
+      "speaker_original": "理樹",
+      "original": "「それまでどうしていようか？」",
+      "translation": "What should we do until then?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:61",
+      "speaker_original": "架夜",
+      "original": "「ママのおはなし、してー」",
+      "translation": "Tell me, about Mama.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:62",
+      "speaker_original": "理樹",
+      "original": "「うん、いいよ。どこから話そうかな」",
+      "translation": "Yeah, it's fine. Where should I start?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:63",
+      "speaker_original": "",
+      "original": "もう何度も何度もした話。",
+      "translation": "I've told her this many times already.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:64",
+      "speaker_original": "",
+      "original": "この子のママこと、クドリャフカという女の子の話。",
+      "translation": "I'm talking about this girl's mom, Kudryavka.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:65",
+      "speaker_original": "理樹",
+      "original": "「…ママの名前の由来は知っているかい？」",
+      "translation": "...Do you know the origin of Mama's name?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:66",
+      "speaker_original": "架夜",
+      "original": "「うん！　さいしょにうちゅーにいったわんこのなまえ！」",
+      "translation": "Yeah! I went to the house in the end!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:67",
+      "speaker_original": "理樹",
+      "original": "「はい、よくできました」",
+      "translation": "Yes, well done.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:68",
+      "speaker_original": "",
+      "original": "くしゃくしゃと髪の毛をかき回す。",
+      "translation": "I ruffled her hair.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:69",
+      "speaker_original": "架夜",
+      "original": "「きゃーっ！」",
+      "translation": "Eek!",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:70",
+      "speaker_original": "架夜",
+      "original": "「えへへー。わふー！」",
+      "translation": "Ehehe. Wafuu!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:71",
+      "speaker_original": "理樹",
+      "original": "「口癖、すっかり移っちゃったね」",
+      "translation": "Your catchphrase has completely shifted.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:72",
+      "speaker_original": "架夜",
+      "original": "「わふ？」",
+      "translation": "Waf?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:73",
+      "speaker_original": "理樹",
+      "original": "「なんでもないよ」",
+      "translation": "It's nothing.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:74",
+      "speaker_original": "",
+      "original": "髪の毛をひたすらぐしゃぐしゃとかきまわす。",
+      "translation": "I continue to ruffle her hair.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:75",
+      "speaker_original": "架夜",
+      "original": "「わふーっ！　うふふふっ」",
+      "translation": "Wafuuu! Ufufufuu!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:76",
+      "speaker_original": "",
+      "original": "きゃっきゃ、とくすぐったそうに声を上げる娘としばらくそうしていた。",
+      "translation": "I stayed like that for a while with my daughter, who sounded ticklish.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:77",
+      "speaker_original": "",
+      "original": "娘も楽しいし、僕も楽しい。",
+      "translation": "I'm having fun with my daughter, and I'm enjoying myself too.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:78",
+      "speaker_original": "",
+      "original": "幸福な時間だ…。",
+      "translation": "It's a happy time...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:79",
+      "speaker_original": "理樹",
+      "original": "「…お日様沈むね」",
+      "translation": "...The sun's going down.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:80",
+      "speaker_original": "架夜",
+      "original": "「うんっ」",
+      "translation": "Yeah.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:81",
+      "speaker_original": "",
+      "original": "太陽はつるべ落としのようにするすると落ちていく。",
+      "translation": "The sun falls like a drop in the sky.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:82",
+      "speaker_original": "",
+      "original": "西が緩やかなオレンジ色になるのと同時に、東からはライラックブルーの帳が追いかけるように覆う。",
+      "translation": "A lilac-blue curtain chased after them from the east at the same time as the west turned a gentle orange.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "A lilac-blue curtain chased after them from the east at the same time as the west turned..."
+    },
+    {
+      "id": "seen6001:83",
+      "speaker_original": "",
+      "original": "ふと訊ねてみたくなった。",
+      "translation": "I suddenly wanted to ask.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:84",
+      "speaker_original": "理樹",
+      "original": "「一番星はどこかなー？」",
+      "translation": "Where's the first star?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:85",
+      "speaker_original": "架夜",
+      "original": "「あそこー！」",
+      "translation": "Over there!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:86",
+      "speaker_original": "",
+      "original": "僕が探し始めるそばからもう見つけて指差すさまにはいつも驚く。",
+      "translation": "I was always surprised to find her pointing at me as I started searching.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:87",
+      "speaker_original": "理樹",
+      "original": "「どうしてすぐ見つけられるのかな」",
+      "translation": "How can you find it so quickly?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:88",
+      "speaker_original": "架夜",
+      "original": "「ママにおしえてもらったもん！」",
+      "translation": "Mama taught me!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:89",
+      "speaker_original": "理樹",
+      "original": "「そかそか」",
+      "translation": "I see, I see.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:90",
+      "speaker_original": "",
+      "original": "腕時計を見た。",
+      "translation": "I looked at my wristwatch.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:91",
+      "speaker_original": "架夜",
+      "original": "「まだかなー、まだかなー」",
+      "translation": "Not yet, not yet.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:92",
+      "speaker_original": "",
+      "original": "僕の肩の上に手を置いて、ぴょんぴょんジャンプしている。",
+      "translation": "He was jumping up and down, his hand on my shoulder.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:93",
+      "speaker_original": "理樹",
+      "original": "「もう少しだよ。ほら、おいで」",
+      "translation": "Just a little more. Come on, come here.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:94",
+      "speaker_original": "架夜",
+      "original": "「っきゃーっ！」",
+      "translation": "Kyaaa!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:95",
+      "speaker_original": "",
+      "original": "脇の下に手を入れると、くすぐったいのか黄色い声を上げた。",
+      "translation": "I put my hand under her armpit, and she let out a shrill cry, perhaps because it tickled.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:96",
+      "speaker_original": "理樹",
+      "original": "「こら、暴れない」",
+      "translation": "Hey, don't struggle.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:97",
+      "speaker_original": "理樹",
+      "original": "「よいしょっ」",
+      "translation": "Here we go!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:98",
+      "speaker_original": "理樹",
+      "original": "「見逃しちゃだめだよ？」",
+      "translation": "Don't miss it, okay?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:99",
+      "speaker_original": "架夜",
+      "original": "「うんっ」",
+      "translation": "Yeah.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:100",
+      "speaker_original": "",
+      "original": "長い休みを取った理由のふたつめ。",
+      "translation": "The second reason I took a long break.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:101",
+      "speaker_original": "",
+      "original": "クドは今地上にはいない。",
+      "translation": "I don't think she's on the ground right now.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:102",
+      "speaker_original": "",
+      "original": "とうとう、というか、やっと、というか。",
+      "translation": "Finally,\" or rather, \"finally.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:103",
+      "speaker_original": "",
+      "original": "大気圏弾道飛行を何度も繰り返した果てに、クドは『そこ』にいた。",
+      "translation": "There\" was Kud, after flying through the atmosphere over and over again.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:104",
+      "speaker_original": "",
+      "original": "クドが今いるのは――。",
+      "translation": "I'm sure she's...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:105",
+      "speaker_original": "",
+      "original": "――新しい宇宙ステーションの基となる軌道衛星だった。",
+      "translation": "It was an orbital satellite that served as the basis for the new space station.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:106",
+      "speaker_original": "",
+      "original": "そろそろだ。",
+      "translation": "It's almost time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:107",
+      "speaker_original": "理樹",
+      "original": "「カウントダウン、行くよ」",
+      "translation": "Let's go to the countdown.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:108",
+      "speaker_original": "架夜",
+      "original": "「うんっ」",
+      "translation": "Yeah.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:109",
+      "speaker_original": "理樹",
+      "original": "「じゅう、きゅう、はち、なな」",
+      "translation": "Sh-Sh-Shoot...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:110",
+      "speaker_original": "架夜",
+      "original": "「ろく、ご、よん、さん、にぃ、いち…」",
+      "translation": "Roku, go, yon, san, nii, ichi...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:112",
+      "speaker_original": "架夜",
+      "original": "「ぜろ！」",
+      "translation": "*lick*!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:113",
+      "speaker_original": "理樹",
+      "original": "「あっ」",
+      "translation": "Ah",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:114",
+      "speaker_original": "架夜",
+      "original": "「わふ！」",
+      "translation": "Waf!",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:115",
+      "speaker_original": "",
+      "original": "空の向こう、何かが横切ったような気がした。",
+      "translation": "Across the sky, I felt like something had crossed my path.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:116",
+      "speaker_original": "",
+      "original": "小さな小さな輝きが。",
+      "translation": "A small, small radiance.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:117",
+      "speaker_original": "架夜",
+      "original": "「パパ、みえたー？」",
+      "translation": "Papa, did you see it?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:118",
+      "speaker_original": "理樹",
+      "original": "「パパは見えたけど。架夜はちゃんと見えたかな？」",
+      "translation": "I could see Papa, but I wonder if I could see Kaya?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:119",
+      "speaker_original": "架夜",
+      "original": "「うんっ」",
+      "translation": "Yeah.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:120",
+      "speaker_original": "理樹",
+      "original": "「そっか。よかったよかった」",
+      "translation": "I see. That's good, that's good.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:121",
+      "speaker_original": "架夜",
+      "original": "「パパはなにかおねがいしたー？」",
+      "translation": "Did Papa ask you to do something?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:122",
+      "speaker_original": "理樹",
+      "original": "「え、お願い？」",
+      "translation": "Eh, please?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:123",
+      "speaker_original": "架夜",
+      "original": "「ぼくねー、ママおしごとがんばってねっておねがいした！」",
+      "translation": "I begged you to do your best with your work, Mama!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:124",
+      "speaker_original": "理樹",
+      "original": "「そっか」",
+      "translation": "I see.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:125",
+      "speaker_original": "理樹",
+      "original": "「そうだね。パパもお願いしておこう」",
+      "translation": "You're right. I'll ask Papa too.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:126",
+      "speaker_original": "",
+      "original": "クドのミッションが成功しますように。",
+      "translation": "I wish you success in your mission.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:127",
+      "speaker_original": "",
+      "original": "この子のために、無事戻ってこられますように。",
+      "translation": "I hope you'll be able to come back safely for her.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:128",
+      "speaker_original": "",
+      "original": "地上から、深い想いをこめて、僕は祈る。",
+      "translation": "I prayed from the ground, with deep feelings.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:129",
+      "speaker_original": "",
+      "original": "計器が微かな音を立てている。",
+      "translation": "I can hear the faint sound of the gauge.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:130",
+      "speaker_original": "",
+      "original": "『ここ』はとても散らかっていた。",
+      "translation": "Here\" was a very messy place.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:131",
+      "speaker_original": "",
+      "original": "『床』は黄緑色のカーペット。『天井』はクリーム色。",
+      "translation": "The floor\" is a yellow-green carpet. \"The ceiling\" is a cream color.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:132",
+      "speaker_original": "",
+      "original": "だけどここでは、どっちも床でどっちも天井だ。",
+      "translation": "But here, both are floored and both are ceilings.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:133",
+      "speaker_original": "",
+      "original": "側壁にあるのは古いノート型コンピューターや工具類。",
+      "translation": "I see old notebook computers and tools on the side wall.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:134",
+      "speaker_original": "",
+      "original": "どれもが漂いださないように紐付きで固定されている。",
+      "translation": "It was all secured with a string to keep it from drifting away.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:135",
+      "speaker_original": "",
+      "original": "赤紫色のディナーテーブルが目につく。",
+      "translation": "The reddish-purple dinner table caught my eye.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:136",
+      "speaker_original": "",
+      "original": "このテーブルはなんと驚くべきことに、初代ミールの時代から使われているテーブルらしい。",
+      "translation": "It seemed that this table had been used since the time of the first Mir, to a surprising degree.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "It seemed that this table had been used since the time of the first Mir, to a surprising..."
+    },
+    {
+      "id": "seen6001:137",
+      "speaker_original": "",
+      "original": "私の尊敬する先人達。",
+      "translation": "I look up to my predecessors.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:138",
+      "speaker_original": "",
+      "original": "何十人もの｜宇宙飛行士《コスモナーフト》が触れたであろうテーブルをそっと撫でた。",
+      "translation": "I gently stroked the table where dozens of astronauts must have touched it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:139",
+      "speaker_original": "クド",
+      "original": "「ふぅ…」",
+      "translation": "Phew...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:140",
+      "speaker_original": "",
+      "original": "慎重にフロアタイルを蹴り、私は窓に張り付いた。",
+      "translation": "I carefully kicked off the floor tiles and clung to the window.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:141",
+      "speaker_original": "",
+      "original": "窓の外には、何もかも吸い込む黒と、それに負けないくらい輝く蒼があった。",
+      "translation": "A blackness that inhaled everything and a blue that shone as brightly as it did outside the window.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "A blackness that inhaled everything and a blue that shone as brightly as it did outside..."
+    },
+    {
+      "id": "seen6001:142",
+      "speaker_original": "クド",
+      "original": "「…『さて今、こうして夜警のように』…」",
+      "translation": "?? ...'Now then, like the night watch,' ... ??",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:143",
+      "speaker_original": "クド",
+      "original": "「私は夜の中にいた」",
+      "translation": "I was in the night.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:144",
+      "speaker_original": "",
+      "original": "テグジュペリのテキストを呟いてみる。",
+      "translation": "I murmured the text from the Tegjuperi.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:145",
+      "speaker_original": "",
+      "original": "おかあさんも同じ事をしたという。",
+      "translation": "It is said that mother did the same thing.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:146",
+      "speaker_original": "",
+      "original": "でも、続けることはできなかった。",
+      "translation": "But I couldn't continue.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:147",
+      "speaker_original": "クド",
+      "original": "（だって…窓の外の光景を言葉に言い表すことはできやしない…）",
+      "translation": "(I mean... I can't put the scene outside the window into words...)",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:148",
+      "speaker_original": "",
+      "original": "気の利いたことはそれ以上思い浮かばなかった。",
+      "translation": "I couldn't think of anything more considerate.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:149",
+      "speaker_original": "クド",
+      "original": "「…はぁ…っ」",
+      "translation": "...Haa...!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:150",
+      "speaker_original": "",
+      "original": "こうして私たちの先人たちも溜息をついてぼーっと眺めていたのだろう。",
+      "translation": "I guess that's how our predecessors sighed and stared into space.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:151",
+      "speaker_original": "",
+      "original": "何時間でも見ていたいと思う。",
+      "translation": "I want to watch for hours.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:152",
+      "speaker_original": "",
+      "original": "陳腐な表現だなぁと思いつつ、呟かざるを得なかった。",
+      "translation": "I couldn't help but murmur as I thought about how cliched that was.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:153",
+      "speaker_original": "クド",
+      "original": "「虚空に浮かぶ青い宝石、か」",
+      "translation": "A blue gem floating in the void, huh?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:154",
+      "speaker_original": "",
+      "original": "今居る場所は、宇宙ステーションのひとつ『朝開き丸』。",
+      "translation": "Morning Open Maru\" is one of the space stations we're currently in.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:155",
+      "speaker_original": "",
+      "original": "いずれ地球軌道基幹ステーションになる施設だ。",
+      "translation": "It's a facility that will eventually become a base station for Earth's orbit.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:156",
+      "speaker_original": "",
+      "original": "もっとも、セントラル軌道エレベーター完成はずっと先のこと。",
+      "translation": "It was a long time before the central orbital elevator was completed, though.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:157",
+      "speaker_original": "",
+      "original": "多分私の娘が大人になるころじゃないだろうか？",
+      "translation": "I think it's about time for my daughter to grow up.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:158",
+      "speaker_original": "",
+      "original": "もう少し早いといいなぁ。",
+      "translation": "I hope it's a little earlier.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:159",
+      "speaker_original": "",
+      "original": "ぴっ。",
+      "translation": "Pii.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:160",
+      "speaker_original": "",
+      "original": "耳元で音がした。",
+      "translation": "I hear a sound in my ear.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:161",
+      "speaker_original": "氷室",
+      "original": "「Dawn Treader, Vostochny Control[enter]（朝開き丸、こちらボストチヌイコントロール）」",
+      "translation": "Dawn Treader, Vostochny Control[enter](Vostochny calling Dawn Treader.)",
+      "status": "draft",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:162",
+      "speaker_original": "",
+      "original": "耳慣れた声がイヤホンから流れ出す。",
+      "translation": "A familiar voice flowed out of my earphones.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:163",
+      "speaker_original": "氷室",
+      "original": "「Dawn Treader, Vostochny Control[enter]（朝開き丸、こちらボストチヌイコントロール）」",
+      "translation": "Dawn Treader, Vostochny Control[enter](Vostochny calling Dawn Treader.)",
+      "status": "draft",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:164",
+      "speaker_original": "",
+      "original": "時々ノイズが走る。",
+      "translation": "I hear noise from time to time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:165",
+      "speaker_original": "クド",
+      "original": "「ボストチヌイ・コントロール、ドーン・トレーダー[enter]（ボストチヌイ、こちら朝開き丸）」",
+      "translation": "Vostochny Control, Dawn Treader[enter](Dawn Treader calling Vostochny.)",
+      "status": "draft",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:166",
+      "speaker_original": "氷室",
+      "original": "「Доброе утро,Куня（おはよう、クーニャ）」",
+      "translation": ", (Good morning, Kunya.)",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:167",
+      "speaker_original": "クド",
+      "original": "「おはようございます、定時連絡の時間はもう少しあとだったと思いますが？」",
+      "translation": "Good morning. I think the scheduled contact time was a little later.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:168",
+      "speaker_original": "氷室",
+      "original": "「少しだけ職権乱用したのよ」",
+      "translation": "I abused my authority a little.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:169",
+      "speaker_original": "クド",
+      "original": "「相変わらずですねぇ」",
+      "translation": "You haven't changed a bit.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:170",
+      "speaker_original": "氷室",
+      "original": "「そっちはどう？」",
+      "translation": "How are things going over there?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:171",
+      "speaker_original": "クド",
+      "original": "「特に問題はありません。からだも、ステーションも」",
+      "translation": "I'm fine. My body and the station are fine.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:172",
+      "speaker_original": "氷室",
+      "original": "「そうじゃなくって、楽しいかってこと」",
+      "translation": "That's not what I mean. I'm asking if you're having fun.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:173",
+      "speaker_original": "クド",
+      "original": "「あぁ、それはもちろん！　とても楽しいですよ。充実してます」",
+      "translation": "Ah, of course! It's a lot of fun. It's fulfilling.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:174",
+      "speaker_original": "氷室",
+      "original": "「ストルガツカヤ博士とは話した？」",
+      "translation": "Did you talk to Dr. Stolgatskaya?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:175",
+      "speaker_original": "クド",
+      "original": "「思いきり楽しみながら仕事をしなさいって言われました」",
+      "translation": "I was told to enjoy my work as much as I could.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:176",
+      "speaker_original": "クド",
+      "original": "「おか…博士は何をしてます？」",
+      "translation": "D-Doctor, what are you doing?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:177",
+      "speaker_original": "氷室",
+      "original": "「＜｜黒《Черная》＞飛行主任は爆眠中よ。今も後ろでいびきかいてるんだけど。聞こえない？」",
+      "translation": "The chief flight officer is sleeping like a log. He's still snoring behind us. Can't you hear him?",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "The chief flight officer is sleeping like a log. He's still snoring behind us. Can't you..."
+    },
+    {
+      "id": "seen6001:178",
+      "speaker_original": "クド",
+      "original": "「あはは。仮眠室へ行くように伝えてあげてください」",
+      "translation": "Ahaha. Please tell her to go to the nap room.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:179",
+      "speaker_original": "氷室",
+      "original": "「だめよ、この宇宙馬鹿は毎日だってここにいるんだから」",
+      "translation": "You can't. This space idiot is here every day.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:180",
+      "speaker_original": "クド",
+      "original": "「ほんとうにしょうがないですねぇ…」",
+      "translation": "There really is nothing we can do about it...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:181",
+      "speaker_original": "氷室",
+      "original": "「でも楽しいならいいわ。安心した」",
+      "translation": "But if it's fun, then it's fine. I'm relieved.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:182",
+      "speaker_original": "クド",
+      "original": "「来たばっかりですし、まだ色々勝手はわからないですけどね」",
+      "translation": "I just got here, so I don't know what to do yet.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:183",
+      "speaker_original": "クド",
+      "original": "「明後日から本格的に｜船外活動《ＥＶＡ》に取りかかるのでわくわくしてます」",
+      "translation": "I'm really excited to start doing extracurricular activities the day after tomorrow.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:184",
+      "speaker_original": "氷室",
+      "original": "「オーランМВДはどう？」",
+      "translation": "How about Oranmumbu?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:185",
+      "speaker_original": "クド",
+      "original": "「事前準備リストのチェックが終了したところですよ。時間ができたので窓の外を見ていました」",
+      "translation": "I just finished checking the preparation list. I was looking out the window because I had some time.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I just finished checking the preparation list. I was looking out the window because I had..."
+    },
+    {
+      "id": "seen6001:186",
+      "speaker_original": "クド",
+      "original": "「とてもきれいです。ただ、きれいです…」",
+      "translation": "It's very pretty. But it's beautiful...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:187",
+      "speaker_original": "氷室",
+      "original": "「見とれて作業を忘れないようにね、リャーチカ」",
+      "translation": "Don't forget to work hard, Ryachika. You're captivated.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:188",
+      "speaker_original": "クド",
+      "original": "「ラジャーです」",
+      "translation": "Roger.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:189",
+      "speaker_original": "氷室",
+      "original": "「今日の実験リストのうち、ナノチューブケーブルネットワークの検証が追加されたわ。データを送るわね」",
+      "translation": "I've added the nanotube cable network to today's experiment list. I'll send you the data.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:190",
+      "speaker_original": "クド",
+      "original": "「はいです」",
+      "translation": "Yes.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:191",
+      "speaker_original": "",
+      "original": "しばらく待っていると｜送受信装置《テレメトリ》がデータをモニターに表示する。",
+      "translation": "I wait for a while, and the transmitter displays the data on the monitor.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:192",
+      "speaker_original": "",
+      "original": "視線を転じて窓の外を見る。",
+      "translation": "I turn my gaze to the window.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:193",
+      "speaker_original": "",
+      "original": "私は結局、おかあさんとはいっしょに飛べなかったけれど。",
+      "translation": "I couldn't fly with my mother in the end.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:194",
+      "speaker_original": "",
+      "original": "そのかわり私はあの子と一緒に見たい光景がある。",
+      "translation": "I want to see it with her instead.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:195",
+      "speaker_original": "",
+      "original": "成層圏を超えたあの虚空と青が混ざる場所のこと。",
+      "translation": "I mean that place where the sky and blue cross the stratosphere.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:196",
+      "speaker_original": "",
+      "original": "５０ノーティカルマイルの空。",
+      "translation": "A sky of fifty Noticable Miles.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:197",
+      "speaker_original": "",
+      "original": "軌道エレベーターができたら、世界中の人々がその景色を見られることだろう。",
+      "translation": "I'm sure people all over the world will be able to see the scenery if an orbital elevator is built.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I'm sure people all over the world will be able to see the scenery if an orbital..."
+    },
+    {
+      "id": "seen6001:198",
+      "speaker_original": "",
+      "original": "中にいてはわからないことがある。",
+      "translation": "It's hard to tell if you're inside.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:199",
+      "speaker_original": "",
+      "original": "外から見て、初めてひとは自分がいる『世界』のことを認識する。",
+      "translation": "It's the first time anyone's seen the world they're in from the outside.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:200",
+      "speaker_original": "",
+      "original": "そうしたらきっと、世界はもっと変わるんじゃないか――私はそう考えていた。",
+      "translation": "I was sure that would change the world even more--or so I thought.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:201",
+      "speaker_original": "クド",
+      "original": "（今も地球の上でつらいことがたくさん起こっているけど）",
+      "translation": "I've been through a lot of hardships on Earth.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:202",
+      "speaker_original": "クド",
+      "original": "（少しずつよくしていこう…一歩ずつ歩いていこう）",
+      "translation": "(Let's make it better little by little... Let's walk one step at a time.)",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:203",
+      "speaker_original": "",
+      "original": "夜がどんなに深くても、東に歩けばいつかは朝に出会えるはずだ。",
+      "translation": "It didn't matter how deep the night was; if they walked east, they'd eventually meet in the morning.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "It didn't matter how deep the night was; if they walked east, they'd eventually meet in the..."
+    },
+    {
+      "id": "seen6001:204",
+      "speaker_original": "",
+      "original": "目を閉じた。",
+      "translation": "I closed my eyes.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:205",
+      "speaker_original": "",
+      "original": "いつだって思い浮かぶのは好きなひとたちの姿。",
+      "translation": "I can always think of the people I like.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:206",
+      "speaker_original": "",
+      "original": "大好きなだんな様と小さな小さな娘。",
+      "translation": "I love you, danna-sama, and my little girl.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:207",
+      "speaker_original": "",
+      "original": "石炭みたいに黒い癖っ毛と青い瞳を持つ女の子。",
+      "translation": "A girl with hair as black as coal and blue eyes.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:208",
+      "speaker_original": "",
+      "original": "その子は私をじっと見上げて訊ねてくる。",
+      "translation": "He stared up at me and asked.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:209",
+      "speaker_original": "クド",
+      "original": "（ふー・あむ・あーい？）",
+      "translation": "(Hmm, am, am?)",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:210",
+      "speaker_original": "",
+      "original": "心の中で問いかけをする。",
+      "translation": "I ask in my mind.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:211",
+      "speaker_original": "",
+      "original": "『私は誰なのか？』",
+      "translation": "Who am I?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:212",
+      "speaker_original": "",
+      "original": "ゆっくりと目をあける。",
+      "translation": "I slowly open my eyes.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:213",
+      "speaker_original": "",
+      "original": "窓ガラスには、私が映っていた。",
+      "translation": "I was reflected in the windowpane.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:214",
+      "speaker_original": "",
+      "original": "リキがよく言うように、青空を映したような瞳がじっと見つめてくる。",
+      "translation": "A pair of eyes stared at her, as Riki often said, as if reflecting the blue sky.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:215",
+      "speaker_original": "クド",
+      "original": "「アイアム・ナウ・ヒア」",
+      "translation": "I'm Now Hire.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:216",
+      "speaker_original": "",
+      "original": "ちいさくちいさく、呟く。",
+      "translation": "I whispered to myself.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:217",
+      "speaker_original": "",
+      "original": "答えは、そうここにある。",
+      "translation": "The answer is right here.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:218",
+      "speaker_original": "",
+      "original": "胸に手を置き、私は強く宣言する。",
+      "translation": "I placed my hand on my chest and made a firm declaration.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:219",
+      "speaker_original": "",
+      "original": "眼下に広がる星。",
+      "translation": "The stars spread out below us.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:220",
+      "speaker_original": "",
+      "original": "その周りを私は今まわっている。",
+      "translation": "I'm going around it now.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:221",
+      "speaker_original": "",
+      "original": "くっついて、時々離れて、見守って…。",
+      "translation": "I'll stick close to her, sometimes leave her, and watch over her...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:222",
+      "speaker_original": "クド",
+      "original": "「やがて還る場所」",
+      "translation": "A place to return to eventually.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:223",
+      "speaker_original": "クド",
+      "original": "「それまで、どうかどうか」",
+      "translation": "I don't know until then.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:224",
+      "speaker_original": "クド",
+      "original": "「見守っていてください」",
+      "translation": "Please watch over me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:225",
+      "speaker_original": "クド",
+      "original": "「私の…」",
+      "translation": "Mine...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:226",
+      "speaker_original": "クド",
+      "original": "「｜Спутник《スプートニク》（ともにいくひとたち）」",
+      "translation": "Surprise.\" (The people who go with me.)",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:227",
+      "speaker_original": "クド",
+      "original": "「じゃ、撮りますよーっ」",
+      "translation": "Okay, I'll take it!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:228",
+      "speaker_original": "氷室",
+      "original": "「私はこの辺かな、ほれ」",
+      "translation": "I think I'm around here. Here.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:229",
+      "speaker_original": "理樹",
+      "original": "「わっ、氷室さん、なんでそんなにくっつくんですかっ」",
+      "translation": "Wah, Himuro-san, why are you so close to me?!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:230",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「いいじゃない、私も直枝くんの隣にしよーっと」",
+      "translation": "What's wrong with that? I'll sit next to you too, Naoe-kun.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:231",
+      "speaker_original": "理樹",
+      "original": "「ぶ、部長っ！」",
+      "translation": "P-Prez!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:232",
+      "speaker_original": "氷室",
+      "original": "「寮長さん、もっと近くに寄りなさいよ」",
+      "translation": "Dorm head, get closer.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:233",
+      "speaker_original": "佳奈多",
+      "original": "「私は別に写真なんて」",
+      "translation": "I don't really have a picture.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:234",
+      "speaker_original": "椎菜",
+      "original": "「わたしもーっ」",
+      "translation": "Me toooo!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:235",
+      "speaker_original": "理樹",
+      "original": "「椎菜ちゃんまでっ」",
+      "translation": "You too, Shiina-chan!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:236",
+      "speaker_original": "有月",
+      "original": "「じゃあわたしもですね」",
+      "translation": "Then I'll do the same.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:237",
+      "speaker_original": "理樹",
+      "original": "「ええーっ！」",
+      "translation": "Ehhhh!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:238",
+      "speaker_original": "クド",
+      "original": "「リ～キ～？　たのしそうですねぇ？」",
+      "translation": "Riki? Sounds fun, doesn't it?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:239",
+      "speaker_original": "理樹",
+      "original": "「うわ、ちが、違うんだクドっ」",
+      "translation": "Uwah, no, that's not it, Kud!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:240",
+      "speaker_original": "クド",
+      "original": "「わふー？」",
+      "translation": "Wafuu?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:241",
+      "speaker_original": "理樹",
+      "original": "「すごい笑顔だ！？」",
+      "translation": "That's an amazing smile!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:242",
+      "speaker_original": "クド",
+      "original": "「わふーっ！」",
+      "translation": "Wafuu!",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen6001:243",
+      "speaker_original": "理樹",
+      "original": "「クド、こらっ」",
+      "translation": "Kud, hey!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:244",
+      "speaker_original": "",
+      "original": "リキの腕をかいくぐって、背中を預ける格好になる。",
+      "translation": "I slipped through Riki's arms and ended up leaning against her back.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:245",
+      "speaker_original": "",
+      "original": "そのままリキの腕を肩越しに抱え込んだ。",
+      "translation": "I held Riki's arm over my shoulder.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen6001:246",
+      "speaker_original": "クド",
+      "original": "「いちぷらすいちはーっ」",
+      "translation": "One, two, one, two!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    }
+  ]
+}

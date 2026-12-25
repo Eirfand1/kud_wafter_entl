@@ -1,67 +1,42 @@
-# Kud Wafter PSP English Translation
+# Kud Wafter: Converted Edition (PSP English Patch)
 
-An English patch for Kud Wafter Converted Edition on PSP. Translations are stored in editable JSON files.
+English drafts cover all 34,049 story entries in the Japanese v1.03 release. Most were translated locally with Sugoi v4 and still need review. Text in images remains Japanese.
 
-## Status
+## Edit the translation
 
-- 218 opening entries translated, through `seen2718:217`.
-- Full-width Latin, ASCII spaces, and 85% text scale. This was case 4 in the typography probe, not a separate font.
-- Earlier opening builds were tested on a physical PSP. The 218-entry build still needs playback testing.
-- The rest of the game is still in Japanese.
+- `localization/drafts/`: opening entries `seen2718:0` through `seen2718:217`.
+- `localization/story/`: remaining dialogue and narration.
+- `localization/names-full.json`: speaker labels.
+- `localization/story-extras.json`: choices, dates and other script text.
 
-## Patching
+Edit `translation` in printable ASCII. If `display_translation` exists, the game shows that shorter caption, so update it too. Keep IDs, Japanese text and tags such as `[enter]` and `[cut]` intact.
 
-You need Python 3.9+ and your own Japanese game ISO. No extra packages are required.
+## Build the ISO
 
-Place the ISO in the project directory with this filename:
-
-```text
-3119 - Kud Wafter - Converted Edition (Japan) (v1.03).iso
-```
-
-Run:
+Use Python 3.9+ and your own Japanese ISO. Place it in the project folder as `3119 - Kud Wafter - Converted Edition (Japan) (v1.03).iso`, then run:
 
 ```sh
-python3 patch.py expanded-check \
-  --draft localization/drafts/seen2718-0000-0124.json \
-  --draft localization/drafts/seen2718-0125-0166.json \
-  --draft localization/drafts/seen2718-0167-0217.json
-python3 patch.py expanded-build \
-  --draft localization/drafts/seen2718-0000-0124.json \
-  --draft localization/drafts/seen2718-0125-0166.json \
-  --draft localization/drafts/seen2718-0167-0217.json \
-  --output 'Kud Wafter - Opening 218 EN Font 4.iso'
+python3 tools/story.py check
+python3 tools/story.py build --output "Kud Wafter - English Draft.iso"
 ```
 
-Output: `Kud Wafter - Opening 218 EN Font 4.iso`. The builder leaves the Japanese ISO untouched and refuses to overwrite an existing output. Choose another output name if this file already exists.
+This builds the system-font version. Use a new output filename for each build.
 
-Use `--iso 'path/to/game.iso'` if your source ISO is elsewhere. Back up your saves and start a New Game for a new build.
+### Nunito Compact (experimental)
 
-## Editing Translations
-
-- `localization/drafts/`: translation batches. See the [batch list](localization/drafts/README.md).
-- `localization/names-english.json`: character names.
-- `localization/messages/`: scene text.
-- `localization/technical/`: source metadata. Do not edit.
-
-Keep the full draft in `translation`. Use `display_translation` for a shorter in-game caption when needed. Leave IDs, source text, and control tags unchanged.
-
-Preview an entry before building:
+For proportional dialogue, install [PSPDEV](https://github.com/pspdev/pspdev), Make and Pillow. Run from the project root:
 
 ```sh
-python3 patch.py expanded-preview seen2718:12
+python3 tools/psp_letters.py
+make -C tools/psp_font
+python3 tools/story.py build --nunito --output "Kud Wafter - English Nunito.iso"
 ```
 
-Without `--draft`, commands use only the first 125 entries. To include later batches, pass every file you want with its own `--draft` option, as above.
+The ISO includes Nunito letters and digits, spacing data and a user-mode module. The game uses its original font library for other characters. No external plugin, cheat or system font change is needed.
 
-## Tests
+## Play on PSP
 
-```sh
-python3 -m unittest discover -s tests -v
-```
+1. Back up your saves. On a PSP that supports ISO loading, copy the English ISO to `/ISO/` on the Memory Stick.
+2. Open **Game → Memory Stick**, launch Kud Wafter and start a New Game.
 
-## To Do
-
-- [ ] Continue English translation from `seen2718:218`.
-- [ ] Translate remaining menus and image text.
-- [ ] Continue font localization. Proportional spacing is still unresolved; investigation is on hold. See the [font notes](font-trial/README.md).
+The Nunito build needs firmware that supports user-built PRX modules inside games. Opening dialogue was tested in PPSSPP only. If the PSP fails to boot it, use the system-font build.

@@ -1,0 +1,4811 @@
+{
+  "format": 1,
+  "script": "seen4002_1.psb",
+  "source_sha256": "8587f222ba01f1a93664b64b0eb18185cdb3a714217408cb96567dda0ffbc759",
+  "messages": [
+    {
+      "id": "seen4002_1:0",
+      "speaker_original": "クド",
+      "original": "「おはようございます、リキ！」",
+      "translation": "Good morning, Riki!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:1",
+      "speaker_original": "クド",
+      "original": "「今日も良い天気ですよっ」",
+      "translation": "The weather's nice again today!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:2",
+      "speaker_original": "",
+      "original": "カーテンの隙間から差し込む光がまぶしい…。",
+      "translation": "I could see the light shining through the curtains...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:3",
+      "speaker_original": "理樹",
+      "original": "「おはよう…クド」",
+      "translation": "Good morning... Kud.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:4",
+      "speaker_original": "",
+      "original": "眠い目をこすって、起き上がる。",
+      "translation": "I rub my sleepy eyes and get up.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:5",
+      "speaker_original": "",
+      "original": "今日も、ロケット製作が始まろうとしていた。",
+      "translation": "I'm about to start making rockets again today.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:6",
+      "speaker_original": "クド",
+      "original": "「朝ご飯いずぐっどもーにんぐ。えねるぎーを摂って今日もがんばるのですっ」",
+      "translation": "Breakfast is ready, and I'm going to eat energy and do my best today!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:7",
+      "speaker_original": "理樹",
+      "original": "「うん、朝ご飯は大事だよね…」",
+      "translation": "Yeah, breakfast is important...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:8",
+      "speaker_original": "",
+      "original": "ずずっとクドが入れてくれた紅茶を飲む。",
+      "translation": "I drink the tea she made for me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:9",
+      "speaker_original": "",
+      "original": "不思議な味と香りだ。",
+      "translation": "It's a strange taste and smell.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:10",
+      "speaker_original": "",
+      "original": "緑茶の香りっぽいけど色は赤い。",
+      "translation": "It smelled like green tea, but the color was red.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:11",
+      "speaker_original": "理樹",
+      "original": "「…お腹が空く紅茶だね、これ」",
+      "translation": "...This is really hungry black tea.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:12",
+      "speaker_original": "クド",
+      "original": "「アウリアルのお茶です」",
+      "translation": "It's Aurial tea.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:13",
+      "speaker_original": "理樹",
+      "original": "「え、なんて？」",
+      "translation": "Huh? What did you say?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:14",
+      "speaker_original": "クド",
+      "original": "「ア・ウリアルです」",
+      "translation": "I'm A Urial.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:15",
+      "speaker_original": "理樹",
+      "original": "「…えっと、それは…植物？」",
+      "translation": "...Um, is that... a plant?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:16",
+      "speaker_original": "クド",
+      "original": "「植物でもあり動物でもあり、ムムムムムと泣くとされています」",
+      "translation": "They are both plants and animals, and they are said to cry mummy mummy.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:17",
+      "speaker_original": "理樹",
+      "original": "「…泣くのか…」",
+      "translation": "...Are you going to cry...?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:18",
+      "speaker_original": "",
+      "original": "しかもされているって。伝承かなにかあるのだろうか。",
+      "translation": "I wonder if there's some kind of legend behind it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:19",
+      "speaker_original": "クド",
+      "original": "「というわけでお茶に合うサンドイッチにしました」",
+      "translation": "And so, I made a sandwich that goes well with tea.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:20",
+      "speaker_original": "クド",
+      "original": "「照り焼きチキンと卵サンドですよ」",
+      "translation": "It's teriyaki chicken and egg sandwiches.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:21",
+      "speaker_original": "クド",
+      "original": "「リキ、照り焼きチキンはお好きですよね？」",
+      "translation": "Riki, you like teriyaki chicken, right?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:22",
+      "speaker_original": "理樹",
+      "original": "「あ、うん。ハンバーガーでも照り焼きが一番だと思うぐらいだよ」",
+      "translation": "Ah, yeah. I think teriyaki is the best for hamburgers.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:23",
+      "speaker_original": "クド",
+      "original": "「佳奈多さんは邪道だって言ってましたけどね」",
+      "translation": "Kanata-san said it was evil, though.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:24",
+      "speaker_original": "理樹",
+      "original": "「あはは」",
+      "translation": "Ahaha.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:25",
+      "speaker_original": "理樹",
+      "original": "「いただきますっ」",
+      "translation": "Thanks for the food!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:26",
+      "speaker_original": "",
+      "original": "僕はサンドイッチにかぶりついた。",
+      "translation": "I bit into the sandwich.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:27",
+      "speaker_original": "理樹",
+      "original": "「ごちそうさま」",
+      "translation": "Thanks for the meal.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:28",
+      "speaker_original": "クド",
+      "original": "「お粗末さまでした」",
+      "translation": "Glad you enjoyed it.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:29",
+      "speaker_original": "",
+      "original": "無事、朝食を食べ終える。",
+      "translation": "I finish my breakfast without incident.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:30",
+      "speaker_original": "理樹",
+      "original": "「クド、それは何？」",
+      "translation": "Kud, what's that?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:31",
+      "speaker_original": "",
+      "original": "食器を片付けるのもそこそこに、クドはちゃぶ台の上に書類を広げた。",
+      "translation": "Aside from cleaning up the dishes, Kud spread out the documents on the table.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:32",
+      "speaker_original": "クド",
+      "original": "「モデルロケットは火薬を使うので、色々と届け出をする必要があるのです」",
+      "translation": "Model rockets use gunpowder, so we need to report a lot of things.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:33",
+      "speaker_original": "理樹",
+      "original": "「へぇ、そうなんだ」",
+      "translation": "Huh, so that's it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:34",
+      "speaker_original": "理樹",
+      "original": "「でもこないだ打ち上げたときは何もしなくてよかったの？」",
+      "translation": "But were you sure you didn't have to do anything the other day?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:35",
+      "speaker_original": "クド",
+      "original": "「あれはせいぜい１５０メートルまでしか上がりませんから、そういう手続きは要らないのです」",
+      "translation": "It can only go up to 150 meters at most, so there's no need for that kind of procedure.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:36",
+      "speaker_original": "理樹",
+      "original": "「ふーん…」",
+      "translation": "Hmm...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:37",
+      "speaker_original": "",
+      "original": "クドが説明してくれたところによると、いくつか届け出をする場所があるらしい。",
+      "translation": "It seemed like there were a few places to report to, according to what Kud had explained.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:38",
+      "speaker_original": "",
+      "original": "まず高度の問題。",
+      "translation": "I'll start with the altitude.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:39",
+      "speaker_original": "",
+      "original": "飛行機の航路が設定してある地域だと、制限は厳しいようだ。",
+      "translation": "I guess the restrictions are pretty strict in the areas where the flight routes are set.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:40",
+      "speaker_original": "クド",
+      "original": "「地域を管轄する空港事務所などに許可申請をします」",
+      "translation": "We'll apply for permission from the airport office, which is in charge of the area.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:41",
+      "speaker_original": "",
+      "original": "｜ＮＯＴＡＭ《ノータム》というらしい。",
+      "translation": "I guess it's called NOTAM.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:42",
+      "speaker_original": "",
+      "original": "『Notice To Airmen』、つまり『飛行通報書』ということだ。",
+      "translation": "Notice To Airmen\"--in other words, \"flying report.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:43",
+      "speaker_original": "クド",
+      "original": "「この地域は飛行機が飛ばないので、高く飛ばしてもだいじょうぶみたいです」",
+      "translation": "There are no airplanes flying in this area, so it looks like it'll be fine even if we fly high.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "There are no airplanes flying in this area, so it looks like it'll be fine even if we fly..."
+    },
+    {
+      "id": "seen4002_1:44",
+      "speaker_original": "",
+      "original": "ぱらぱらと資料をめくってみる。",
+      "translation": "I flip through the documents.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:45",
+      "speaker_original": "",
+      "original": "『航空法』『航空法施行規則』みたいな文字列が目に飛び込む。",
+      "translation": "A string of characters like \"Air Law\" and \"Air Act Enforcement Rules\" popped into my eyes.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:46",
+      "speaker_original": "理樹",
+      "original": "「ロケット、花火、気球も含むのかー…」",
+      "translation": "So rockets, fireworks, balloons...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:47",
+      "speaker_original": "理樹",
+      "original": "「よく考えたら、好き勝手に打ち上げちゃまずいよね」",
+      "translation": "Now that I think about it, it's not good to just launch it however you want.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:48",
+      "speaker_original": "クド",
+      "original": "「今年に入ってから、規制が緩和されました」",
+      "translation": "The regulations have been eased since the beginning of this year.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:49",
+      "speaker_original": "クド",
+      "original": "「なんでも、民間衛星打ち上げ会社ができる予定だそうです」",
+      "translation": "Apparently, a private satellite launch company is going to be established.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:50",
+      "speaker_original": "クド",
+      "original": "「それで航路から外れた場所については規制緩和されています」",
+      "translation": "And so, the regulations have been eased on places that are off the route.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:51",
+      "speaker_original": "",
+      "original": "紙の上をとん、と叩く。",
+      "translation": "I tapped on the paper.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:52",
+      "speaker_original": "",
+      "original": "その場所には法律が改正された日付が書いてあった。",
+      "translation": "A date had been written on the spot where the law had been revised.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:53",
+      "speaker_original": "",
+      "original": "最近のようだ。",
+      "translation": "It seems to be recent.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:54",
+      "speaker_original": "クド",
+      "original": "「リキ、飛行船を時々見ませんか？」",
+      "translation": "Riki, why don't you take a look at the airships from time to time?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:55",
+      "speaker_original": "理樹",
+      "original": "「うん？　あー…そういえば飛んでるのを見たことがあるよ」",
+      "translation": "Hm? Ah... Come to think of it, I've seen one flying before.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:56",
+      "speaker_original": "クド",
+      "original": "「あれはＴＡＳＡの飛行船なんですよね」",
+      "translation": "That's a TASA airship, isn't it?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:57",
+      "speaker_original": "理樹",
+      "original": "「なんでこんなところに？」",
+      "translation": "What are you doing here?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:58",
+      "speaker_original": "クド",
+      "original": "「おじいさまに訊いてみたのですが、技術交流で来ているみたいですね」",
+      "translation": "I tried asking Grandfather, but he seems to be here for a technical exchange.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:59",
+      "speaker_original": "",
+      "original": "そこでふとクドは考え込んだ。",
+      "translation": "It was then that Kud suddenly sank into thought.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:60",
+      "speaker_original": "理樹",
+      "original": "「クド？」",
+      "translation": "Kud?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:61",
+      "speaker_original": "クド",
+      "original": "「…ん」",
+      "translation": "...Mm",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:62",
+      "speaker_original": "理樹",
+      "original": "「どうかした？」",
+      "translation": "Something wrong?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:63",
+      "speaker_original": "クド",
+      "original": "「あ、いえ。すみません、えっと、なんでしたっけ」",
+      "translation": "Ah, no. I'm sorry, umm, what was it again?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:64",
+      "speaker_original": "クド",
+      "original": "「そうそう、飛行船の話でしたね」",
+      "translation": "Oh yeah, you were talking about the airship.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:65",
+      "speaker_original": "クド",
+      "original": "「飛行船も当然飛行許可を貰っているわけですね」",
+      "translation": "So the airships have been given permission to fly as well, of course.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:66",
+      "speaker_original": "理樹",
+      "original": "「このあたりの空港事務所ってどこ？」",
+      "translation": "Where's the airport office around here?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:67",
+      "speaker_original": "クド",
+      "original": "「えっとですねー…」",
+      "translation": "Umm, well...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:68",
+      "speaker_original": "",
+      "original": "クドが名前をあげた場所はこの街からずいぶん遠い。",
+      "translation": "The place Kud mentioned was quite far from this city.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:69",
+      "speaker_original": "理樹",
+      "original": "「郵送するしかないかな」",
+      "translation": "I guess I'll have to mail it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:70",
+      "speaker_original": "クド",
+      "original": "「ですねぇ」",
+      "translation": "Right?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:71",
+      "speaker_original": "理樹",
+      "original": "「あとはどこに行けばいいのかな？」",
+      "translation": "Where should we go after that?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:72",
+      "speaker_original": "クド",
+      "original": "「最寄りの警察署と消防署ですね」",
+      "translation": "The nearest police station and fire station, right?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:73",
+      "speaker_original": "クド",
+      "original": "「飛ばしすぎてどこかへ落ちたとき、不審物として扱われたら困りますので」",
+      "translation": "I don't want to be treated as a suspicious object if I fly too far and fall off somewhere.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:74",
+      "speaker_original": "クド",
+      "original": "「あと、火薬販売店にもライセンス証のコピーをお渡ししなければなりません」",
+      "translation": "I also have to give a copy of my license to the gunpowder shop.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:75",
+      "speaker_original": "理樹",
+      "original": "「ライセンスっていうのは？」",
+      "translation": "What's a license?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:76",
+      "speaker_original": "クド",
+      "original": "「ＭＲＡＪというところが認定・発行しているものです」",
+      "translation": "MRAJ is a certified and published book.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:77",
+      "speaker_original": "クド",
+      "original": "「もでるろけっとあそしえーしょんじゃぱん、の略なんですけど」",
+      "translation": "It's short for 'Moderu Roketo Toys with Me' and 'Shonjapan.'",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:78",
+      "speaker_original": "クド",
+      "original": "「モデルロケットの安全審査とか、大会とか開いている財団法人です」",
+      "translation": "It's a foundation that holds safety inspections for model rockets and tournaments.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:79",
+      "speaker_original": "クド",
+      "original": "「この間、上級２種試験に合格したのですよ～」",
+      "translation": "I passed the two high-ranking exams the other day.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:80",
+      "speaker_original": "クド",
+      "original": "「んしょ」",
+      "translation": "Heave-ho.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:81",
+      "speaker_original": "",
+      "original": "制服のポケットから、カード入れを取り出した。",
+      "translation": "I pull out a card case from my uniform pocket.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:82",
+      "speaker_original": "理樹",
+      "original": "「おおー、すごい！」",
+      "translation": "Ohhh, amazing!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:83",
+      "speaker_original": "クド",
+      "original": "「向こうにいたときに、同じようなライセンスは持っていたのですが…」",
+      "translation": "I had a similar license when I was over there, but...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:84",
+      "speaker_original": "クド",
+      "original": "「お国が変わると、改めて取り直さなければならないみたいです」",
+      "translation": "It seems that once the country changes, we must reclaim it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:85",
+      "speaker_original": "理樹",
+      "original": "「氷室さんも、同じもの持ってるの？」",
+      "translation": "Do you have the same thing, Himuro?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:86",
+      "speaker_original": "クド",
+      "original": "「氷室さんは上級１種をお持ちのはずですね」",
+      "translation": "Himuro-san should have one advanced species.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:87",
+      "speaker_original": "クド",
+      "original": "「さらに、火薬・危険物取扱い関連資格もお持ちです」",
+      "translation": "Furthermore, I have the qualifications to handle gunpowder and dangerous goods.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:88",
+      "speaker_original": "クド",
+      "original": "「このふたつがあれば、晴れて打ち上げができる、というわけです」",
+      "translation": "With these two, we can launch the party in a sunny way.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:89",
+      "speaker_original": "理樹",
+      "original": "「なるほどね」",
+      "translation": "I see.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:90",
+      "speaker_original": "クド",
+      "original": "「それから県知事への届け出と、学校の先生への書類がこれとこれと…」",
+      "translation": "And then there's the report to the prefectural governor, and the documents to the school teacher...",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "And then there's the report to the prefectural governor, and the documents to the school..."
+    },
+    {
+      "id": "seen4002_1:91",
+      "speaker_original": "",
+      "original": "どさどさどさ。",
+      "translation": "It's a loud thud.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:92",
+      "speaker_original": "理樹",
+      "original": "「…いっぱいあるね」",
+      "translation": "...There's a lot of them.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:93",
+      "speaker_original": "クド",
+      "original": "「たくさんあるのですー」",
+      "translation": "There's a lot of them.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:94",
+      "speaker_original": "",
+      "original": "これだけ書くだけでも結構時間が掛かりそうだ。",
+      "translation": "I feel like it'll take quite a while just to write this much.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:95",
+      "speaker_original": "理樹",
+      "original": "「書類の手続きなんだけど、僕がやってもいいのかな？」",
+      "translation": "About the paperwork... Is it okay for me to do it?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:96",
+      "speaker_original": "クド",
+      "original": "「はい？」",
+      "translation": "Pardon?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:97",
+      "speaker_original": "理樹",
+      "original": "「クドや氷室さんは設計とかで忙しいでしょ？」",
+      "translation": "Kud and Himuro-san are busy designing, aren't they?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:98",
+      "speaker_original": "理樹",
+      "original": "「僕はそういうのはわからないから、こっちで手伝うよ」",
+      "translation": "I don't know about that kind of thing, so I'll help you.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:99",
+      "speaker_original": "クド",
+      "original": "「あ…すみません。お願いしてよいですか？」",
+      "translation": "Ah... I'm sorry. Can I ask you to do it?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:100",
+      "speaker_original": "理樹",
+      "original": "「うん、オッケーオッケー」",
+      "translation": "Okay, okay, okay.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:101",
+      "speaker_original": "理樹",
+      "original": "「記入してみてわからなくなったら言うから」",
+      "translation": "I'll tell you if I don't know anymore after filling it out.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:102",
+      "speaker_original": "クド",
+      "original": "「はいですー」",
+      "translation": "Yes.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:103",
+      "speaker_original": "",
+      "original": "……",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:104",
+      "speaker_original": "",
+      "original": "…",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:105",
+      "speaker_original": "理樹",
+      "original": "「…えーと、次はこれか」",
+      "translation": "...Umm, this is next.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:106",
+      "speaker_original": "",
+      "original": "机の上に書類を広げていると、部長に声を掛けられた。",
+      "translation": "I was spreading out the documents on my desk when the president called out to me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:107",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「直枝くん、何書いてるの？」",
+      "translation": "Naoe-kun, what are you writing?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:108",
+      "speaker_original": "理樹",
+      "original": "「あ、部長」",
+      "translation": "Ah, President.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:109",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「聞いたわよ、モデルロケット飛ばすんだってね？」",
+      "translation": "I heard you're going to fly a model rocket, right?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:110",
+      "speaker_original": "理樹",
+      "original": "「クドが言ってましたか？」",
+      "translation": "Did Kud say that?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:111",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「訊いたのは氷室さんだけどね」",
+      "translation": "You're the one who asked, Himuro.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:112",
+      "speaker_original": "理樹",
+      "original": "「部長、ちょっと訊きたいんですけど…」",
+      "translation": "President, I'd like to ask you something...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:113",
+      "speaker_original": "理樹",
+      "original": "「この、学内活動申請書って、代表者は誰でもいいんでしたっけ？」",
+      "translation": "Is it okay for any of the representatives to fill out this form?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:114",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「うん、誰でもいいわよ。代表と手続きするひとが別でもいいから」",
+      "translation": "I don't care who it is. It doesn't matter if it's the representative or the person doing the paperwork.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I don't care who it is. It doesn't matter if it's the representative or the person..."
+    },
+    {
+      "id": "seen4002_1:115",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「おっと、そこは学校の住所でいいから。電話番号もね」",
+      "translation": "Oh, that's the school's address. And your phone number.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:116",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「それからここは省略していいし…」",
+      "translation": "Also, you can omit this part...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:117",
+      "speaker_original": "",
+      "original": "てきぱきと指示してくれる部長。",
+      "translation": "The president gives me quick instructions.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:118",
+      "speaker_original": "",
+      "original": "さすが、頼れる存在だ。",
+      "translation": "I knew I could count on her.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:119",
+      "speaker_original": "理樹",
+      "original": "「あと、ここに部活動名を記入する欄があるんですが…」",
+      "translation": "Also, there's a section here where you fill in the club name...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:120",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「あー、そっか。それは必要ね」",
+      "translation": "Ah, I see. That's necessary.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:121",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「一応、学校に認められて活動してますよっていう、建前が必要なの」",
+      "translation": "I need to make a show of being recognized by the school.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:122",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「警察とかにも行くんでしょう？　だったらなおさらよね」",
+      "translation": "You're going to the police too, right? That makes it all the more so.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:123",
+      "speaker_original": "理樹",
+      "original": "「そうなんですか。でも、どうすれば…」",
+      "translation": "I see. But what should I do...?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:124",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「部を作っちゃえばいいのよ」",
+      "translation": "You just have to form a club.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:125",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「申請書を出すだけだから、簡単よ」",
+      "translation": "I'm just going to submit an application, so it's easy.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:126",
+      "speaker_original": "理樹",
+      "original": "「そんなにすぐ、作れるものなんですか？」",
+      "translation": "Is it really that easy to make?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:127",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「ぱぱっと書いて、提出すればすぐだって」",
+      "translation": "Just write it down and turn it in.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:128",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「ちょっと待っててね。用紙持ってきてあげる」",
+      "translation": "Hold on a second. I'll bring you the paper.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:129",
+      "speaker_original": "理樹",
+      "original": "「部活名は…ロケット部かな？」",
+      "translation": "The club's name is... Rocket Club, I guess?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:130",
+      "speaker_original": "理樹",
+      "original": "「設立目的と活動内容は、ええと…」",
+      "translation": "As for the purpose of the establishment and the activities, umm...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:131",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「うんうん、そんな感じで書き込んでいって」",
+      "translation": "Yeah, yeah, that's how you write it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:132",
+      "speaker_original": "",
+      "original": "部長に見てもらいながら、申請用紙を埋めていく。",
+      "translation": "I fill out the application form while having the president take a look at it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:133",
+      "speaker_original": "理樹",
+      "original": "「…と、こんなところかな」",
+      "translation": "...Oh, I think that's about it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:134",
+      "speaker_original": "",
+      "original": "しばらくして、ほぼ書き終わる。",
+      "translation": "I finish writing after a while.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:135",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「あとは部員名を書き込むだけね」",
+      "translation": "All that's left is to write down the club members' names.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:136",
+      "speaker_original": "理樹",
+      "original": "「兼部しても、問題ないんですよね？」",
+      "translation": "It's not a problem if we join the club at the same time, right?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:137",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「もちろんよ」",
+      "translation": "Of course.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:138",
+      "speaker_original": "理樹",
+      "original": "「…他校の生徒はどうでしょうか」",
+      "translation": "...What about students from other schools?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:139",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「併設校の生徒ならいいんじゃない？　協賛会員も認められてるから」",
+      "translation": "I think it's fine if you're a student at the annex. The sponsors are allowed to join.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:140",
+      "speaker_original": "理樹",
+      "original": "「じゃあ、クドも氷室さんも、部員になれますね」",
+      "translation": "Then Kud and Himuro-san will both become club members.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:141",
+      "speaker_original": "理樹",
+      "original": "「代表者は…どうしましょうか？」",
+      "translation": "What should we do about the representative?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:142",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「それは一応、兼部してない人のほうがいいかな？」",
+      "translation": "I guess I'd prefer someone who isn't in the club at the same time?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:143",
+      "speaker_original": "理樹",
+      "original": "「じゃあ、僕で決定ですね」",
+      "translation": "Then it's decided by me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:144",
+      "speaker_original": "",
+      "original": "部員氏名の欄を埋めていく。",
+      "translation": "I fill out the club member name section.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:145",
+      "speaker_original": "",
+      "original": "代表者欄に、僕の名前を書いて…と。",
+      "translation": "I wrote my name in the representative section...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:146",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「よしよし」",
+      "translation": "There, there.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:147",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「で、他の部員は？」",
+      "translation": "So, what about the other club members?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:148",
+      "speaker_original": "理樹",
+      "original": "「…他の部員？」",
+      "translation": "...Other club members?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:149",
+      "speaker_original": "理樹",
+      "original": "「部の設立に必要なのは３人じゃなかったでしたっけ？」",
+      "translation": "Weren't the three of us necessary to establish the club?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:150",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「ありゃ、知らないの？」",
+      "translation": "Oh, you don't know?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:151",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「同好会の設立は、最低３人でいいけど」",
+      "translation": "I'd like at least three people to form a club, though.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:152",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「部の昇格には５人以上要るのよ」",
+      "translation": "You need more than five people to get promoted to the club.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:153",
+      "speaker_original": "理樹",
+      "original": "「そ、そうなんですか…知りませんでした」",
+      "translation": "I-I see... I didn't know.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:154",
+      "speaker_original": "理樹",
+      "original": "「あれ、でもおかしいな。家庭科部はどうなんです？」",
+      "translation": "Huh? But that's strange. What about the home economics club?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:155",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「どうって？」",
+      "translation": "What do you mean?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:156",
+      "speaker_original": "理樹",
+      "original": "「だって、家庭科部は部長とクドしかいないじゃないですか？」",
+      "translation": "I mean, the only ones in the home economics club are you and Kud, right?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:157",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「失礼ね、３０人は部員いるのよ？」",
+      "translation": "How rude. There are thirty members in the club, you know?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:158",
+      "speaker_original": "理樹",
+      "original": "「そんなに！？」",
+      "translation": "That much!?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:159",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「ま、現役で活動しているのは、私と能美さんだけなんだけど」",
+      "translation": "Well, Noumi-san and I are the only ones active.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:160",
+      "speaker_original": "理樹",
+      "original": "「後はみんな、幽霊部員ってことですか？」",
+      "translation": "Does that mean everyone else is in the ghost club?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:161",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「初日来ただけで、みんな音沙汰なくなっちゃうのよ」",
+      "translation": "Everyone's lost contact with me just because I came on the first day.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:162",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「学食のメニュー向上運動、とか地味な活動ばっかりが多いからかもね」",
+      "translation": "Maybe it's because there's a lot of plain activities like improving the cafeteria menu.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:163",
+      "speaker_original": "理樹",
+      "original": "「うーん、雰囲気はすごくいいんですけどね」",
+      "translation": "Hmm, the atmosphere is really nice, though.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:164",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「そうなのよー」",
+      "translation": "That's right!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:165",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「なぜか新しいメニューに挑戦するたびに人が来なくなるのよねぇ」",
+      "translation": "For some reason, every time I try a new menu, people stop coming.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:166",
+      "speaker_original": "理樹",
+      "original": "「新しいメニューですか…」",
+      "translation": "A new menu...?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:167",
+      "speaker_original": "",
+      "original": "“新しい”というのが微妙に怪しい気がする…。",
+      "translation": "New\" sounds a little suspicious...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:168",
+      "speaker_original": "",
+      "original": "先日のカレー勝負の時も、手際はよかったんだけど、同時に“新しい”ものへの挑戦を忘れていなかった。",
+      "translation": "I've done a good job of it during the curry match the other day, too, but at the same time, I haven't forgotten to challenge \"new\" things.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I've done a good job of it during the curry match the other day, too, but at the same..."
+    },
+    {
+      "id": "seen4002_1:169",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「本当、いまの若い子は、飽きっぽいんだから」",
+      "translation": "Young people are so bored right now.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:170",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「数年前は文化祭で『どっちも料理でShow！』が開けそうなぐらい部員がいたんだけどねー」",
+      "translation": "?? A few years ago, there were so many members that they thought they'd be able to hold a ?? Both of them show off with cooking ?? at the cultural festival.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "?? A few years ago, there were so many members that they thought they'd be able to..."
+    },
+    {
+      "id": "seen4002_1:171",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「今は料理なんて若い女の子は興味ないのかしら？」",
+      "translation": "I wonder if young girls are interested in cooking right now?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:172",
+      "speaker_original": "理樹",
+      "original": "「そ、そうかもですね…」",
+      "translation": "Y-You might be right...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:173",
+      "speaker_original": "",
+      "original": "クドみたいな女の子のほうが珍しいのかなぁ。",
+      "translation": "I wonder if girls like Kud are rarer.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:174",
+      "speaker_original": "理樹",
+      "original": "「それにしても５人か」",
+      "translation": "Still, five?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:175",
+      "speaker_original": "",
+      "original": "今でも同好会の必要基準は満たしているけど、どうせ作るなら一気に部活にしたいな。",
+      "translation": "I still met the requirements of the association, but if I was going to make it anyway, I wanted to make it a club all at once.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I still met the requirements of the association, but if I was going to make it anyway, I..."
+    },
+    {
+      "id": "seen4002_1:176",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「もしかして、当てないの？」",
+      "translation": "Could it be that you're not going to hit me?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:177",
+      "speaker_original": "理樹",
+      "original": "「ええ、まったく」",
+      "translation": "Yeah, seriously.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:178",
+      "speaker_original": "理樹",
+      "original": "「僕、クド、氷室さんの他に、あと２人か…」",
+      "translation": "I, Kud, Himuro-san, and two others...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:179",
+      "speaker_original": "",
+      "original": "ふと、目の前の姿を見つめてみる。",
+      "translation": "I look at the figure in front of me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:180",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「えー？　どうしようかなー？」",
+      "translation": "Ehh? What should I do?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:181",
+      "speaker_original": "理樹",
+      "original": "「いえ、まだなにも言ってませんが」",
+      "translation": "I haven't said anything yet.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:182",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「私、家庭科部の部長という重責があるのよねー」",
+      "translation": "I have a heavy responsibility as the head of the home economics club.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:183",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「兼部できるかって言うと、ちょっと難しいかなぁ」",
+      "translation": "I guess it's a little hard to do both.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:184",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「名前だけ貸すっていうのも、ちょっと無責任な気もするしー」",
+      "translation": "I feel like it'd be a little irresponsible to just lend her my name.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:185",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「まー、その辺は心付け次第で、考えなくはないけどー？」",
+      "translation": "Well, that depends on how you think about it, so I can think about it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:186",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「で…直枝くん、どうする？　にゅふふ」",
+      "translation": "So... Naoe-kun, what should we do? Nyufufu.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:187",
+      "speaker_original": "理樹",
+      "original": "「有月さんに相談してみます」",
+      "translation": "I'll talk to Arizuki-san about it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:188",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「ちょぉっっと待ったぁぁ！」",
+      "translation": "Wait a minute!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:189",
+      "speaker_original": "",
+      "original": "たちまち、ドアを塞がれてしまった。",
+      "translation": "I was immediately blocked by the door.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:190",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「あのね、いまの流れだと、答えはひとつでしょ！」",
+      "translation": "You know, there's only one answer to this!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:191",
+      "speaker_original": "理樹",
+      "original": "「な、なんですか？」",
+      "translation": "W-what is it?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:192",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「『部長！　なんでもしますから、部員になってください！』」",
+      "translation": "President! I'll do anything, so please become a member!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:193",
+      "speaker_original": "理樹",
+      "original": "「二木さんに相談してみます」",
+      "translation": "I'll talk to Futaki-san about it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:194",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「ああっ！　冗談よ冗談！」",
+      "translation": "Ahh! I'm joking, I'm just joking!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:195",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「私の質問に答えてくれれば、部員になってあげるわ」",
+      "translation": "If you answer my question, I'll be your club member.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:196",
+      "speaker_original": "理樹",
+      "original": "「質問、ですか？」",
+      "translation": "A question?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:197",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「その代わり、正確に、まじめに、答えてよ？」",
+      "translation": "But in exchange, give me a serious, accurate answer, okay?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:198",
+      "speaker_original": "理樹",
+      "original": "「ま、まぁ…一応、聞かせてください」",
+      "translation": "W-Well... Please, let me hear it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:199",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「え、えーと…そのね」",
+      "translation": "U-Umm... well...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:200",
+      "speaker_original": "",
+      "original": "急にそわそわしはじめる部長。",
+      "translation": "The club president suddenly starts fidgeting.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:201",
+      "speaker_original": "",
+      "original": "きょろきょろと周囲を確認して、そして口を寄せてきた。",
+      "translation": "I glanced around, then brought my mouth close to hers.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:202",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「どこまで…したの？」",
+      "translation": "How far... did you go?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:203",
+      "speaker_original": "理樹",
+      "original": "「…え」",
+      "translation": "...Huh.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:204",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「だから…能美さんと、そ、そのどこまで進んだのかってことよっ」",
+      "translation": "I'm asking you... how far did you and Noumi-san go?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:205",
+      "speaker_original": "理樹",
+      "original": "「それは、答えられませんよっ」",
+      "translation": "I can't answer that!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:206",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「なんでよ！　言いなさいよ！」",
+      "translation": "Why!? Tell me!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:207",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「はぐらかされると、余計妄想しちゃうじゃないの！」",
+      "translation": "If you dodge the question, it'll just make me fantasize even more!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:208",
+      "speaker_original": "理樹",
+      "original": "「いやいや、そんな部長が思ってるような…」",
+      "translation": "No, no, that's what the president thinks...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:209",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「私が思ってるような関係じゃないって言うの？」",
+      "translation": "Are you saying our relationship isn't what I think it is?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:210",
+      "speaker_original": "理樹",
+      "original": "「部長の豊かな想像力が、どこまで羽ばたいてるかはわかりませんが…」",
+      "translation": "I don't know how much of the club president's rich imagination has spread...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:211",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「人を耳年増の恋人無しのかわいそうなお姉さんみたいに言うんじゃありませんっ！」",
+      "translation": "Don't make me sound like a poor older sister without an older lover!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:212",
+      "speaker_original": "理樹",
+      "original": "「そこまで言ってませんって！」",
+      "translation": "I didn't go that far!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:213",
+      "speaker_original": "",
+      "original": "部長から詰め寄られていると、ドアの開く音がした。",
+      "translation": "I hear the door open as the club president approaches.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:214",
+      "speaker_original": "クド",
+      "original": "「おつかれさまです、部長さん…あれ、リキ」",
+      "translation": "Good work, President... Huh? Riki?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:215",
+      "speaker_original": "理樹",
+      "original": "「あ、クド？」",
+      "translation": "Ah, Kud?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:216",
+      "speaker_original": "クド",
+      "original": "「どうされましたか？」",
+      "translation": "Is something wrong?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:217",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「ちょうどいいところに来たわね」",
+      "translation": "You came at just the right time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:218",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「経緯を説明すると──」",
+      "translation": "Let me explain the details.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:219",
+      "speaker_original": "",
+      "original": "部員数が足りないということを、かいつまんで説明する。",
+      "translation": "I explain to her that we don't have enough members.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:220",
+      "speaker_original": "クド",
+      "original": "「ロケット部ですか！！」",
+      "translation": "The Rocket Club?!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:221",
+      "speaker_original": "",
+      "original": "あ、クドの目がきらきら輝いている。",
+      "translation": "Aha, Kud's eyes are sparkling.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:222",
+      "speaker_original": "クド",
+      "original": "「この学校は天文部もないですし、残念だったんですよ、私」",
+      "translation": "This school doesn't even have an astronomy club, so it's a shame for me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:223",
+      "speaker_original": "クド",
+      "original": "「作りましょう作りましょう！　ロケット部！」",
+      "translation": "Let's make it! Let's make the rocket club!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:224",
+      "speaker_original": "",
+      "original": "わふわふ、とクドは両手を挙げる。",
+      "translation": "Woof, woof.\" Kud raised her hands.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:225",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「そうでしょう？　でも部にするには人数が足りないの」",
+      "translation": "Isn't that right? But we don't have enough people to make it a club.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:226",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「そうなると、誰にお願いすればいいか、分かるわよね？」",
+      "translation": "If that's the case, you know who to ask, right?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:227",
+      "speaker_original": "クド",
+      "original": "「はいっ」",
+      "translation": "Yes.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:228",
+      "speaker_original": "",
+      "original": "ほらごらんなさい、という表情の部長。",
+      "translation": "Come on, take a look.\" The president's expression said that.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:229",
+      "speaker_original": "クド",
+      "original": "「ではリキっ！　有月さんにお願いしてみましょうっ！」",
+      "translation": "Then Riki! Let's ask Arizuki-san!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:230",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「ちっがぁぁぁう！！」",
+      "translation": "Nooo!!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:231",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「目の前にいるでしょ？」",
+      "translation": "You're right in front of me, aren't you?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:232",
+      "speaker_original": "クド",
+      "original": "「え、いいんですか？」",
+      "translation": "Eh, are you sure?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:233",
+      "speaker_original": "クド",
+      "original": "「ですが、家庭科部の部長さんともあろう人が…」",
+      "translation": "But the president of the home economics club...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:234",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「ここは可愛い後輩のために、このご隠居のからだが役に立つなら…にゅっふふふ」",
+      "translation": "I'm going to retire for the sake of my cute underclassman... Nyufufufu.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:235",
+      "speaker_original": "クド",
+      "original": "「ありがとうございます！」",
+      "translation": "Thank you!",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:236",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「その代わり！」",
+      "translation": "But in exchange!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:237",
+      "speaker_original": "クド",
+      "original": "「わふ！？」",
+      "translation": "Waf!?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:238",
+      "speaker_original": "理樹",
+      "original": "「クド、真面目に聞いちゃだめだよ」",
+      "translation": "Kud, don't listen to me seriously.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:239",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「直枝くんは黙っててっ」",
+      "translation": "Shut up, Naoe-kun!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:240",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「ちょっと聞きたいことがあるんだけどなー？」",
+      "translation": "There's something I'd like to ask you.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:241",
+      "speaker_original": "クド",
+      "original": "「な、なんでしょうか？」",
+      "translation": "Wh-What is it?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:242",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「能美さん、耳を貸しなさい」",
+      "translation": "Noumi-san, lend me your ear.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:243",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「ごにょごにょ…」",
+      "translation": "Mumble, mumble...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:244",
+      "speaker_original": "クド",
+      "original": "「ええっ…！？」",
+      "translation": "Whaaat...!?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:245",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「にゅっふっふー！　ばっちり詳細に答えてもらうわよ！」",
+      "translation": "Nyufufuuu! I'll have you give me a detailed answer!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:246",
+      "speaker_original": "クド",
+      "original": "「あ、あわわ…」",
+      "translation": "A-Awawa...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:247",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「どこまでいったのよー、白状なさい。うりうり」",
+      "translation": "How far have you gone? Come clean. Uriuri.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:248",
+      "speaker_original": "理樹",
+      "original": "「クドを突っつかないでください…」",
+      "translation": "Please don't poke Kud...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:249",
+      "speaker_original": "クド",
+      "original": "「は、恥ずかしいです…」",
+      "translation": "I-It's embarrassing...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:250",
+      "speaker_original": "理樹",
+      "original": "「いやいや、別に答える必要はないんだよ？」",
+      "translation": "No, no, there's no need to answer that.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:251",
+      "speaker_original": "クド",
+      "original": "「…でも、これもロケットを飛ばすためですものね」",
+      "translation": "...But this is all for the sake of launching rockets.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:252",
+      "speaker_original": "理樹",
+      "original": "「ええっ！」",
+      "translation": "Ehhh!?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:253",
+      "speaker_original": "クド",
+      "original": "「そ、その、部長さん」",
+      "translation": "U-Um, President?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:254",
+      "speaker_original": "クド",
+      "original": "「耳を貸してください」",
+      "translation": "Please lend me your ear.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:255",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「ふふふ。やっとその気になったようね…」",
+      "translation": "Fufufu. It seems you've finally decided to do so...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:256",
+      "speaker_original": "理樹",
+      "original": "「ちょ、ちょっとクド…」",
+      "translation": "H-Hey, Kud...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:257",
+      "speaker_original": "",
+      "original": "真っ赤な顔で、クドは視線を落としている。",
+      "translation": "A bright red face, Kud lowered her gaze.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:258",
+      "speaker_original": "",
+      "original": "そして、そっと部長に耳打ちした。",
+      "translation": "I whisper into the president's ear.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:259",
+      "speaker_original": "クド",
+      "original": "「ごにょごにょ…」",
+      "translation": "Mumble, mumble...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:260",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「………」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:261",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「えぇぇぇぇーーーーーーっ！！！！！！」",
+      "translation": "EEEhhhh!!!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:262",
+      "speaker_original": "理樹",
+      "original": "「なんですか、その悲鳴はっ！」",
+      "translation": "What's with that scream?!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:263",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「この…けだものぉっ！！！」",
+      "translation": "You... beast!!!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:264",
+      "speaker_original": "理樹",
+      "original": "「そしていきなり罵られたっ！？」",
+      "translation": "And then you suddenly insulted me!?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:265",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「あなたたち、やっていいことと悪いことがあるんじゃないかしらっ」",
+      "translation": "I wonder if there are any good or bad things you guys can do.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:266",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「若気の至りにも、限度ってものがあるのよ！？」",
+      "translation": "There's a limit to how young you can be, you know!?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:267",
+      "speaker_original": "理樹",
+      "original": "「ちょ、ちょっと、いったいなにを聞かされたんですかっ？」",
+      "translation": "H-Hey, what on earth did you hear?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:268",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「あー…恥ずかしいっ、すっごい恥ずかしいっ」",
+      "translation": "Ahh... It's so embarrassing, so embarrassesing!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:269",
+      "speaker_original": "",
+      "original": "僕そんなに変なことしたっけ？",
+      "translation": "I didn't do anything that weird?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:270",
+      "speaker_original": "",
+      "original": "それとも僕が普通だと思っていることが実は特殊だったの？",
+      "translation": "Or was it that what I thought was normal was actually special?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:271",
+      "speaker_original": "理樹",
+      "original": "「ちょっとクド！　いったいなにを言ったの？」",
+      "translation": "Hey, Kud! What on earth did you say?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:272",
+      "speaker_original": "クド",
+      "original": "「そ、それは…」",
+      "translation": "Th-That's...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:273",
+      "speaker_original": "クド",
+      "original": "「恥ずかしくて、とても口には出来ませんっ！」",
+      "translation": "It's so embarrassing, I can't say it!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:274",
+      "speaker_original": "理樹",
+      "original": "「だから、どう説明したのさーっ！」",
+      "translation": "So how did you explain it?!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:275",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「夏…それは少女が大人になる季節…か」",
+      "translation": "Summer... That's the season when girls grow up, huh?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:276",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「…世の中には、私の未だ知らない世界があるのねぇ…」",
+      "translation": "...There are worlds in this world that I still don't know about...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:277",
+      "speaker_original": "",
+      "original": "部長は、一つ賢くなったわ…としみじみ呟きながら遠い目をしていた。",
+      "translation": "I've gotten smarter...\" Prez muttered as he stared off into the distance.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:278",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「はい、これで私もロケット部の一員と」",
+      "translation": "Yes. With this, I'll be a member of the Rocket Club.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:279",
+      "speaker_original": "",
+      "original": "冷静になった部長が用紙に記名してくれた。",
+      "translation": "The president, who had calmed down, wrote down his name on the form.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:280",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「これであと一人いれば申請ができるわね」",
+      "translation": "With this, we can apply for one more person.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:281",
+      "speaker_original": "理樹",
+      "original": "「はい、ありがとうございます」",
+      "translation": "Yes, thank you very much.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:282",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「誰か当てはあるの？」",
+      "translation": "Do you have any idea who it could be?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:283",
+      "speaker_original": "理樹",
+      "original": "「とりあえず、二木さんか有月さんあたりにお願いしてみようかなと」",
+      "translation": "I thought I'd ask Futaki-san or Arizuki-san for help.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:284",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「そう、ガンバってね」",
+      "translation": "Yeah, good luck.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:285",
+      "speaker_original": "理樹",
+      "original": "「はい」",
+      "translation": "Yes.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:286",
+      "speaker_original": "理樹",
+      "original": "「…と、部長、肩にゴミがついていますよ？」",
+      "translation": "...P-Prez, there's some trash on your shoulder.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:287",
+      "speaker_original": "",
+      "original": "糸くずだろうか、取ってあげようと手を伸ばすと…。",
+      "translation": "I reach out to grab it, but...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:288",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「ーーっ！」",
+      "translation": "!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:289",
+      "speaker_original": "理樹",
+      "original": "「え…えっと…」",
+      "translation": "Uh... umm...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:290",
+      "speaker_original": "",
+      "original": "顔を真っ赤にしながらズザザっ、と凄い勢いで後ろに下がられた…。",
+      "translation": "I felt myself fall back with incredible force, my face bright red...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:291",
+      "speaker_original": "あーちゃん先輩",
+      "original": "「そ、それじゃあ直枝くん、私はちょっと用事があるから」",
+      "translation": "O-Okay then, Naoe-kun. I have something to do.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:292",
+      "speaker_original": "",
+      "original": "そのままそそくさと、部室を去っていった。",
+      "translation": "I quickly leave the clubroom.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:293",
+      "speaker_original": "理樹",
+      "original": "「ねぇクド…」",
+      "translation": "Hey, Kud...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:294",
+      "speaker_original": "クド",
+      "original": "「はい」",
+      "translation": "Yes.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:295",
+      "speaker_original": "理樹",
+      "original": "「部長に何を言ったの…？」",
+      "translation": "What did you say to the president...?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:296",
+      "speaker_original": "クド",
+      "original": "「そ、それは…」",
+      "translation": "Th-That's...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:297",
+      "speaker_original": "クド",
+      "original": "「恥ずかしくて言えないのですっ」",
+      "translation": "I'm too embarrassed to say it!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:298",
+      "speaker_original": "理樹",
+      "original": "「気になるよっ」",
+      "translation": "I'm curious!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:299",
+      "speaker_original": "",
+      "original": "結局、どんなにお願いしても教えてもらえなかった…。",
+      "translation": "No matter how much I begged her, she wouldn't tell me...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:300",
+      "speaker_original": "クド",
+      "original": "「部員さん、あと一人ですねー」",
+      "translation": "There's only one member left.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:301",
+      "speaker_original": "理樹",
+      "original": "「うん、そうだね」",
+      "translation": "Yeah, I guess so.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:302",
+      "speaker_original": "",
+      "original": "部活申請用紙を眺める。",
+      "translation": "I looked at the club application form.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:303",
+      "speaker_original": "",
+      "original": "部長を加えて、あと残りひとり。",
+      "translation": "I've added the club president, and there's only one left.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:304",
+      "speaker_original": "理樹",
+      "original": "「そう言えば、部長の本名ってなんて言うんだっけ？」",
+      "translation": "Come to think of it, what's the president's real name again?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:305",
+      "speaker_original": "クド",
+      "original": "「私も知らないですねぇ…」",
+      "translation": "I don't know either...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:306",
+      "speaker_original": "クド",
+      "original": "「最初は寮長さん、って呼んでましたし、今は部長さん、ですし」",
+      "translation": "At first, I called you the dorm head, and now you're the president.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:307",
+      "speaker_original": "",
+      "original": "用紙を眺める。",
+      "translation": "I stare at the paper.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:308",
+      "speaker_original": "",
+      "original": "特に変わった名前ではないなー…。",
+      "translation": "I don't think it's a particularly unusual name...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:309",
+      "speaker_original": "クド",
+      "original": "「あま…」",
+      "translation": "Ama...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:310",
+      "speaker_original": "",
+      "original": "クドが名前を読み上げかける。",
+      "translation": "She started reading the name aloud.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:311",
+      "speaker_original": "佳奈多",
+      "original": "「クドリャフカ？」",
+      "translation": "Kudryavka?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:312",
+      "speaker_original": "",
+      "original": "ちょうど通りすがろうとしたのは、何かの日誌を抱えた二木さんだった。",
+      "translation": "I was just about to pass by Futaki-san, carrying some kind of logbook.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:313",
+      "speaker_original": "クド",
+      "original": "「あ、佳奈多さんです」",
+      "translation": "Oh, it's Kanata-san.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:314",
+      "speaker_original": "佳奈多",
+      "original": "「ふたりして、なに眺めてるの？」",
+      "translation": "What are you two looking at?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:315",
+      "speaker_original": "理樹",
+      "original": "「部活の申請用紙なんだ」",
+      "translation": "It's a club application form.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:316",
+      "speaker_original": "佳奈多",
+      "original": "「あぁ、正式にロケット部を作るつもりね？」",
+      "translation": "Yeah, you're going to officially form a rocket club, right?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:317",
+      "speaker_original": "佳奈多",
+      "original": "「いいと思うわよ、その方が色々と便利そうだし」",
+      "translation": "I think it's fine. It sounds like it'd be more convenient that way.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:318",
+      "speaker_original": "理樹",
+      "original": "「ええ…それが、問題があって…」",
+      "translation": "Yeah... There's a problem with that...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:319",
+      "speaker_original": "佳奈多",
+      "original": "「問題？」",
+      "translation": "A problem?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:320",
+      "speaker_original": "理樹",
+      "original": "「二木さん。ちょっとお願いがあるんだけど」",
+      "translation": "Futaki-san. I have a request.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:321",
+      "speaker_original": "理樹",
+      "original": "「ロケット部の部員になってくれないかな？」",
+      "translation": "Would you be a member of the Rocket Club?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:322",
+      "speaker_original": "佳奈多",
+      "original": "「…どうして私が？」",
+      "translation": "...Why me?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:323",
+      "speaker_original": "理樹",
+      "original": "「二木さんなら知ってると思うけど、部を作るには部員が５人以上必要なんだよね」",
+      "translation": "I'm sure Futaki-san knows this, but we need at least five members to form a club.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:324",
+      "speaker_original": "理樹",
+      "original": "「だから、誰か名前を貸してくれないかと…」",
+      "translation": "So I was wondering if someone could lend me their name...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:325",
+      "speaker_original": "佳奈多",
+      "original": "「………」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:326",
+      "speaker_original": "佳奈多",
+      "original": "「あのね、クドリャフカ？　いい？」",
+      "translation": "Hey, Kudryavka? Can I?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:327",
+      "speaker_original": "クド",
+      "original": "「わ、わふっ…？」",
+      "translation": "W-waf...?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:328",
+      "speaker_original": "",
+      "original": "二木さんがじっとクドを見る。",
+      "translation": "She stared at Kud.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:329",
+      "speaker_original": "佳奈多",
+      "original": "「安易なやり方で、部員を集めてどうするの？」",
+      "translation": "What are you going to do with the club members gathering in such an easy way?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:330",
+      "speaker_original": "佳奈多",
+      "original": "「いい？　これはあなたたちの熱意が試されてるのよ」",
+      "translation": "Listen. This is a test of your passion.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:331",
+      "speaker_original": "佳奈多",
+      "original": "「最低５人は部員を集めるだけの、情熱を認められないといけないの」",
+      "translation": "At least five people need to be recognized for their passion to gather members.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:332",
+      "speaker_original": "佳奈多",
+      "original": "「それを、名前だけ貸してだなんて…」",
+      "translation": "I can't believe you lent me your name...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:333",
+      "speaker_original": "",
+      "original": "まずい、これはちょっと怒っている…！",
+      "translation": "It's bad. She's a little angry...!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:334",
+      "speaker_original": "クド",
+      "original": "「わ、わふっ…す、すみませんです！」",
+      "translation": "W-Wafu... I-I'm sorry!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:335",
+      "speaker_original": "理樹",
+      "original": "「ぼ、僕たち…ちょっと急ぎすぎたみたいだね」",
+      "translation": "W-We... seem to be in a bit too much of a hurry.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:336",
+      "speaker_original": "クド",
+      "original": "「そ、そうです。反省します」",
+      "translation": "Th-That's right. I'll reflect on my actions.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:337",
+      "speaker_original": "クド",
+      "original": "「頑張って、熱意ある部員さんを探したいと思います」",
+      "translation": "I want to do my best to find a passionate member.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:338",
+      "speaker_original": "佳奈多",
+      "original": "「……」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:339",
+      "speaker_original": "",
+      "original": "腕組みをしたまま、たんたん、と上靴が床を叩いている。",
+      "translation": "A pair of shoes tapped against the floor, arms still crossed.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:340",
+      "speaker_original": "理樹",
+      "original": "「ほっ…」",
+      "translation": "Phew...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:341",
+      "speaker_original": "",
+      "original": "怒りがトーンダウンしたみたいだった。",
+      "translation": "I feel like my anger has gone down.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:342",
+      "speaker_original": "佳奈多",
+      "original": "「それで？」",
+      "translation": "And then?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:343",
+      "speaker_original": "クド",
+      "original": "「はい？」",
+      "translation": "Pardon?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:344",
+      "speaker_original": "佳奈多",
+      "original": "「クドリャフカ、あなたは情熱ある部員なわけでしょう」",
+      "translation": "Kudryavka, you are a passionate member of the club, aren't you?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:345",
+      "speaker_original": "クド",
+      "original": "「は、はいっ！」",
+      "translation": "Y-Yes!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:346",
+      "speaker_original": "佳奈多",
+      "original": "「そんなあなたが私にちょっと言われただけで諦めるわけ？」",
+      "translation": "So you're going to give up just because I told you to?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:347",
+      "speaker_original": "",
+      "original": "ふふん、と二木さんは鼻を鳴らした。",
+      "translation": "Heh heh.\" Futaki-san snorted.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:348",
+      "speaker_original": "クド",
+      "original": "「…あ…なるほど」",
+      "translation": "...Ah... I see.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:349",
+      "speaker_original": "佳奈多",
+      "original": "「押してだめなら引いてみなさい」",
+      "translation": "If you can't push it, try pulling it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:350",
+      "speaker_original": "クド",
+      "original": "「引く…ひく…」",
+      "translation": "It's... going to... twitch...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:351",
+      "speaker_original": "クド",
+      "original": "「そうです！」",
+      "translation": "Exactly!",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:352",
+      "speaker_original": "",
+      "original": "クドが何かいい考えを思いついたようだった。",
+      "translation": "I guess Kud had come up with a good idea.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:353",
+      "speaker_original": "クド",
+      "original": "「今入部していただけると、なんと！」",
+      "translation": "If you join the club right now, what will happen?!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:354",
+      "speaker_original": "クド",
+      "original": "「部室においてある『うなせん王国』を進呈しますっ！」",
+      "translation": "I'll present you with the Kingdom of Nona, which is in the clubroom!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:355",
+      "speaker_original": "",
+      "original": "買収するつもりだ！",
+      "translation": "I'm going to buy you out!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:356",
+      "speaker_original": "佳奈多",
+      "original": "「物で釣らないの、クドリャフカ」",
+      "translation": "Don't fish with objects, Kudryavka.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:357",
+      "speaker_original": "",
+      "original": "ぽふ。",
+      "translation": "Pfft.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:358",
+      "speaker_original": "クド",
+      "original": "「わふっ！」",
+      "translation": "Waf!",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:359",
+      "speaker_original": "",
+      "original": "クドの頭の上に日誌を乗せた二木さんは、ふと考え込んだ。",
+      "translation": "A logbook rested on top of Kud's head, and Futaki-san pondered.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:360",
+      "speaker_original": "佳奈多",
+      "original": "「…あのお煎餅、また新しいのをおいてあるの？」",
+      "translation": "...Is there another new rice cracker left?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:361",
+      "speaker_original": "クド",
+      "original": "「わふ？　あと一袋あったはずですけれど？」",
+      "translation": "Wafu? I thought there was one bag left.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:362",
+      "speaker_original": "佳奈多",
+      "original": "「ええ、でもそれは私が…」",
+      "translation": "Yeah, but that's because I...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:363",
+      "speaker_original": "佳奈多",
+      "original": "「あ…」",
+      "translation": "Ah...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:364",
+      "speaker_original": "理樹",
+      "original": "「二木さん…？」",
+      "translation": "Futaki...?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:365",
+      "speaker_original": "",
+      "original": "語るに落ちるとはこのことだ。",
+      "translation": "It's what I'm saying.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:366",
+      "speaker_original": "クド",
+      "original": "「まさか佳奈多さん…こっそり食べてしまいましたか」",
+      "translation": "Don't tell me... Kanata-san secretly ate it?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:367",
+      "speaker_original": "佳奈多",
+      "original": "「署名させてもらうわ」",
+      "translation": "I'll sign it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:368",
+      "speaker_original": "",
+      "original": "立場、弱っ！！",
+      "translation": "I'm weak!!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:369",
+      "speaker_original": "佳奈多",
+      "original": "「部員にはなるけど、寮長の仕事が忙しくて、ほとんど役に立たないから。それでいい？」",
+      "translation": "I'll be a club member, but I'm busy with my dorm leader work, so I'm pretty much useless. Are you okay with that?",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I'll be a club member, but I'm busy with my dorm leader work, so I'm pretty much useless..."
+    },
+    {
+      "id": "seen4002_1:370",
+      "speaker_original": "クド",
+      "original": "「はいです！　ありがとうございます、佳奈多さんっ」",
+      "translation": "Yes! Thank you very much, Kanata-san!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:371",
+      "speaker_original": "",
+      "original": "クドは二木さんの両手を取ってぶんぶんと振り回した。",
+      "translation": "She took Futaki-san's hands and waved them around.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:372",
+      "speaker_original": "佳奈多",
+      "original": "「ちょ、ちょっと痛いってクドリャフカ」",
+      "translation": "I-It hurts a little, Kudryavka.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:373",
+      "speaker_original": "クド",
+      "original": "「わふっ。すみませんです。あはは」",
+      "translation": "Wafu. I'm sorry. Ahaha.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:374",
+      "speaker_original": "佳奈多",
+      "original": "「まったくもう。あなたといい、氷室さんといい…どうしてそうまっすぐなのかしらね」",
+      "translation": "Geez. Between you and Himuro-san... I wonder why you're so straightforward.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:375",
+      "speaker_original": "クド",
+      "original": "「いけませんか？」",
+      "translation": "Can I not?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:376",
+      "speaker_original": "佳奈多",
+      "original": "「いけなくはないけど。時々自分がちっぽけに思えてくるわ」",
+      "translation": "It's not that I can't do it, but sometimes I feel like I'm tiny.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:377",
+      "speaker_original": "",
+      "original": "それは僕も同感だった。",
+      "translation": "I felt the same way.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:378",
+      "speaker_original": "佳奈多",
+      "original": "「そうそう、申請書は宿直の先生に渡しておきなさい」",
+      "translation": "Oh yeah, give the application form to the teacher on night duty.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:379",
+      "speaker_original": "佳奈多",
+      "original": "「ちょうど部活動管理担当のひとだから」",
+      "translation": "I'm just in charge of club management.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:380",
+      "speaker_original": "クド",
+      "original": "「はい、そうします」",
+      "translation": "Yes, I'll do that.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:381",
+      "speaker_original": "佳奈多",
+      "original": "「じゃ寮の仕事があるから」",
+      "translation": "I have work to do at the dorm, then.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:382",
+      "speaker_original": "クド",
+      "original": "「はいです。がんばってくださいー」",
+      "translation": "Yes. Do your best.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:383",
+      "speaker_original": "佳奈多",
+      "original": "「あなたもね、クドリャフカ。ついでに直枝も」",
+      "translation": "You too, Kudryavka. And Naoe too.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:384",
+      "speaker_original": "",
+      "original": "僕はついでなのかっ。",
+      "translation": "I guess I'm the one who's doing it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:385",
+      "speaker_original": "",
+      "original": "二木さんはひらひらと手を振って、廊下の角に消えた。",
+      "translation": "A wave of her hand, Futaki-san disappeared into the corner of the hallway.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:386",
+      "speaker_original": "理樹",
+      "original": "「やれやれ、だね」",
+      "translation": "Good grief, huh?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:387",
+      "speaker_original": "理樹",
+      "original": "「というか二木さん、もともと断るつもりはなかったんじゃないのかな…」",
+      "translation": "Actually, Futaki-san, I don't think you had any intention of turning her down in the first place...",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "Actually, Futaki-san, I don't think you had any intention of turning her down in the first..."
+    },
+    {
+      "id": "seen4002_1:388",
+      "speaker_original": "クド",
+      "original": "「あはは。そうかもしれません」",
+      "translation": "Ahaha. That might be true.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:389",
+      "speaker_original": "",
+      "original": "なんだかんだ言ってクドに甘いからなぁ、あのひとも。",
+      "translation": "It's because she's so soft on Kud.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:390",
+      "speaker_original": "理樹",
+      "original": "「なんとか、５人の部員が集まったわけだけど…」",
+      "translation": "We managed to get five members together, but...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:391",
+      "speaker_original": "クド",
+      "original": "「あ、氷室さんです」",
+      "translation": "Ah, it's Himuro.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:392",
+      "speaker_original": "",
+      "original": "職員室へ向かう途中で氷室さんと出くわした。",
+      "translation": "I run into Himuro on my way to the staff room.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:393",
+      "speaker_original": "氷室",
+      "original": "「朝からバタバタしてると思ったら、そういうことだったの」",
+      "translation": "I thought you'd been busy all morning, but that's what happened.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:394",
+      "speaker_original": "",
+      "original": "部長か二木さんに話を聞いたんだろう。部活申請用紙を指差す氷室さん。",
+      "translation": "I'm sure she heard the club president or Futaki-san's story. Himuro points at the club application form.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "I'm sure she heard the club president or Futaki-san's story. Himuro points at the club..."
+    },
+    {
+      "id": "seen4002_1:395",
+      "speaker_original": "理樹",
+      "original": "「本当、大騒ぎだったよ」",
+      "translation": "It really was a big fuss.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:396",
+      "speaker_original": "クド",
+      "original": "「本当は、興味があって熱意もある部員さんを集めるべきなのでしょうけど…」",
+      "translation": "I think we should gather members who are interested and passionate about it...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:397",
+      "speaker_original": "氷室",
+      "original": "「リャーチカは甘いわね」",
+      "translation": "Ryachika's so naive.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:398",
+      "speaker_original": "クド",
+      "original": "「わ、わふ…そうでしょうか？」",
+      "translation": "W-Wafu... Is that so?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:399",
+      "speaker_original": "氷室",
+      "original": "「利用できるものは、利用する」",
+      "translation": "I'll use what I can.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:400",
+      "speaker_original": "氷室",
+      "original": "「貰えるものはいただく、そして奪えるものはぶんどっちゃう」",
+      "translation": "I'll take what I can get, and what I can take away.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:401",
+      "speaker_original": "氷室",
+      "original": "「それが、正しい宇宙開発の在り方よ」",
+      "translation": "That's the correct way to develop the universe.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:402",
+      "speaker_original": "理樹",
+      "original": "「それは氷室さんのやりかたじゃないですか？」",
+      "translation": "Isn't that Himuro-san's way of doing things?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:403",
+      "speaker_original": "クド",
+      "original": "「でもちょっぴり後ろめたさはあります…」",
+      "translation": "But I do feel a little guilty...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:404",
+      "speaker_original": "クド",
+      "original": "「本当に、これでよかったのでしょうか」",
+      "translation": "Is this really the right thing to do?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:405",
+      "speaker_original": "氷室",
+      "original": "「じゃ、ふたりに訊くわ」",
+      "translation": "Then I'll ask you two.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:406",
+      "speaker_original": "氷室",
+      "original": "「アメリカのアポロ計画。ソ連のＬ３計画」",
+      "translation": "The Apollo Project in America. The Soviet L3 Project.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:407",
+      "speaker_original": "氷室",
+      "original": "「これらの計画は本当に行って良かったと思う？」",
+      "translation": "Do you really think it's a good idea to go with these plans?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:408",
+      "speaker_original": "理樹",
+      "original": "「え？」",
+      "translation": "Huh?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:409",
+      "speaker_original": "氷室",
+      "original": "「十数兆円の予算。数十万人の人員。それらを投入した２０世紀中の大プロジェクト」",
+      "translation": "A budget of ten trillion yen. Hundreds of thousands of people. A major project in the 20th century.",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "A budget of ten trillion yen. Hundreds of thousands of people. A major project in the 20th..."
+    },
+    {
+      "id": "seen4002_1:410",
+      "speaker_original": "氷室",
+      "original": "「膨大な年月が費やされた挑戦で、私たちは…人類は、何を手にしたかしら？」",
+      "translation": "What did we... what did humanity gain from the challenge that took so many years?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:411",
+      "speaker_original": "理樹",
+      "original": "「そ、それは…ほら、月面の調査とか」",
+      "translation": "W-Well... you know, like investigating the moon?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:412",
+      "speaker_original": "氷室",
+      "original": "「ちなみに月の石の成分は、すべて地球上で採取できるものよ」",
+      "translation": "By the way, all of the moonstones on Earth can be harvested.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:413",
+      "speaker_original": "氷室",
+      "original": "「そんなものを持ち帰った意味って？」",
+      "translation": "What's the point of bringing something like that back?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:414",
+      "speaker_original": "理樹",
+      "original": "「う…」",
+      "translation": "Uh...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:415",
+      "speaker_original": "クド",
+      "original": "「…月の石の半分は、酸素で出来ています」",
+      "translation": "...Half of the moon rock is made of oxygen.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:416",
+      "speaker_original": "クド",
+      "original": "「つまり、月の石を元にして、空気を作り出せるのです」",
+      "translation": "In other words, it can create air based on the moon rock.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:417",
+      "speaker_original": "理樹",
+      "original": "「あ…じゃあ、月に住むときはそれを利用すれば…」",
+      "translation": "Ah... Then, when you live on the moon, you can use it...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:418",
+      "speaker_original": "クド",
+      "original": "「水素さえあれば、水も作れてしまいます」",
+      "translation": "As long as we have hydrogen, we can make water.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:419",
+      "speaker_original": "クド",
+      "original": "「ですので、月の石を持ち帰ったのは、大きな意味があるのです」",
+      "translation": "Therefore, bringing back the moon rock means a lot to me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:420",
+      "speaker_original": "氷室",
+      "original": "「…ちなみに、月面には大量のヘリウム３が含まれていることもわかったわ」",
+      "translation": "...By the way, we also learned that the moon contains a large amount of helium3.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:421",
+      "speaker_original": "氷室",
+      "original": "「このヘリウム３は、核融合炉の燃料となるの」",
+      "translation": "This helium3 is fuel for the fusion reactor.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:422",
+      "speaker_original": "理樹",
+      "original": "「ということは、宇宙船の燃料を、月から調達できるんだ？」",
+      "translation": "Which means we can get fuel for the spaceship from the moon?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:423",
+      "speaker_original": "クド",
+      "original": "「そんな時代が来るかも知れませんねー」",
+      "translation": "That might be the time for that.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:424",
+      "speaker_original": "氷室",
+      "original": "「燃料電池や、シリコンＩＣチップの技術発展にも寄与しているわ」",
+      "translation": "It's also contributing to the development of fuel cells and silicon IC chips.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:425",
+      "speaker_original": "氷室",
+      "original": "「現代のコンピュータがあるのは、アポロ計画のおかげかもしれないわね」",
+      "translation": "Maybe it's because of the Apollo Project that modern computers exist.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:426",
+      "speaker_original": "",
+      "original": "そう言って、手元のノートパソコンを叩いてみせた。",
+      "translation": "I tapped the laptop in my hand as I spoke.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:427",
+      "speaker_original": "理樹",
+      "original": "「じゃあ、アポロ計画はやってよかったんじゃないですか！」",
+      "translation": "Then isn't it great that we did the Apollo Project?!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:428",
+      "speaker_original": "氷室",
+      "original": "「もちろん、大きな意味があったわ」",
+      "translation": "Of course, it meant a lot to me.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:429",
+      "speaker_original": "氷室",
+      "original": "「でも…やらなければ、誰にも分からなかった」",
+      "translation": "But... if I hadn't done it, no one would have known.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:430",
+      "speaker_original": "クド",
+      "original": "「それは…そうだと思います」",
+      "translation": "Well... I think so.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:431",
+      "speaker_original": "氷室",
+      "original": "「だからね、リャーチカ」",
+      "translation": "So, Ryachika.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:432",
+      "speaker_original": "氷室",
+      "original": "「私たちは、やらなければいけないのよ」",
+      "translation": "We have to do it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:433",
+      "speaker_original": "氷室",
+      "original": "「宇宙開発の話をするとね、やれ予算がどうだ、意義がどうだと言い出すやつが出てくるの」",
+      "translation": "When we talk about space development, some people start saying things like, What about the budget?' or What's the point?'",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "When we talk about space development, some people start saying things like, What..."
+    },
+    {
+      "id": "seen4002_1:434",
+      "speaker_original": "氷室",
+      "original": "「そいつらを、情熱と論理と詭弁と屁理屈でやりこめるのも私たちの仕事よ」",
+      "translation": "It's our job to make them work with passion, logic, sophistry, and quibble.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:435",
+      "speaker_original": "氷室",
+      "original": "「だって、誰かがやらないといけないことだもの」",
+      "translation": "I mean, it's something someone has to do.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:436",
+      "speaker_original": "クド",
+      "original": "「氷室さん…」",
+      "translation": "Himuro...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:437",
+      "speaker_original": "氷室",
+      "original": "「というわけで、行きましょうか？」",
+      "translation": "So, shall we go?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:438",
+      "speaker_original": "理樹",
+      "original": "「そうですね。早くこれを先生に提出しましょう」",
+      "translation": "You're right. Let's hurry and submit this to the teacher.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:439",
+      "speaker_original": "氷室",
+      "original": "「違うわよ。部員集めよ」",
+      "translation": "No. I'm gathering members.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:440",
+      "speaker_original": "理樹",
+      "original": "「え？　必要な人数はもう集まりましたよ？」",
+      "translation": "Huh? We've already gathered all the people we need.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:441",
+      "speaker_original": "氷室",
+      "original": "「甘いわね、部活動を設立すれば部費がもらえるはずでしょ」",
+      "translation": "You're so naive. If you set up a club, you should be able to get paid for it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:442",
+      "speaker_original": "クド",
+      "original": "「あ、確かに。家庭科部にも部費が支給されています」",
+      "translation": "Oh, you're right. The home economics club is also provided with club funds.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:443",
+      "speaker_original": "氷室",
+      "original": "「部費は部員数×２万円よ」",
+      "translation": "The club fee is 20,000 yen per member.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:444",
+      "speaker_original": "理樹",
+      "original": "「そうなんですか？！　じゃあ五人なら、十万円の部費がもらえるんだ」",
+      "translation": "Really?! Then five people would receive a hundred thousand yen in club funds.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:445",
+      "speaker_original": "理樹",
+      "original": "「それだけあれば、ロケット製作の足しになるね」",
+      "translation": "That's all it takes to make a rocket.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:446",
+      "speaker_original": "氷室",
+      "original": "「なに言ってるの、全然足りないわよ」",
+      "translation": "What are you saying? It's not enough.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:447",
+      "speaker_original": "クド",
+      "original": "「元々私の自由研究でしたし、貯金とか使おうと思ってたんですけど…」",
+      "translation": "It was my own independent research to begin with, so I was thinking of using my savings...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:448",
+      "speaker_original": "氷室",
+      "original": "「リャーチカ、さっき言ったでしょ？」",
+      "translation": "Ryachika, I told you earlier, didn't I?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:449",
+      "speaker_original": "クド",
+      "original": "「わふ？」",
+      "translation": "Waf?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:450",
+      "speaker_original": "氷室",
+      "original": "「貰えるものはふんだくる、そして奪えるものはひっぱぐる…って」",
+      "translation": "I'll take what I can get, and I'll snatch what I can...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:451",
+      "speaker_original": "理樹",
+      "original": "「さっきより表現が過激になってませんか…」",
+      "translation": "Isn't that a bit more extreme than before...?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:452",
+      "speaker_original": "氷室",
+      "original": "「さて…」",
+      "translation": "Now then...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:453",
+      "speaker_original": "",
+      "original": "氷室さんはニヤっと笑みを浮かべると肩をぐるぐる回す。",
+      "translation": "A grin spread across Himuro's face, and she rolled her shoulders.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:454",
+      "speaker_original": "氷室",
+      "original": "「今この学校に残ってるのは何人いるの、リャーチカ？」",
+      "translation": "How many people are left in this school right now, Ryachika?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:455",
+      "speaker_original": "クド",
+      "original": "「え、えっと、十数人じゃないでしょうか。２０人はいないと思いますけど」",
+      "translation": "U-Um, I think there are a dozen of them. I don't think there are twenty of them.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:456",
+      "speaker_original": "氷室",
+      "original": "「全員入って貰いましょう」",
+      "translation": "Let's have everyone come in.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:457",
+      "speaker_original": "理樹",
+      "original": "「ええーっ！？」",
+      "translation": "Ehhhh!?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:458",
+      "speaker_original": "氷室",
+      "original": "「さ、行きましょう」",
+      "translation": "Now, let's go.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:459",
+      "speaker_original": "理樹",
+      "original": "「ちょ、ちょっと氷室さっ…」",
+      "translation": "H-Hey, Himuro...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:460",
+      "speaker_original": "氷室",
+      "original": "「ちょっとちょっと、そこのキミ」",
+      "translation": "Hey, hey, you there.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:461",
+      "speaker_original": "氷室",
+      "original": "「私、生徒会執行部のほうから来たものなんだけど」",
+      "translation": "I'm from the Student Council Executives.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:462",
+      "speaker_original": "氷室",
+      "original": "「そうなんだ、野球部も大変ねぇ」",
+      "translation": "I see. It must be tough for the baseball club.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:463",
+      "speaker_original": "氷室",
+      "original": "「用具については検討してみるから、ここに記名してもらえる？」",
+      "translation": "I'll think about the tools, so could you write them down here?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:464",
+      "speaker_original": "氷室",
+      "original": "「キミは縞模様のソックスをはいているな？」",
+      "translation": "You're wearing striped socks, aren't you?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:465",
+      "speaker_original": "氷室",
+      "original": "「立派な校則違反だ。場合によっては見逃してやってもいいが…」",
+      "translation": "It's a violation of school rules. Depending on the circumstances, I could let you go...",
+      "status": "machine-draft",
+      "notes": "Review automatic display caption against full draft.",
+      "display_translation": "It's a violation of school rules. Depending on the circumstances, I could let..."
+    },
+    {
+      "id": "seen4002_1:466",
+      "speaker_original": "氷室",
+      "original": "「お姉さん…キミのこと気に入っちゃったな」",
+      "translation": "Onee-san... She's taken a liking to you.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:467",
+      "speaker_original": "氷室",
+      "original": "「よかったら、ここに名前とメアド書いてくれない？」",
+      "translation": "Would you like to write your name and email address here?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:468",
+      "speaker_original": "氷室",
+      "original": "「いま、地球温暖化への対策行動非宣言の署名を集めているの」",
+      "translation": "I'm gathering signatures for the non-declaration of our actions against global warming.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:469",
+      "speaker_original": "氷室",
+      "original": "「地球の明日のために、ぜひお願いしまーす」",
+      "translation": "For the sake of the Earth's future, I'll be counting on you.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:470",
+      "speaker_original": "氷室",
+      "original": "「この瓶がなにか分かる？」",
+      "translation": "Do you know what this bottle is?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:471",
+      "speaker_original": "氷室",
+      "original": "「ふっふっふ…今すぐ署名しないとこの可憐な少女がぼーん！　だっ！」",
+      "translation": "Heh heh heh... If you don't sign right now, this cute little girl's going to go blank!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:472",
+      "speaker_original": "氷室",
+      "original": "「任務終了」",
+      "translation": "Mission complete.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:473",
+      "speaker_original": "理樹",
+      "original": "「うわぁ…」",
+      "translation": "Wow...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:474",
+      "speaker_original": "",
+      "original": "あっという間に、居残り組全員にサインさせてしまった。",
+      "translation": "I had made all the remaining members sign in no time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:475",
+      "speaker_original": "クド",
+      "original": "「私、爆発してしまうところでしたーーっ！」",
+      "translation": "I was about to explode!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:476",
+      "speaker_original": "理樹",
+      "original": "「だ、大丈夫、クド？」",
+      "translation": "A-Are you okay, Kud?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:477",
+      "speaker_original": "",
+      "original": "そして、あまりの展開の速さに、ついていけてない少女が一人。",
+      "translation": "And there was one girl who couldn't keep up with the speed of this development.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:478",
+      "speaker_original": "氷室",
+      "original": "「いやねぇ、あんなの冗談に決まってるじゃない」",
+      "translation": "Hey, that was obviously a joke.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:479",
+      "speaker_original": "理樹",
+      "original": "「そ、そりゃそうですよね。あの瓶だって、ただのハッタリ…」",
+      "translation": "W-Well, of course. That bottle was just a bluff...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:480",
+      "speaker_original": "氷室",
+      "original": "「ん？　あれはニトロ…」",
+      "translation": "Hm? That's nitro...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:481",
+      "speaker_original": "理樹",
+      "original": "「それって、危険薬品じゃないですか！？」",
+      "translation": "Isn't that a dangerous drug!?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:482",
+      "speaker_original": "氷室",
+      "original": "「私、からだが弱いから…ごほごほっ」",
+      "translation": "My body is weak, so... *cough* *cough, cough*",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:483",
+      "speaker_original": "理樹",
+      "original": "「唐突に虚弱に振る舞ってもだめですから！！」",
+      "translation": "You can't act so weak all of a sudden!!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:484",
+      "speaker_original": "氷室",
+      "original": "「まあ、穏便に事が済んでよかったわ」",
+      "translation": "Well, I'm glad things ended peacefully.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:485",
+      "speaker_original": "クド",
+      "original": "「まったくそんな気がしないです」",
+      "translation": "I don't feel that way at all.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:486",
+      "speaker_original": "氷室",
+      "original": "「｜Нужда《ヌージダ》 ｜закона《ザコーナ》 ｜не《ニ》 ｜знает《ズナーイェト》」",
+      "translation": "Necessity knows no law.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:487",
+      "speaker_original": "氷室",
+      "original": "「道理が邪魔なら無理を通せばいいのよ！」",
+      "translation": "If reason is a hindrance, then you just have to push yourself!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:488",
+      "speaker_original": "理樹",
+      "original": "「無茶苦茶言ってるよ、このひと！」",
+      "translation": "This guy's saying something crazy!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:489",
+      "speaker_original": "氷室",
+      "original": "「というわけで、これを先生のところに持っていきましょう」",
+      "translation": "So, let's take this to the teacher.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:490",
+      "speaker_original": "クド",
+      "original": "「あんまりおかあさんみたいなやり方しないでください、氷室さん…」",
+      "translation": "Please don't act like a mother, Himuro-san...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:491",
+      "speaker_original": "氷室",
+      "original": "「私の先生はあのひとなんだからしょうがないじゃない？」",
+      "translation": "My teacher is that person, so it can't be helped, right?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:492",
+      "speaker_original": "クド",
+      "original": "「はぁ～っ」",
+      "translation": "Haaa...!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:493",
+      "speaker_original": "",
+      "original": "しかもクドのお母さん直伝なのかっ。",
+      "translation": "I guess it's been handed down directly to Kud's mother.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:494",
+      "speaker_original": "",
+      "original": "あのニュース番組を見る限りすごい納得だけど。",
+      "translation": "It's pretty obvious from watching that news program, though.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:495",
+      "speaker_original": "理樹",
+      "original": "（しかしそんなひとからクドみたいな子が生まれるというのもすごいなー…）",
+      "translation": "(Still, it's amazing that someone like Kud can be born from someone like that...)",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:496",
+      "speaker_original": "",
+      "original": "そんなことを思った。",
+      "translation": "A thought crossed my mind.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:497",
+      "speaker_original": "",
+      "original": "部活申請は、拍子抜けするほどあっさりと通ってしまった。",
+      "translation": "It was almost anticlimactically easy to pass the club application.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:498",
+      "speaker_original": "",
+      "original": "その後、クドや氷室さんとは別行動。",
+      "translation": "I went my separate ways from Kud and Himuro.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:499",
+      "speaker_original": "",
+      "original": "残りの申請作業に追われて、ひたすら電話をかけつづけていた。",
+      "translation": "I was busy with the rest of the application work, and I kept calling.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:500",
+      "speaker_original": "",
+      "original": "気がついたら、夕方になってしまった。",
+      "translation": "It's already evening before I realize it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:501",
+      "speaker_original": "理樹",
+      "original": "「疲れた…」",
+      "translation": "I'm tired...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:502",
+      "speaker_original": "",
+      "original": "マイルハイロケットの説明をするところから厄介だった。",
+      "translation": "It was a pain in the ass to explain the Mile High Rocket.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:503",
+      "speaker_original": "",
+      "original": "そもそもそういう問い合わせを受けたことがなかったのかもしれない。",
+      "translation": "It was possible that she had never received such an inquiry in the first place.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:504",
+      "speaker_original": "",
+      "original": "ただ空港事務所のひとだけは、すんなり話が通じた。",
+      "translation": "It's just that the airport office guy was able to get through to her without a hitch.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:505",
+      "speaker_original": "",
+      "original": "なんでもこの地域から、すでに打ち上げ申請が出ているらしい。",
+      "translation": "It seems that the launch request has already been submitted from this area.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:506",
+      "speaker_original": "理樹",
+      "original": "（誰が出してるか、とかは教えてくれなかったけど）",
+      "translation": "(She didn't tell me who was putting it out, though.)",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:507",
+      "speaker_original": "",
+      "original": "多分大学かどこかだろう。",
+      "translation": "It was probably a university or something.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:508",
+      "speaker_original": "",
+      "original": "ペットボトルロケット大会のときに見かけた大学生を思い出す。",
+      "translation": "It reminded me of the college student I saw during the plastic bottle rocket tournament.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:509",
+      "speaker_original": "クド",
+      "original": "「リキ～」",
+      "translation": "Riki~",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:510",
+      "speaker_original": "理樹",
+      "original": "「んーっ…クド」",
+      "translation": "Mmm... Kud.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:511",
+      "speaker_original": "",
+      "original": "背伸びをしていると、クドと氷室さんが学食へ入ってきた。",
+      "translation": "I was standing on my tiptoes when Kud and Himuro entered the cafeteria.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:512",
+      "speaker_original": "理樹",
+      "original": "「調子はどうですか？」",
+      "translation": "How are you doing?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:513",
+      "speaker_original": "氷室",
+      "original": "「基礎設計は終わったわ」",
+      "translation": "I've finished designing the basics.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:514",
+      "speaker_original": "氷室",
+      "original": "「作りながら、適時シミュレーションは継続するけどね」",
+      "translation": "We'll keep simulating while we're making it, though.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:515",
+      "speaker_original": "氷室",
+      "original": "「お金もたっぷりあるし、いまのところ順調ね」",
+      "translation": "We've got plenty of money, so things are going well so far.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:516",
+      "speaker_original": "",
+      "original": "モデルロケット製作は、いよいよ軌道に乗ろうとしていた。",
+      "translation": "I'm finally getting into orbit for making the model rocket.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:517",
+      "speaker_original": "理樹",
+      "original": "「ふー…」",
+      "translation": "Phew...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:518",
+      "speaker_original": "",
+      "original": "ゆっくりとお湯に浸かって上がってくるとベッドに倒れ込んだ。",
+      "translation": "I slowly dipped into the hot water and fell onto my bed.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:519",
+      "speaker_original": "",
+      "original": "あちこち電話し続けていた疲れがどっと出てきた。",
+      "translation": "I've been calling all over the place, but now I'm exhausted.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:520",
+      "speaker_original": "",
+      "original": "お風呂からあがるとベッドに倒れ込む。",
+      "translation": "I get out of the bath and collapse onto my bed.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:521",
+      "speaker_original": "クド",
+      "original": "「お疲れ様なのです、リキ」",
+      "translation": "Good work, Riki.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:522",
+      "speaker_original": "",
+      "original": "ネットブックに向かい合っていたクドがバスタオルを持ってきてくれた。",
+      "translation": "A bath towel was brought to me by Kud, who was facing the net book.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:523",
+      "speaker_original": "理樹",
+      "original": "「うん…」",
+      "translation": "Yeah...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:524",
+      "speaker_original": "",
+      "original": "いつものようにクドは僕の髪の毛を拭いてくれる。",
+      "translation": "As usual, she wiped my hair.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:525",
+      "speaker_original": "理樹",
+      "original": "「手続き書類は全部記入したよ」",
+      "translation": "I've filled out all the paperwork.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:526",
+      "speaker_original": "理樹",
+      "original": "「郵送しなきゃいけないものは郵送して、警察とかは明日行こうと思う」",
+      "translation": "I'll mail what I have to mail, and the police and the like will go tomorrow.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:527",
+      "speaker_original": "クド",
+      "original": "「はいです」",
+      "translation": "Yes.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:528",
+      "speaker_original": "理樹",
+      "original": "「あ、でも一つ釘を刺されたことがあってさ」",
+      "translation": "Ah, but there's one thing I've been warned about.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:529",
+      "speaker_original": "クド",
+      "original": "「なんですか？」",
+      "translation": "What is it?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:530",
+      "speaker_original": "理樹",
+      "original": "「『火薬類譲受け』のための許可がなんとか、って言ってたけど…」",
+      "translation": "?? You said you had permission to hand over the gunpowder, but... ??",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:531",
+      "speaker_original": "クド",
+      "original": "「あぁ、はい」",
+      "translation": "Ah, yes.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:532",
+      "speaker_original": "理樹",
+      "original": "「今から手続きをすると時間が掛かるって言ってたよ？」",
+      "translation": "She said it'd take a while if we went through the paperwork now, you know?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:533",
+      "speaker_original": "クド",
+      "original": "「そっちはだいじょうぶです」",
+      "translation": "I'll be fine with that.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:534",
+      "speaker_original": "理樹",
+      "original": "「そうなの？」",
+      "translation": "Really?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:535",
+      "speaker_original": "クド",
+      "original": "「夏休みに入るずっと前から準備はしていたので」",
+      "translation": "I've been preparing for this since long before summer break started.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:536",
+      "speaker_original": "",
+      "original": "実行に移すかどうかは別にして、手続きだけは進めていたのです、とクド。",
+      "translation": "Whether or not we'll put it into practice, we've been working on the paperwork,\" Kud said.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:537",
+      "speaker_original": "理樹",
+      "original": "「そうなんだ。火薬っていうとやっぱり燃料になるんだよね」",
+      "translation": "I see. Gunpowder really is fuel, isn't it?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:538",
+      "speaker_original": "クド",
+      "original": "「そうですね。推進器、つまりロケットエンジンに使います」",
+      "translation": "That's right. It's used for propulsion--in other words, for rocket engines.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:539",
+      "speaker_original": "クド",
+      "original": "「土木事務所で手続きしましたです」",
+      "translation": "I went through the paperwork at the civil engineering office.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:540",
+      "speaker_original": "クド",
+      "original": "「なのであとは推進器を買うだけですね」",
+      "translation": "So all that's left is to buy a thruster.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:541",
+      "speaker_original": "",
+      "original": "許可証はそこに、と机の上を示す。",
+      "translation": "That's where the permit is,\" she said, indicating the desk.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:542",
+      "speaker_original": "理樹",
+      "original": "「そっかー…」",
+      "translation": "I see...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:543",
+      "speaker_original": "クド",
+      "original": "「何度も足を運んだのですけれど、最初は話もきいて貰えなくて」",
+      "translation": "I've been here many times, but at first I couldn't hear what you were saying.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:544",
+      "speaker_original": "理樹",
+      "original": "「どうして？」",
+      "translation": "Why?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:545",
+      "speaker_original": "クド",
+      "original": "「…わふ」",
+      "translation": "...Waf.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:546",
+      "speaker_original": "理樹",
+      "original": "「クド？」",
+      "translation": "Kud?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:547",
+      "speaker_original": "クド",
+      "original": "「えっと、言っても笑いませんか？」",
+      "translation": "Um, won't you laugh even if I tell you?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:548",
+      "speaker_original": "理樹",
+      "original": "「うん、笑わないよ」",
+      "translation": "Yeah, I won't laugh.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:549",
+      "speaker_original": "クド",
+      "original": "「…その…あの…ごにょごにょ……うがくせいと間違われました…」",
+      "translation": "...Um... Um... Mm... Mmm... You mistook me for a wriggler...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:550",
+      "speaker_original": "理樹",
+      "original": "「え…」",
+      "translation": "Huh...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:551",
+      "speaker_original": "クド",
+      "original": "「わふ…」",
+      "translation": "Waf...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:552",
+      "speaker_original": "理樹",
+      "original": "「そ、それは、その…」",
+      "translation": "W-Well, umm...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:553",
+      "speaker_original": "クド",
+      "original": "「あ、リキ、口元が笑ってます！」",
+      "translation": "Ah, Riki, your mouth is smiling!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:554",
+      "speaker_original": "理樹",
+      "original": "「そんなことないよ！　笑ってないよ！」",
+      "translation": "That's not true! I'm not smiling!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:555",
+      "speaker_original": "クド",
+      "original": "「わふーっ！　どうせ私はお子さま顔ですっ！」",
+      "translation": "Wafuuu! I'm just a child!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:556",
+      "speaker_original": "理樹",
+      "original": "「いやいやいやいやいや」",
+      "translation": "No no no no no.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:557",
+      "speaker_original": "クド",
+      "original": "「資格証とか許可証見せても納得してもらえないなんて、すごい屈辱だと思いませんかっ」",
+      "translation": "It's so humiliating that you can't accept a certificate or permit, don't you think?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:558",
+      "speaker_original": "クド",
+      "original": "「窓口で泣きそうになってしまいましたよっ」",
+      "translation": "I was about to cry at the window!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:559",
+      "speaker_original": "",
+      "original": "いやそういうところがよけい勘違いされたんじゃないかな…。",
+      "translation": "I think she's misunderstood that part of me...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:560",
+      "speaker_original": "クド",
+      "original": "「最終的には許可貰えたのでいいんですけど」",
+      "translation": "I'm fine with getting permission at the end of the day.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:561",
+      "speaker_original": "理樹",
+      "original": "「良かったじゃない、クド」",
+      "translation": "Isn't that great, Kud?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:562",
+      "speaker_original": "クド",
+      "original": "「わふ」",
+      "translation": "Waf.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:563",
+      "speaker_original": "理樹",
+      "original": "「にしてもそんな前から動いてたんだね」",
+      "translation": "Still, it's been moving for a while now.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:564",
+      "speaker_original": "クド",
+      "original": "「あ…はい」",
+      "translation": "Ah... yes.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:565",
+      "speaker_original": "クド",
+      "original": "「問い合わせ自体は修学旅行の前からしていたのですが」",
+      "translation": "I've been making inquiries since before the school trip.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:566",
+      "speaker_original": "理樹",
+      "original": "「ふーん、そっか」",
+      "translation": "Oh, I see.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:567",
+      "speaker_original": "理樹",
+      "original": "「テヴアでもロケットって飛ばしていたんだよね」",
+      "translation": "Even in Tevua, rockets fly.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:568",
+      "speaker_original": "クド",
+      "original": "「はい、そうですよ。あそこでは日本みたいな制限があまりないので…」",
+      "translation": "Yes, that's right. There aren't many restrictions like in Japan...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:569",
+      "speaker_original": "クド",
+      "original": "「色々飛ばし放題でしたけど」",
+      "translation": "I could fly all I wanted, but...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:570",
+      "speaker_original": "クド",
+      "original": "「広い射場があってですね、ずーーっとロケットを飛ばしていられるのです」",
+      "translation": "There's a wide range, so we can keep rocketing all the time.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:571",
+      "speaker_original": "クド",
+      "original": "「本当にロケットの天国みたいなところでした」",
+      "translation": "It really was like a rocket heaven.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:572",
+      "speaker_original": "クド",
+      "original": "「射場には名前がついていて、すたーだすと・さんくちゅありと呼ばれていたのですよ」",
+      "translation": "The shooting range had a name, and it was called 'Sutasuto sankuchuari'.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:573",
+      "speaker_original": "クド",
+      "original": "「…はぁ…」",
+      "translation": "...Haa...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:574",
+      "speaker_original": "",
+      "original": "クドはどこか夢見るようにため息をついた。",
+      "translation": "I felt like I was dreaming.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:575",
+      "speaker_original": "理樹",
+      "original": "「……」",
+      "translation": "...",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:576",
+      "speaker_original": "クド",
+      "original": "「リキ？」",
+      "translation": "Riki?",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:577",
+      "speaker_original": "理樹",
+      "original": "「あ、うん。なんでもないよ」",
+      "translation": "Ah, yeah. It's nothing.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:578",
+      "speaker_original": "",
+      "original": "そんな天国みたいな場所から、逃げてきたクドは。",
+      "translation": "A girl who had escaped from such a heavenly place.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:579",
+      "speaker_original": "",
+      "original": "やっぱり、後悔しているんだろうか？",
+      "translation": "I wonder if she regrets it after all?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:580",
+      "speaker_original": "理樹",
+      "original": "「制限が多いとやっぱり大変だよね」",
+      "translation": "It really is tough when there are so many restrictions.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:581",
+      "speaker_original": "クド",
+      "original": "「ないほうがいいですが、でもそれはしょうがないです」",
+      "translation": "It would be better if you didn't, but there's nothing we can do about that.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:582",
+      "speaker_original": "クド",
+      "original": "「回り道は回り道で、楽しもうと思いますし」",
+      "translation": "I think we'll take the detour and have fun.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:583",
+      "speaker_original": "理樹",
+      "original": "「年齢を間違われても？」",
+      "translation": "Even if you get the wrong age?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:584",
+      "speaker_original": "クド",
+      "original": "「リキっ」",
+      "translation": "Riki!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:585",
+      "speaker_original": "",
+      "original": "ぽかっ。",
+      "translation": "Bonk.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:586",
+      "speaker_original": "理樹",
+      "original": "「いたた。ごめん」",
+      "translation": "Owowow. Sorry.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:587",
+      "speaker_original": "クド",
+      "original": "「もー、それも含めてです」",
+      "translation": "Geez, that's part of it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:588",
+      "speaker_original": "クド",
+      "original": "「いいんです、窓口のお姉さんと仲良くなれましたから」",
+      "translation": "It's fine. I've become friends with the lady at the window.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:589",
+      "speaker_original": "理樹",
+      "original": "「そっか」",
+      "translation": "I see.",
+      "status": "glossary-draft",
+      "notes": ""
+    },
+    {
+      "id": "seen4002_1:590",
+      "speaker_original": "クド",
+      "original": "「大体、ロケットのことを再び考えるようになったのはリキのせいなんですよ」",
+      "translation": "It's all your fault that I started thinking about rockets again.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:591",
+      "speaker_original": "理樹",
+      "original": "「え、なんで僕なの？」",
+      "translation": "Huh? Why me?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:592",
+      "speaker_original": "クド",
+      "original": "「なんででしょうねー？」",
+      "translation": "I wonder why?",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:593",
+      "speaker_original": "",
+      "original": "ごしごし。",
+      "translation": "I stroked it.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:594",
+      "speaker_original": "",
+      "original": "クドはタオルを強めに動かした。",
+      "translation": "She moved the towel even harder.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:595",
+      "speaker_original": "理樹",
+      "original": "「ちょ、ちょっとクド痛いよ」",
+      "translation": "K-Kud, it hurts a little.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:596",
+      "speaker_original": "クド",
+      "original": "「わからないリキにはおしおきですっ」",
+      "translation": "I'll punish you for not knowing!",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:597",
+      "speaker_original": "理樹",
+      "original": "「え、そんな、いたたっ…クド痛いって」",
+      "translation": "Huh? No way, owowowow... Kud said it hurts.",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    },
+    {
+      "id": "seen4002_1:598",
+      "speaker_original": "",
+      "original": "そんな会話をしながら夜は更けるのだった…。",
+      "translation": "We chatted like that as the night passed...",
+      "status": "machine-draft",
+      "notes": "Local machine translation; review context."
+    }
+  ]
+}

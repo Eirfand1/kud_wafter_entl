@@ -15,7 +15,7 @@ from iso_rebuild import build_iso
 from kud_text import Iso, encode_trial_text, save_new_json
 from localize import (index_messages, load_json, read_characters, read_settings,
                       source_manifest, wrap_text)
-from psb import rebuild
+from psb import parse, rebuild
 
 TAG = re.compile(r'(\[[^\]\r\n]+\])')
 SUPPORTED = {'[cut]', '[enter]'}
@@ -63,7 +63,51 @@ def compile_text(original, translated, columns=32, lines_per_page=3, paginate=Fa
     return encoded, pages
 
 
-def compile_project(iso_path, project, drafts=(), name_map=None, columns=32, lines_per_page=3, paginate=False):
+def compile_story_text(original, translated, columns=32, lines_per_page=3, paginate=False):
+    """Handle the extra native formatting found beyond the opening."""
+    if paginate or TAG.findall(original) != TAG.findall(translated):
+        raise ValueError('Story drafts must preserve the source tags and pages')
+    if original.endswith('\r'):
+        if not translated.endswith('\r'):
+            raise ValueError('Missing trailing CR')
+        data, pages = compile_text(original[:-1], translated[:-1], columns, lines_per_page)
+        if len(data) + 1 > MAX_STRING_BYTES:
+            raise ValueError('Trailing CR exceeds string guard')
+        return data + b'\r', pages
+    if '[scale=85,85]' in original:
+        if not re.fullmatch(r'「\[scale=85,85\][^\[\]]+\[/scale\]」', original):
+            raise ValueError('Unexpected scale context')
+        match = re.fullmatch(r'\[scale=85,85\]([^\[\]]+)\[/scale\]', translated)
+        if not match:
+            raise ValueError('Expected one scaled paragraph')
+        return compile_text('text', match[1], columns, lines_per_page)
+    if '[center]' not in original:
+        return compile_text(original, translated, columns, lines_per_page, paginate)
+    pages, encoded = [], []
+    for page in translated.split('[cut]'):
+        lines, body = [], []
+        for line in page.split('[enter]'):
+            if not line and not lines and pages:
+                lines.append('')
+                body.append(b'')
+                continue
+            match = re.fullmatch(r'\[center\]([^\[\]]+)\[/center\]', line)
+            if not match or len(match[1]) > columns:
+                raise ValueError('Invalid centered line or line too long')
+            lines.append(match[1])
+            body.append(b'[center]' + encode_display_text(match[1]) + b'[/center]')
+        if len(lines) > lines_per_page:
+            raise ValueError('Too many centered lines')
+        pages.append(lines)
+        encoded.append(b'[scale=85,85]' + b'[enter]'.join(body) + b'[/scale]')
+    data = b'[cut]'.join(encoded)
+    if len(data) > MAX_STRING_BYTES:
+        raise ValueError('Centered text exceeds string guard')
+    return data, pages
+
+
+def compile_project(iso_path, project, drafts=(), name_map=None, columns=32, lines_per_page=3, paginate=False,
+                    story=False):
     if paginate:
         raise ValueError('Automatic pagination disabled after PSP return-to-title report; remove --paginate')
     project = Path(project)
@@ -79,6 +123,8 @@ def compile_project(iso_path, project, drafts=(), name_map=None, columns=32, lin
     if type(lines_per_page) is not int or not 1 <= lines_per_page <= 10:
         raise ValueError('Lines per page must be from 1 to 10')
     names = dict(name_map or {})
+    extras = load_json(project / 'story-extras.json') if story else {}
+    used_extras = set()
     for original, translated in names.items():
         if not isinstance(original, str) or not original or not isinstance(translated, str):
             raise ValueError('Name map must contain original-to-English string pairs')
@@ -136,7 +182,8 @@ def compile_project(iso_path, project, drafts=(), name_map=None, columns=32, lin
                 translated = display_override if display_override is not None else full_translation
                 try:
                     if translated:
-                        encoded, pages = compile_text(original['source'], translated, columns, lines_per_page, paginate)
+                        compiler = compile_story_text if story else compile_text
+                        encoded, pages = compiler(original['source'], translated, columns, lines_per_page, paginate)
                         edits[original['offset']] = encoded
                         totals['translated'] += 1
                         totals['caption_overrides'] += display_override is not None
@@ -158,6 +205,26 @@ def compile_project(iso_path, project, drafts=(), name_map=None, columns=32, lin
                         totals['name_edits'] += 1
                 except (ValueError, UnicodeError) as exc:
                     errors.append({'id': id_, 'error': str(exc)})
+            if story:
+                # Some choices, date labels and alternate takes lack the F1
+                # message marker. Match only known text outside dialogue slots.
+                known = {r[key] for r in manifest['records'] for key in ('offset', 'speaker_offset')}
+                for token in parse(source):
+                    if not token.is_string or token.offset in known:
+                        continue
+                    text = token.payload[3:-1].decode('cp932', errors='replace')
+                    if text not in extras:
+                        if re.search('[ぁ-ヿ一-龥]', text):
+                            raise ValueError(f'Unmapped text in {filename} at {token.offset}')
+                        continue
+                    target = extras[text]
+                    if '[' in text or len(target) > 24:
+                        payload, _ = compile_text(text, target)
+                    else:
+                        payload = encode_display_text(target)
+                    used_extras.add(text)
+                    edits[token.offset] = payload
+                    totals['extra_strings'] += 1
             if edits:
                 try:
                     rebuilt, info = rebuild(source, edits)
@@ -167,6 +234,8 @@ def compile_project(iso_path, project, drafts=(), name_map=None, columns=32, lin
                     reports.append(info)
                 except ValueError as exc:
                     errors.append({'id': filename, 'error': str(exc)})
+    if set(extras) != used_extras:
+        raise ValueError('Unused entries in story-extras.json')
     return rebuilt_files, {'experimental': True, 'ok': not errors, 'stats': dict(totals),
                            'font_scale': 85, 'columns': columns, 'lines_per_page': lines_per_page,
                            'pagination_enabled': False, 'max_string_bytes': MAX_STRING_BYTES, 'scripts': reports,
