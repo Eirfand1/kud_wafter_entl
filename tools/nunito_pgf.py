@@ -77,11 +77,17 @@ def raster(font, char):
     image = image.crop(box)
     if image.width > 18:
         image = image.resize((18, image.height), Image.Resampling.LANCZOS)
-    if top > 14 or image.height - top > 4:
+    if top > 16 or image.height - top > 5:
         raise ValueError(f'{char} exceeds the 18-pixel baseline window')
+    if top > 15:
+        # Fit tall capitals into the tile without moving the baseline.
+        head = image.crop((0, 0, image.width, top))
+        image = image.crop((0, top - 15, image.width, image.height))
+        image.paste(head.resize((image.width, 15), Image.Resampling.LANCZOS), (0, 0))
+        top = 15
     # The stock baseline is row 16. Use row 15, retaining three rows for
     # descenders. Resample only the tail so the bowls of p and o align.
-    if image.height - top == 4:
+    if image.height - top > 3:
         tail = image.crop((0, top, image.width, image.height))
         image = image.crop((0, 0, image.width, top + 3))
         image.paste(tail.resize((image.width, 3), Image.Resampling.LANCZOS), (0, top))

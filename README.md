@@ -39,4 +39,9 @@ The ISO includes Nunito letters and digits, spacing data and a user-mode module.
 1. Back up your saves. On a PSP that supports ISO loading, copy the English ISO to `/ISO/` on the Memory Stick.
 2. Open **Game → Memory Stick**, launch Kud Wafter and start a New Game.
 
-The Nunito build needs firmware that supports user-built PRX modules inside games. Opening dialogue was tested in PPSSPP only. If the PSP fails to boot it, use the system-font build.
+The Nunito build needs firmware that supports user-built PRX modules inside games. The original Nunito build ran on a physical PSP. The latest spacing adjustments still need hardware testing. If the PSP fails to boot it, use the system-font build.
+
+## TODO
+
+- [ ] Use Nunito's actual letter widths for line wrapping. Some lines break even when the next word would fit.
+- [ ] Review letter spacing on PSP, starting with lowercase `i`, which can look too close to neighboring letters.

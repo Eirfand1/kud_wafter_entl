@@ -54,27 +54,33 @@ static int draw(int font, unsigned c, Glyph *g, int x, int y, int w, int h) {
 /* Use the same layout routine as the preview, with module-local storage. */
 static unsigned int layout[] __attribute__((aligned(64))) = {LAYOUT_WORDS};
 static const unsigned sites[] = {0x08897cf4, 0x08898284, 0x08898368, 0x08898408,
-                                 0x0887f6d0, 0x0887f6d4};
+                                 0x0887f6d0, 0x0887f6d4, 0x0887f6b0, 0x0887f6b4};
 static const unsigned stock[] = {0x0e238ed7, 0x0e238edb, 0x0e238edb, 0x0e238edb,
-                                 0x850b0026, 0xad090004};
+                                 0x850b0026, 0xad090004, 0x850b0026, 0xad090004};
 
 static void apply(const unsigned *words) {
-    for (unsigned i = 0; i < 6; i++)
+    for (unsigned i = 0; i < sizeof(sites) / sizeof(*sites); i++)
         *(volatile unsigned *)sites[i] = words[i];
     sceKernelDcacheWritebackAll();
     sceKernelIcacheInvalidateAll();
 }
 
+static void bind_metrics(unsigned *code, const unsigned char *table) {
+    unsigned addr = (unsigned)table;
+    code[16] = 0x3c020000 | ((addr + 0x8000) >> 16);
+    code[18] = 0x81620000 | ((addr + 1) & 65535);
+    code[19] = 0x816b0000 | (addr & 65535);
+}
+
 int module_start(SceSize size, void *args) {
-    for (unsigned i = 0; i < 6; i++)
+    for (unsigned i = 0; i < sizeof(sites) / sizeof(*sites); i++)
         if (*(volatile unsigned *)sites[i] != stock[i]) return 1;
-    unsigned addr = (unsigned)metrics;
-    layout[16] = 0x3c020000 | ((addr + 0x8000) >> 16);
-    layout[18] = 0x81620000 | ((addr + 1) & 65535);
-    layout[19] = 0x816b0000 | (addr & 65535);
+    bind_metrics(layout, metrics);
+    bind_metrics(layout + NAME_INDEX, name_metrics);
     unsigned clip = 0x0c000000 | ((unsigned)draw >> 2);
     unsigned words[] = {0x0c000000 | ((unsigned)new_library >> 2), clip, clip, clip,
-                        0x08000000 | ((unsigned)layout >> 2), 0x8d0b000c};
+                        0x08000000 | ((unsigned)layout >> 2), 0x8d0b000c,
+                        0x08000000 | ((unsigned)&layout[PUNCT_INDEX] >> 2), 0};
     apply(words);
     return 0;
 }
