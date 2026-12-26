@@ -98,6 +98,24 @@ nunito_uv:
     beqz $v0,3f
     nop
     inset -20,4,0x3b00  /* 1 / 512 */
+    /* g, p, q, y: restore two rows of descent at 15/16 scale. */
+    lhu $v0,-12($s0)
+    xori $v0,$v0,0x8287
+    beqz $v0,5f
+    xori $v0,$v0,0x1e
+    beqz $v0,5f
+    xori $v0,$v0,9
+    sltiu $v0,$v0,2
+    beqz $v0,4f
+    nop
+5:  lui $v0,0x3ff0
+    mtc1 $v0,$f13
+    lwc1 $f12,-8($a0)
+    add.s $f12,$f12,$f13
+    swc1 $f12,-8($a0)
+    lwc1 $f12,16($a0)
+    add.s $f12,$f12,$f13
+    swc1 $f12,16($a0)
     b 4f
     nop
 3:  inset -20,4,0x3a80  /* 0.5 / 512 */

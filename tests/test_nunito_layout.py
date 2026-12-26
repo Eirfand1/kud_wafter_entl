@@ -57,10 +57,13 @@ class LayoutTests(unittest.TestCase):
             from PIL import ImageFont
         except ImportError:
             self.skipTest('Pillow unavailable')
-        from psp_letters import glyph_tile, raster
+        from psp_letters import glyph_tile, letter
         font = ImageFont.truetype(str(TTF), 21)
         for char in GLYPHS:
-            tile = glyph_tile(*raster(font, char))
+            image, top = letter(font, char)
+            tile = glyph_tile(image, top)
+            if char in 'gpqy':
+                self.assertEqual(image.height - top, 4, char)
             self.assertIsNone(tile.crop((0, 0, 18, 1)).getbbox(), char)
             self.assertIsNone(tile.crop((0, 17, 18, 18)).getbbox(), char)
             if char in 'gjpqy':

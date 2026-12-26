@@ -66,7 +66,7 @@ def spacing(data):
     return result
 
 
-def raster(font, char):
+def raster(font, char, *, tail_rows=3):
     from PIL import Image, ImageDraw
     image = Image.new('L', (48, 48))
     ImageDraw.Draw(image).text((24, 24), char, font=font, anchor='ms', fill=255)
@@ -87,10 +87,10 @@ def raster(font, char):
         top = 15
     # The stock baseline is row 16. Use row 15, retaining three rows for
     # descenders. Resample only the tail so the bowls of p and o align.
-    if image.height - top > 3:
+    if image.height - top > tail_rows:
         tail = image.crop((0, top, image.width, image.height))
-        image = image.crop((0, 0, image.width, top + 3))
-        image.paste(tail.resize((image.width, 3), Image.Resampling.LANCZOS), (0, top))
+        image = image.crop((0, 0, image.width, top + tail_rows))
+        image.paste(tail.resize((image.width, tail_rows), Image.Resampling.LANCZOS), (0, top))
     return image, top
 
 

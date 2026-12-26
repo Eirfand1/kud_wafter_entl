@@ -5,6 +5,10 @@ from nunito_layout import GLYPHS, MAGIC, COUNT, STRIDE, pack
 from nunito_pgf import raster, ROOT, SKIP, TTF
 
 
+def letter(font, char):
+    return raster(font, char, tail_rows=4 if char in 'gpqy' else 3)
+
+
 def layout_words():
     dialogue = routine()
     # The parser already computed the advances. Only apply the bearing here.
@@ -19,6 +23,10 @@ def glyph_tile(image, top):
     from PIL import Image
     left = (18 - image.width) // 2
     tile = Image.new('L', (18, 18))
+    if image.height - top == 4:
+        # The vertex hook moves these short letters back down two rows.
+        tile.paste(image, (left, 13 - top))
+        return tile
     body = image.crop((0, 0, image.width, top))
     if top > 14:
         body = body.resize((image.width, 14), Image.Resampling.LANCZOS)
@@ -36,8 +44,10 @@ def ink_rows(image, top, shift):
     from PIL import Image
     tile = glyph_tile(image, top)
     quad = tile.crop((0, 1, 18, 17)).resize((15, 15), Image.Resampling.BILINEAR)
-    for y in range(15):
-        ink = [x + shift for x in range(15) if quad.getpixel((x, y)) >= 100]
+    offset = 2 if image.height - top == 4 else 0
+    for y in range(17):
+        ink = [x + shift for x in range(15) if 0 <= y-offset < 15
+               and quad.getpixel((x, y-offset)) >= 100]
         yield (min(ink), max(ink)) if ink else None
 
 
@@ -47,7 +57,7 @@ def typography(font, design):
     lengths = {c: design.getlength(c) for c in GLYPHS}
     widths, shifts, kern, edges = {}, {}, {}, {}
     for char in GLYPHS:
-        image, top = raster(font, char)
+        image, top = letter(font, char)
         mask, offset = design.getmask2(char)
         bearing = (mask.getbbox()[0] + offset[0]) * scale
         # W and M may be resampled horizontally to fit an 18px tile.
@@ -78,12 +88,14 @@ def header():
     font = ImageFont.truetype(str(TTF), 21)
     widths, shifts, kern = typography(font, ImageFont.truetype(str(TTF), 256))
     bearings = {c: (15, metrics(c)[1]) for c in WIDTHS}
+    bearings[','] = (15, 1)
+    widths[','] = 6
     bearings.update({c: (15, dx) for c, dx in shifts.items()})
     names = {}
     chars = GLYPHS
     rows = []
     for char in chars:
-        image, top = raster(font, char)
+        image, top = letter(font, char)
         left = (18 - image.width) // 2
         names[char] = (image.width + 2, 1 - left)
         tile = glyph_tile(image, top)
