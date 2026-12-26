@@ -56,3 +56,60 @@ nunito_cursor:
     addiu $a0,$a0,-16
 1:  jr $a0
     li $a0,0x20
+
+/* The text renderer emits two 24-byte vertices per sprite. a0 points
+ * to the bottom right vertex. The original V store ran in the delay slot.
+ * Keep linear filtering inside the 18x18 glyph, including at high internal
+ * resolution. Only the observed 256x512 text atlas uses these UV units. */
+.macro inset lo, hi, bits
+    lui $v0,\bits
+    mtc1 $v0,$f13
+    lwc1 $f12,\lo($a0)
+    add.s $f12,$f12,$f13
+    swc1 $f12,\lo($a0)
+    lwc1 $f12,\hi($a0)
+    sub.s $f12,$f12,$f13
+    swc1 $f12,\hi($a0)
+.endm
+.global nunito_uv
+nunito_uv:
+    addiu $sp,$sp,-16
+    sw $v0,0($sp)
+    swc1 $f12,4($sp)
+    swc1 $f13,8($sp)
+    lw $v0,0x2c($s4)
+    xori $v0,$v0,256
+    bnez $v0,2f
+    xori $v0,$a2,256
+    bnez $v0,2f
+    lw $v0,0x34($s4)
+    xori $v0,$v0,2
+    bnez $v0,2f
+    xori $v0,$t0,18
+    bnez $v0,2f
+    nop
+    inset -24,0,0x3b00  /* 0.5 / 256 */
+    /* The generated Latin tiles have two transparent guard rows. Keep
+     * the original vertical extent on stock Japanese and punctuation. */
+    lhu $v0,-12($s0)
+    addiu $v0,$v0,0x7db1
+    andi $v0,$v0,0xffff
+    sltiu $v0,$v0,76
+    beqz $v0,3f
+    nop
+    inset -20,4,0x3b00  /* 1 / 512 */
+    b 4f
+    nop
+3:  inset -20,4,0x3a80  /* 0.5 / 512 */
+    inset -8,16,0x3ee0
+4:
+    /* Allow for subpixel rounding at high resolutions. */
+    inset -12,12,0x3ee0 /* 7/16 screen pixel */
+2:  lw $v0,0($sp)
+    lwc1 $f12,4($sp)
+    lwc1 $f13,8($sp)
+    addiu $sp,$sp,16
+    lui $a0,0x0889
+    ori $a0,$a0,0x36f8
+    jr $a0
+    lhu $a0,0x24($s0)

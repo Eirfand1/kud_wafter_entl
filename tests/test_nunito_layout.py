@@ -52,6 +52,20 @@ class LayoutTests(unittest.TestCase):
         self.assertFalse(can_restore(dict(row, status='reviewed'), self.layout))
         self.assertFalse(can_restore(dict(row, translation='i ' * 100), self.layout))
 
+    def test_transparent_tile_edges_preserve_descenders(self):
+        try:
+            from PIL import ImageFont
+        except ImportError:
+            self.skipTest('Pillow unavailable')
+        from psp_letters import glyph_tile, raster
+        font = ImageFont.truetype(str(TTF), 21)
+        for char in GLYPHS:
+            tile = glyph_tile(*raster(font, char))
+            self.assertIsNone(tile.crop((0, 0, 18, 1)).getbbox(), char)
+            self.assertIsNone(tile.crop((0, 17, 18, 18)).getbbox(), char)
+            if char in 'gjpqy':
+                self.assertIsNotNone(tile.crop((0, 15, 18, 17)).getbbox(), char)
+
     def test_real_nunito(self):
         try:
             from PIL import ImageFont, features
@@ -67,5 +81,9 @@ class LayoutTests(unittest.TestCase):
         self.assertLess(layout.width('re'), widths['r'] + widths['e'])
         self.assertGreater(layout.width('di'), widths['d'] + widths['i'])
         self.assertLess(layout.width('fe'), 19)
+        for pair in ('ia', 'la', 'ea', 'ar', 'rt', 'dl'):
+            self.assertGreaterEqual(layout.kern[tuple(pair)], 1, pair)
+        self.assertEqual(layout.width('heart hardly'),
+                         layout.width('heart') + 9 + layout.width('hardly'))
         line = "But surely I wasn't the only one feeling that way."
         self.assertEqual(layout.wrap(line), [line])

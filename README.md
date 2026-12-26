@@ -22,7 +22,7 @@ python3 tools/story.py build --output "Kud Wafter - English Draft.iso"
 
 This builds the system-font version. Use a new output filename for each build.
 
-### Nunito Compact v5 (experimental)
+### Nunito Compact v6 (experimental)
 
 Install [PSPDEV](https://github.com/pspdev/pspdev), Make and Pillow with RAQM support. Run from the project root:
 
@@ -30,7 +30,7 @@ Install [PSPDEV](https://github.com/pspdev/pspdev), Make and Pillow with RAQM su
 python3 tools/psp_letters.py
 make -C tools/psp_font
 python3 tools/story.py check --nunito
-python3 tools/story.py build --nunito --output "Kud Wafter - English Nunito v5.iso"
+python3 tools/story.py build --nunito --output "Kud Wafter - English Nunito v6.iso"
 ```
 
 The ISO includes Nunito letters, digits and a user-mode module. Dialogue wraps at 436 pixels using the module's character widths and kerning. No external plugin, cheat or system font change is needed.
@@ -44,5 +44,5 @@ The Nunito build needs firmware that supports user-built PRX modules inside game
 
 ## TODO
 
-- [ ] Verify v5 on a physical PSP, especially `re`, `di`, `fe`, long lines and the backlog.
+- [ ] Verify v6 on a physical PSP, especially `ia`, `la`, descenders, long lines and the backlog.
 - [ ] Review the remaining shortened captions.

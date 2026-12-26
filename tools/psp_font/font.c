@@ -60,6 +60,7 @@ typedef struct {
 _Static_assert(sizeof(Record) == 48, "Unexpected text record layout");
 
 extern void nunito_cursor(void);
+extern void nunito_uv(void);
 
 /* Adjust the cursor before the engine decides whether the next glyph fits.
  * The parser folds an ASCII space into the preceding advance after this call. */
@@ -99,9 +100,11 @@ int nunito_advance(int next, unsigned char *state) {
 /* The final layout pass applies bearings and the separate name metrics. */
 static unsigned int layout[] __attribute__((aligned(64))) = {LAYOUT_WORDS};
 static const unsigned sites[] = {0x08897cf4, 0x08898284, 0x08898368, 0x08898408,
-                                 0x0887f6d0, 0x0887f6d4, 0x0887dc04, 0x0887dc08};
+                                 0x0887f6d0, 0x0887f6d4, 0x0887dc04, 0x0887dc08,
+                                 0x088936f0, 0x088936f4};
 static const unsigned stock[] = {0x0e238ed7, 0x0e238edb, 0x0e238edb, 0x0e238edb,
-                                 0x850b0026, 0xad090004, 0xafc40094, 0x12800005};
+                                 0x850b0026, 0xad090004, 0xafc40094, 0x12800005,
+                                 0xe48c0004, 0x96040024};
 
 static void apply(const unsigned *words) {
     for (unsigned i = 0; i < sizeof(sites) / sizeof(*sites); i++)
@@ -125,7 +128,8 @@ int module_start(SceSize size, void *args) {
     unsigned clip = 0x0c000000 | ((unsigned)draw >> 2);
     unsigned words[] = {0x0c000000 | ((unsigned)new_library >> 2), clip, clip, clip,
                         0x08000000 | ((unsigned)layout >> 2), 0x8d0b000c,
-                        0x08000000 | ((unsigned)nunito_cursor >> 2), 0};
+                        0x08000000 | ((unsigned)nunito_cursor >> 2), 0,
+                        0x08000000 | ((unsigned)nunito_uv >> 2), 0xe48c0004};
     apply(words);
     return 0;
 }

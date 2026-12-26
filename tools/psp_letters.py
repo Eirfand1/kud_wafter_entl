@@ -14,12 +14,28 @@ def layout_words():
     return dialogue + [0x8D0B000C] + routine(18)
 
 
+def glyph_tile(image, top):
+    """Reserve a transparent scanline on both edges of every cache tile."""
+    from PIL import Image
+    left = (18 - image.width) // 2
+    tile = Image.new('L', (18, 18))
+    body = image.crop((0, 0, image.width, top))
+    if top > 14:
+        body = body.resize((image.width, 14), Image.Resampling.LANCZOS)
+    tile.paste(body, (left, 15 - body.height))
+    if image.height > top:
+        tail = image.crop((0, top, image.width, image.height))
+        if tail.height > 2:
+            tail = tail.resize((image.width, 2), Image.Resampling.LANCZOS)
+        tile.paste(tail, (left, 15))
+    return tile
+
+
 def ink_rows(image, top, shift):
     """Visible left/right edges on each row of a 15px dialogue quad."""
     from PIL import Image
-    tile = Image.new('L', (18, 18))
-    tile.paste(image, ((18 - image.width) // 2, 15 - top))
-    quad = tile.resize((15, 15), Image.Resampling.BILINEAR)
+    tile = glyph_tile(image, top)
+    quad = tile.crop((0, 1, 18, 17)).resize((15, 15), Image.Resampling.BILINEAR)
     for y in range(15):
         ink = [x + shift for x in range(15) if quad.getpixel((x, y)) >= 100]
         yield (min(ink), max(ink)) if ink else None
@@ -40,20 +56,25 @@ def typography(font, design):
         shifts[char] = round(bearing) - round(left * 15 / 18)
         widths[char] = width
         edges[char] = list(ink_rows(image, top, shifts[char]))
-    corrections = {'di': 1, 're': -1}
+    corrections = {'di': 1, 're': -1, 'ia': 1, 'la': 1, 'ea': 1, 'rt': 1, 'rd': -1}
     for a in GLYPHS:
         for b in GLYPHS:
             length = design.getlength(a + b, features=['-liga', '-clig'])
             delta = round((length - lengths[a] - lengths[b]) * scale)
             # Keep one clear pixel between strokes after quantization.
-            minimum = max((x[1] + 2 - y[0] for x, y in zip(edges[a], edges[b])
-                           if x and y), default=0)
-            kern[a, b] = max(corrections.get(a + b, delta), minimum - widths[a])
+            gaps = [widths[a] + y[0] - x[1] - 1 for x, y in zip(edges[a], edges[b])
+                    if x and y]
+            adjust = max(corrections.get(a + b, delta), 1 - min(gaps, default=widths[a]))
+            # A one-pixel gap between long parallel stems looks much tighter
+            # than the same gap at a single corner (e.g. "ar" and "dl").
+            if sum(gap + adjust == 1 for gap in gaps) >= 6:
+                adjust += 1
+            kern[a, b] = adjust
     return widths, shifts, kern
 
 
 def header():
-    from PIL import Image, ImageFont
+    from PIL import ImageFont
     font = ImageFont.truetype(str(TTF), 21)
     widths, shifts, kern = typography(font, ImageFont.truetype(str(TTF), 256))
     bearings = {c: (15, metrics(c)[1]) for c in WIDTHS}
@@ -65,8 +86,7 @@ def header():
         image, top = raster(font, char)
         left = (18 - image.width) // 2
         names[char] = (image.width + 2, 1 - left)
-        tile = Image.new('L', (18, 18))
-        tile.paste(image, (left, 15 - top))
+        tile = glyph_tile(image, top)
         p = [(v + 8) // 17 for v in tile.tobytes()]
         rows.append('{' + numbers(a | b << 4 for a, b in zip(p[::2], p[1::2])) + '}')
     return (
