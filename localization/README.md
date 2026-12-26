@@ -1,63 +1,16 @@
-# Translation Guide
+# Translation guide
 
-Translation files and source metadata for the patch builder.
+| File | What to edit |
+| --- | --- |
+| [drafts/](drafts/README.md) | First 218 opening entries |
+| [story/](story/README.md) | Remaining dialogue and narration |
+| [names-full.json](names-full.json) | English speaker labels |
+| [story-extras.json](story-extras.json) | Choices, dates and other script text |
 
-## Files
+Write the full English text in `translation` using printable ASCII, straight quotes and `...`. Keep IDs, Japanese text, original speaker labels, hashes and tags such as `[enter]` and `[cut]` intact.
 
-- `drafts/`: English batches covering the first 218 entries. See the [batch list](drafts/README.md).
-- `names-english.json`: Japanese speaker labels mapped to English names.
-- `messages/*.psb.json`: scene text and base translations.
-- `technical/*.psb.json`: source hashes and record metadata. Do not edit.
-- `project.json`: project configuration and script list.
+Each page can hold three lines. Each message must fit within 251 encoded bytes. The system font build wraps at 32 characters per line. Nunito wraps at 436 pixels.
 
-## Editing Text
+If a message is too long, put a shorter caption in `display_translation`. Review both fields when editing. Nunito uses the full text when it fits and the shorter caption is still the original automatic suggestion. Manual captions take priority.
 
-Edit the matching batch in `drafts/`. Each entry looks like this:
-
-```json
-{
-  "id": "seen2718:0",
-  "speaker_original": "",
-  "original": "心臓がドキドキいっていた。",
-  "translation": "My heart was pounding.",
-  "status": "draft",
-  "notes": ""
-}
-```
-
-- `translation`: the complete English draft.
-- `display_translation`: a shorter in-game caption, if the full draft does not fit.
-- `status`: `untranslated`, `draft`, or `reviewed`. The builder does not filter entries by status.
-- `notes`: translator comments. These do not appear in the game.
-
-Leave IDs, Japanese source text, speaker labels, hashes, and control tags unchanged. Keep untranslated entries too. Save as UTF-8 JSON, without comments or trailing commas.
-
-Write English in printable ASCII, using straight quotes and `...`. The builder converts letters to full-width Latin, keeps ASCII spaces, and uses standard JIS punctuation at 85% text scale. It does not shorten text or add pages automatically.
-
-## Character Names
-
-Edit `names-english.json`, preserving the Japanese keys:
-
-```json
-{
-  "クド": "Kud",
-  "理樹": "Riki",
-  "テレビニュース": "TV News"
-}
-```
-
-These names are used for speaker labels on translated messages. Translate names inside dialogue separately.
-
-## Validate and Build
-
-Run from the project root:
-
-```sh
-python3 patch.py expanded-check
-python3 patch.py expanded-preview seen2718:12
-python3 patch.py expanded-build
-```
-
-These commands use the first 125 entries only. For the current 218-entry build, use the commands in the [project README](../README.md). Each `--draft` replaces the default batch list, so include all the batches you need.
-
-Back up your saves and start a New Game for each build. Layout and byte limits are covered in the [builder notes](EXPANDED.md).
+After editing, run the [check and build commands](../README.md#build-the-iso) for your chosen font.

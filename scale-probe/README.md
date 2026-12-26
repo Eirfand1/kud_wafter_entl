@@ -8,7 +8,7 @@ Only opening message `seen2718:6` is changed:
 The silence grows awkward.
 ```
 
-Everything else stays in Japanese. For the English opening, use the [main build](../README.md) instead.
+Everything else stays in Japanese. For the full English story, see the [ISO build instructions](../README.md#build-the-iso).
 
 ## Build
 
