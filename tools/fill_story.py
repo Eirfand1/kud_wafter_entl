@@ -6,7 +6,7 @@ import re
 import sqlite3
 import unicodedata
 
-from expanded import TAG, compile_story_text
+from expanded import AUTO_CAPTION, TAG, caption
 from story import PROJECT, OPENING
 
 
@@ -44,28 +44,6 @@ def clean(text):
 def fragments(text):
     return [re.sub(r'《[^》]*》', '', part.replace('｜', '')).strip() if i % 2 == 0 else part
             for i, part in enumerate(TAG.split(text))]
-
-
-def caption(original, text):
-    try:
-        compile_story_text(original, text)
-        return text
-    except ValueError:
-        pass
-    parts = TAG.split(text)
-    for i in range(0, len(parts), 2):
-        parts[i] = re.sub(r'\S{33,}', lambda m: m[0][:29] + '...', parts[i])
-    while True:
-        candidate = ''.join(parts)
-        try:
-            compile_story_text(original, candidate)
-            return candidate
-        except ValueError:
-            index = max(range(0, len(parts), 2), key=lambda n: len(parts[n].split()))
-            words = parts[index].split()
-            if len(words) < 2:
-                raise ValueError(f'Cannot fit caption: {original!r}')
-            parts[index] = ' '.join(words[:-1]).rstrip(' ,.!?;:') + '...'
 
 
 def translate(keys, model, cache):
@@ -119,7 +97,7 @@ def main():
             result = {name: row[name] for name in ('id', 'speaker_original', 'original')}
             result.update(translation=text, status='machine-draft', notes='Local machine translation; review context.')
             if display != text:
-                result.update(display_translation=display, notes='Review automatic display caption against full draft.')
+                result.update(display_translation=display, notes=AUTO_CAPTION)
             if empty:
                 result['notes'] += ' Model returned empty text for a fragment; translate it manually.'
             document['messages'].append(result)

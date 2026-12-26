@@ -22,6 +22,7 @@ SUPPORTED = {'[cut]', '[enter]'}
 # Compatibility guard, NOT a proven engine buffer limit. Keep both inline
 # length fields below 256 after the first >255-byte message returned to title.
 MAX_STRING_BYTES = 251
+AUTO_CAPTION = 'Review automatic display caption against full draft.'
 
 
 def encode_display_text(text):
@@ -29,7 +30,7 @@ def encode_display_text(text):
     return encode_trial_text(text, 'fullwidth').replace(b'\x81\x40', b' ')
 
 
-def compile_text(original, translated, columns=32, lines_per_page=3, paginate=False):
+def compile_text(original, translated, columns=32, lines_per_page=3, paginate=False, *, layout=None):
     if paginate:
         raise ValueError('Automatic pagination disabled after PSP return-to-title report; use an explicit display_translation instead')
     if not isinstance(translated, str) or not translated.strip():
@@ -47,7 +48,7 @@ def compile_text(original, translated, columns=32, lines_per_page=3, paginate=Fa
         # Keep source cut/enter boundaries. New line/page boundaries are emitted
         # using observed engine tags, not spaces or invented script opcodes.
         paragraph = segment.replace('[enter]', '\n')
-        _, lines = wrap_text(paragraph, columns, 10000)
+        lines = layout.wrap(paragraph) if layout else wrap_text(paragraph, columns, 10000)[1]
         if len(lines) > lines_per_page:
             raise ValueError('Text exceeds screen capacity; provide a reviewed display_translation (automatic pagination is disabled)')
         pages.append(lines)
@@ -63,14 +64,14 @@ def compile_text(original, translated, columns=32, lines_per_page=3, paginate=Fa
     return encoded, pages
 
 
-def compile_story_text(original, translated, columns=32, lines_per_page=3, paginate=False):
+def compile_story_text(original, translated, columns=32, lines_per_page=3, paginate=False, *, layout=None):
     """Handle the extra native formatting found beyond the opening."""
     if paginate or TAG.findall(original) != TAG.findall(translated):
         raise ValueError('Story drafts must preserve the source tags and pages')
     if original.endswith('\r'):
         if not translated.endswith('\r'):
             raise ValueError('Missing trailing CR')
-        data, pages = compile_text(original[:-1], translated[:-1], columns, lines_per_page)
+        data, pages = compile_text(original[:-1], translated[:-1], columns, lines_per_page, layout=layout)
         if len(data) + 1 > MAX_STRING_BYTES:
             raise ValueError('Trailing CR exceeds string guard')
         return data + b'\r', pages
@@ -80,9 +81,9 @@ def compile_story_text(original, translated, columns=32, lines_per_page=3, pagin
         match = re.fullmatch(r'\[scale=85,85\]([^\[\]]+)\[/scale\]', translated)
         if not match:
             raise ValueError('Expected one scaled paragraph')
-        return compile_text('text', match[1], columns, lines_per_page)
+        return compile_text('text', match[1], columns, lines_per_page, layout=layout)
     if '[center]' not in original:
-        return compile_text(original, translated, columns, lines_per_page, paginate)
+        return compile_text(original, translated, columns, lines_per_page, paginate, layout=layout)
     pages, encoded = [], []
     for page in translated.split('[cut]'):
         lines, body = [], []
@@ -106,8 +107,43 @@ def compile_story_text(original, translated, columns=32, lines_per_page=3, pagin
     return data, pages
 
 
+def caption(original, text):
+    """Generate the fixed-column fallback used by the machine draft importer."""
+    try:
+        compile_story_text(original, text)
+        return text
+    except ValueError:
+        pass
+    parts = TAG.split(text)
+    for i in range(0, len(parts), 2):
+        parts[i] = re.sub(r'\S{33,}', lambda m: m[0][:29] + '...', parts[i])
+    while True:
+        candidate = ''.join(parts)
+        try:
+            compile_story_text(original, candidate)
+            return candidate
+        except ValueError:
+            index = max(range(0, len(parts), 2), key=lambda n: len(parts[n].split()))
+            words = parts[index].split()
+            if len(words) < 2:
+                raise ValueError(f'Cannot fit caption: {original!r}')
+            parts[index] = ' '.join(words[:-1]).rstrip(' ,.!?;:') + '...'
+
+
+def can_restore(row, layout):
+    """Only bypass an untouched automatic caption when the whole draft fits."""
+    if (layout is None or not row or not row.get('display_translation')
+            or row.get('status') != 'machine-draft' or row.get('notes') != AUTO_CAPTION):
+        return False
+    try:
+        compile_story_text(row['original'], row['translation'], layout=layout)
+        return caption(row['original'], row['translation']) == row['display_translation']
+    except ValueError:
+        return False
+
+
 def compile_project(iso_path, project, drafts=(), name_map=None, columns=32, lines_per_page=3, paginate=False,
-                    story=False):
+                    story=False, layout=None):
     if paginate:
         raise ValueError('Automatic pagination disabled after PSP return-to-title report; remove --paginate')
     project = Path(project)
@@ -179,11 +215,15 @@ def compile_project(iso_path, project, drafts=(), name_map=None, columns=32, lin
                 overlay = proposed.get(id_)
                 full_translation = overlay['translation'] if overlay else row['translation']
                 display_override = overlay.get('display_translation') if overlay else None
+                if story and can_restore(overlay, layout):
+                    display_override = None
+                    totals['restored_captions'] += 1
                 translated = display_override if display_override is not None else full_translation
                 try:
                     if translated:
                         compiler = compile_story_text if story else compile_text
-                        encoded, pages = compiler(original['source'], translated, columns, lines_per_page, paginate)
+                        encoded, pages = compiler(original['source'], translated, columns, lines_per_page,
+                                                  paginate, layout=layout)
                         edits[original['offset']] = encoded
                         totals['translated'] += 1
                         totals['caption_overrides'] += display_override is not None
@@ -219,7 +259,7 @@ def compile_project(iso_path, project, drafts=(), name_map=None, columns=32, lin
                         continue
                     target = extras[text]
                     if '[' in text or len(target) > 24:
-                        payload, _ = compile_text(text, target)
+                        payload, _ = compile_text(text, target, layout=layout)
                     else:
                         payload = encode_display_text(target)
                     used_extras.add(text)

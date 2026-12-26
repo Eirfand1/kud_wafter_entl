@@ -1,5 +1,5 @@
 TARGET = nunito
-OBJS = font.o
+OBJS = font.o cursor.o
 BUILD_PRX = 1
 LDFLAGS = -nostartfiles -Wl,-e,module_start
 CFLAGS = -Os -G0 -Wall -fno-builtin

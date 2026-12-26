@@ -51,12 +51,57 @@ static int draw(int font, unsigned c, Glyph *g, int x, int y, int w, int h) {
     return 0;
 }
 
-/* Use the same layout routine as the preview, with module-local storage. */
+typedef struct {
+    int flags, x, y, width, height, extra[4];
+    unsigned short key;
+    short advance;
+    int tail[2];
+} Record;
+_Static_assert(sizeof(Record) == 48, "Unexpected text record layout");
+
+extern void nunito_cursor(void);
+
+/* Adjust the cursor before the engine decides whether the next glyph fits.
+ * The parser folds an ASCII space into the preceding advance after this call. */
+int nunito_advance(int next, unsigned char *state) {
+    Record *r = (Record *)(state + 0xc4);
+    const signed char *widths = nunito_layout + HEADER_SIZE;
+    int old = r->advance;
+    if (r->height != 15) return next;
+    if (r->key == 32 && old == 7) {
+        r->advance = 9;
+        return next + 2;
+    }
+    if (r->width != 15 || (old != 15 && old != 7)) return next;
+    unsigned c = r->key;
+    if (c >= 0x8140 && c < 0x8180) {
+        if (old == 7 && c != 0x8143 && c != 0x8144) return next;
+        r->advance = widths[c - 0x8140];
+    } else if (c >= 0x824f && c <= 0x829a && old == 15) {
+        r->advance = widths[c - 0x8200];
+        Record *first = *(Record **)(state + 0x18);
+        Record *end = *(Record **)(state + 0x1c);
+        if (next > old && end > first) {
+            Record *prev = end - 1;
+            unsigned p = prev->key;
+            /* A folded space or a new line breaks the kerning pair. */
+            if (prev->height == 15 && p >= 0x824f && p <= 0x829a &&
+                prev->advance == widths[p - 0x8200]) {
+                int adjust = widths[WIDTH_COUNT + (p - 0x824f) * STRIDE + c - 0x824f];
+                prev->advance += adjust;
+                next += adjust;
+            }
+        }
+    }
+    return next + r->advance - old;
+}
+
+/* The final layout pass applies bearings and the separate name metrics. */
 static unsigned int layout[] __attribute__((aligned(64))) = {LAYOUT_WORDS};
 static const unsigned sites[] = {0x08897cf4, 0x08898284, 0x08898368, 0x08898408,
-                                 0x0887f6d0, 0x0887f6d4, 0x0887f6b0, 0x0887f6b4};
+                                 0x0887f6d0, 0x0887f6d4, 0x0887dc04, 0x0887dc08};
 static const unsigned stock[] = {0x0e238ed7, 0x0e238edb, 0x0e238edb, 0x0e238edb,
-                                 0x850b0026, 0xad090004, 0x850b0026, 0xad090004};
+                                 0x850b0026, 0xad090004, 0xafc40094, 0x12800005};
 
 static void apply(const unsigned *words) {
     for (unsigned i = 0; i < sizeof(sites) / sizeof(*sites); i++)
@@ -80,7 +125,7 @@ int module_start(SceSize size, void *args) {
     unsigned clip = 0x0c000000 | ((unsigned)draw >> 2);
     unsigned words[] = {0x0c000000 | ((unsigned)new_library >> 2), clip, clip, clip,
                         0x08000000 | ((unsigned)layout >> 2), 0x8d0b000c,
-                        0x08000000 | ((unsigned)&layout[PUNCT_INDEX] >> 2), 0};
+                        0x08000000 | ((unsigned)nunito_cursor >> 2), 0};
     apply(words);
     return 0;
 }

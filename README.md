@@ -9,7 +9,7 @@ English drafts cover all 34,049 story entries in the Japanese v1.03 release. Mos
 - `localization/names-full.json`: speaker labels.
 - `localization/story-extras.json`: choices, dates and other script text.
 
-Edit `translation` in printable ASCII. If `display_translation` exists, the game shows that shorter caption, so update it too. Keep IDs, Japanese text and tags such as `[enter]` and `[cut]` intact.
+Edit `translation` in printable ASCII. Update `display_translation` too if present. Nunito uses the full draft when it fits and the shorter caption is still the unedited automatic version. Keep IDs, Japanese text and tags such as `[enter]` and `[cut]` intact.
 
 ## Build the ISO
 
@@ -22,17 +22,18 @@ python3 tools/story.py build --output "Kud Wafter - English Draft.iso"
 
 This builds the system-font version. Use a new output filename for each build.
 
-### Nunito Compact (experimental)
+### Nunito Compact v5 (experimental)
 
-For proportional dialogue, install [PSPDEV](https://github.com/pspdev/pspdev), Make and Pillow. Run from the project root:
+Install [PSPDEV](https://github.com/pspdev/pspdev), Make and Pillow with RAQM support. Run from the project root:
 
 ```sh
 python3 tools/psp_letters.py
 make -C tools/psp_font
-python3 tools/story.py build --nunito --output "Kud Wafter - English Nunito.iso"
+python3 tools/story.py check --nunito
+python3 tools/story.py build --nunito --output "Kud Wafter - English Nunito v5.iso"
 ```
 
-The ISO includes Nunito letters and digits, spacing data and a user-mode module. The game uses its original font library for other characters. No external plugin, cheat or system font change is needed.
+The ISO includes Nunito letters, digits and a user-mode module. Dialogue wraps at 436 pixels using the module's character widths and kerning. No external plugin, cheat or system font change is needed.
 
 ## Play on PSP
 
@@ -43,5 +44,5 @@ The Nunito build needs firmware that supports user-built PRX modules inside game
 
 ## TODO
 
-- [ ] Use Nunito's actual letter widths for line wrapping. Some lines break even when the next word would fit.
-- [ ] Review letter spacing on PSP, starting with lowercase `i`, which can look too close to neighboring letters.
+- [ ] Verify v5 on a physical PSP, especially `re`, `di`, `fe`, long lines and the backlog.
+- [ ] Review the remaining shortened captions.
