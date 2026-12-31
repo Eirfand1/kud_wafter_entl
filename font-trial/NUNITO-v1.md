@@ -1,10 +1,10 @@
-# Nunito v8 preview
+# Nunito v1 preview
 
-Apply `Kud-Wafter-English-Nunito-v8.xdelta` to an **unmodified Japanese v1.03 ISO**.
+Apply `Kud-Wafter-English-Nunito-v1.xdelta` to an **unmodified Japanese v1.03 ISO**.
 The source SHA-256 is `ad54dd33ee20d7d73979039c58d20cb1dc1c7923628db5318d36a82699fa4a0f`.
 
 ```sh
-xdelta3 -d -s "Japanese.iso" Kud-Wafter-English-Nunito-v8.xdelta "English-v8.iso"
+xdelta3 -d -s "Japanese.iso" Kud-Wafter-English-Nunito-v1.xdelta "English-v1.iso"
 ```
 
 Use the actual source filename and a new output path. Restart the game and
