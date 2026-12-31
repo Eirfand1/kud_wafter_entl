@@ -57,13 +57,15 @@ class LayoutTests(unittest.TestCase):
             from PIL import ImageFont
         except ImportError:
             self.skipTest('Pillow unavailable')
-        from psp_letters import glyph_tile, letter
-        font = ImageFont.truetype(str(TTF), 21)
+        from psp_letters import BASELINE, FONT_SIZE, glyph_tile, letter
+        font = ImageFont.truetype(str(TTF), FONT_SIZE)
         for char in GLYPHS:
             image, top = letter(font, char)
             tile = glyph_tile(image, top)
-            if char in 'gpqy':
-                self.assertEqual(image.height - top, 4, char)
+            left = (18 - image.width) // 2
+            y = BASELINE - top
+            self.assertEqual(tile.crop((left, y, left + image.width, y + image.height)).tobytes(),
+                             image.tobytes(), char)
             self.assertIsNone(tile.crop((0, 0, 18, 1)).getbbox(), char)
             self.assertIsNone(tile.crop((0, 17, 18, 18)).getbbox(), char)
             if char in 'gjpqy':
@@ -76,8 +78,8 @@ class LayoutTests(unittest.TestCase):
             self.skipTest('Pillow unavailable')
         if not features.check('raqm'):
             self.skipTest('Pillow lacks RAQM')
-        from psp_letters import typography
-        widths, _, pairs = typography(ImageFont.truetype(str(TTF), 21),
+        from psp_letters import FONT_SIZE, typography
+        widths, _, pairs = typography(ImageFont.truetype(str(TTF), FONT_SIZE),
                                       ImageFont.truetype(str(TTF), 256))
         layout = Layout(pack(widths, pairs))
         self.assertEqual(layout.kern, pairs)

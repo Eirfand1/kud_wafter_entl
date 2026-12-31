@@ -4,9 +4,13 @@ from build_spacing import routine, table, WIDTHS, metrics
 from nunito_layout import GLYPHS, MAGIC, COUNT, STRIDE, pack
 from nunito_pgf import raster, ROOT, SKIP, TTF
 
+FONT_SIZE = 18
+BASELINE = 14
+
 
 def letter(font, char):
-    return raster(font, char, tail_rows=4 if char in 'gpqy' else 3)
+    # Only the capital Q extends beyond the three available rows at 18px.
+    return raster(font, char, tail_rows=3)
 
 
 def layout_words():
@@ -23,19 +27,10 @@ def glyph_tile(image, top):
     from PIL import Image
     left = (18 - image.width) // 2
     tile = Image.new('L', (18, 18))
-    if image.height - top == 4:
-        # The vertex hook moves these short letters back down two rows.
-        tile.paste(image, (left, 13 - top))
-        return tile
-    body = image.crop((0, 0, image.width, top))
-    if top > 14:
-        body = body.resize((image.width, 14), Image.Resampling.LANCZOS)
-    tile.paste(body, (left, 15 - body.height))
-    if image.height > top:
-        tail = image.crop((0, top, image.width, image.height))
-        if tail.height > 2:
-            tail = tail.resize((image.width, 2), Image.Resampling.LANCZOS)
-        tile.paste(tail, (left, 15))
+    y = BASELINE - top
+    if y < 1 or y + image.height > 17:
+        raise ValueError('Nunito glyph exceeds the guarded tile')
+    tile.paste(image, (left, y))
     return tile
 
 
@@ -44,16 +39,14 @@ def ink_rows(image, top, shift):
     from PIL import Image
     tile = glyph_tile(image, top)
     quad = tile.crop((0, 1, 18, 17)).resize((15, 15), Image.Resampling.BILINEAR)
-    offset = 2 if image.height - top == 4 else 0
-    for y in range(17):
-        ink = [x + shift for x in range(15) if 0 <= y-offset < 15
-               and quad.getpixel((x, y-offset)) >= 100]
+    for y in range(15):
+        ink = [x + shift for x in range(15) if quad.getpixel((x, y)) >= 100]
         yield (min(ink), max(ink)) if ink else None
 
 
 def typography(font, design):
     """Sample unhinted Nunito spacing, then quantize once for the PSP."""
-    scale = 21 * 15 / 18 / design.size
+    scale = font.size * 15 / 18 / design.size
     lengths = {c: design.getlength(c) for c in GLYPHS}
     widths, shifts, kern, edges = {}, {}, {}, {}
     for char in GLYPHS:
@@ -85,7 +78,7 @@ def typography(font, design):
 
 def header():
     from PIL import ImageFont
-    font = ImageFont.truetype(str(TTF), 21)
+    font = ImageFont.truetype(str(TTF), FONT_SIZE)
     widths, shifts, kern = typography(font, ImageFont.truetype(str(TTF), 256))
     bearings = {c: (15, metrics(c)[1]) for c in WIDTHS}
     bearings[','] = (15, 1)

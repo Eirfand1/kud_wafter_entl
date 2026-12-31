@@ -98,24 +98,6 @@ nunito_uv:
     beqz $v0,3f
     nop
     inset -20,4,0x3b00  /* 1 / 512 */
-    /* g, p, q, y: restore two rows of descent at 15/16 scale. */
-    lhu $v0,-12($s0)
-    xori $v0,$v0,0x8287
-    beqz $v0,5f
-    xori $v0,$v0,0x1e
-    beqz $v0,5f
-    xori $v0,$v0,9
-    sltiu $v0,$v0,2
-    beqz $v0,4f
-    nop
-5:  lui $v0,0x3ff0
-    mtc1 $v0,$f13
-    lwc1 $f12,-8($a0)
-    add.s $f12,$f12,$f13
-    swc1 $f12,-8($a0)
-    lwc1 $f12,16($a0)
-    add.s $f12,$f12,$f13
-    swc1 $f12,16($a0)
     b 4f
     nop
 3:  inset -20,4,0x3a80  /* 0.5 / 512 */
@@ -123,6 +105,29 @@ nunito_uv:
 4:
     /* Allow for subpixel rounding at high resolutions. */
     inset -12,12,0x3ee0 /* 7/16 screen pixel */
+    /* s0 already points to the next 48-byte record. Tighten only 15px
+     * dialogue, including punctuation. Leave the first line anchored and
+     * skip compact rows, names and coordinates outside a three-line box. */
+    lw $v0,-32($s0)      /* height */
+    xori $v0,$v0,15
+    bnez $v0,2f
+    lw $v0,-40($s0)      /* relative y */
+    addiu $v0,$v0,-18
+    sltiu $v0,$v0,14
+    bnez $v0,5f
+    lui $v0,0x3f80       /* second row: 1px */
+    lw $v0,-40($s0)
+    addiu $v0,$v0,-36
+    sltiu $v0,$v0,27
+    beqz $v0,2f
+    lui $v0,0x4000       /* third row: 2px */
+5:  mtc1 $v0,$f13
+    lwc1 $f12,-8($a0)
+    sub.s $f12,$f12,$f13
+    swc1 $f12,-8($a0)
+    lwc1 $f12,16($a0)
+    sub.s $f12,$f12,$f13
+    swc1 $f12,16($a0)
 2:  lw $v0,0($sp)
     lwc1 $f12,4($sp)
     lwc1 $f13,8($sp)
